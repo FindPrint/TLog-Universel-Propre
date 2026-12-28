@@ -1,0 +1,1182 @@
+{
+ "protocole_sha256": "5055cea1a047f145d3712b2166c7b27a2a347796e80b1534ee0b680d3adb839e",
+ "source_npz": "~/workspace/tlog-prive-niveau-superieur/checkpoints/reel_tlog/donnees/grille_mensuelle.npz",
+ "source_npz_sha256": "e91ee64db6c9ed7307993df2dcac8cc9867063232bd9d93a3d4efd0f3eb59a66",
+ "provenance": "ERA5 via Open-Meteo CC BY 4.0, reanalyse, voir checkpoints/reel_tlog/donnees/PROVENANCE.md ; D exposant total d'agregation declare, pas dimension spatiale mesuree",
+ "monolithe_sha256_avant": "9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2",
+ "axe_D": [
+  0.0,
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  2.5,
+  3.0
+ ],
+ "echelles_b": [
+  1,
+  2,
+  3,
+  4,
+  6
+ ],
+ "comparateur_D123": {
+  "primaire_ic95_largeurs_dc": [
+   1.36,
+   0.438
+  ],
+  "secondaire_ic95_largeurs_dc": [
+   1.226,
+   0.594
+  ],
+  "note": "campagne precedente D=1..3, construction differente, comparateur nomme seulement"
+ },
+ "tests": {
+  "primaire_temp_vent": {
+   "rc": 0,
+   "sortie": {
+    "version": "2.10.0-universel-propre-multi-references",
+    "mode": "multi_references_opt_in",
+    "domaine_nomme": "champ_era5_temp_vent_annees_Dlarge",
+    "protocole": {
+     "protocol_id": "primaire_temp_vent",
+     "sha256": "ec153075de54a10a59e91e0d2979b5b612d280661b3634bb553edb7499e9fb50",
+     "preenregistre": true
+    },
+    "formule": "d ln u/dl = s1(dc1-D)-a*u-b*v ; d ln v/dl = s2(dc2-D)-c*v-d*u ; l=ln b ; dc1/dc2 apprises séparément sur A, évaluées sur B jamais vu",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "calibration": {
+     "dc1": 0.17552641084449308,
+     "dc2": 0.4625324430313012,
+     "s1": 0.638578423411266,
+     "s2": 0.8489224609486267,
+     "couplages": {
+      "a": -0.6555823415787745,
+      "b": 1.1800790609290577,
+      "c": 2.0524390131637222,
+      "d": -0.776188820954379
+     },
+     "ic95": {
+      "dc1": [
+       -0.13368956800785345,
+       0.4847423896968396
+      ],
+      "dc2": [
+       0.18589304091703934,
+       0.7391718451455631
+      ],
+      "s1": [
+       0.5883998362317484,
+       0.6887570105907836
+      ],
+      "s2": [
+       0.7799969391760223,
+       0.917847982721231
+      ],
+      "a": [
+       -0.9156630603105689,
+       -0.39550162284698015
+      ],
+      "b": [
+       0.6857494218611533,
+       1.674408699996962
+      ],
+      "c": [
+       1.2344181946764232,
+       2.8704598316510213
+      ],
+      "d": [
+       -1.3230473288745745,
+       -0.2293303130341836
+      ]
+     },
+     "ic95_largeurs_dc": {
+      "dc1": 0.6184319577046931,
+      "dc2": 0.5532788042285237
+     },
+     "appris_sur": "bloc A déclaré seulement",
+     "evalue_sur": "bloc B jamais vu, ancres initiales observées exclues des métriques",
+     "domaine_validite": {
+      "domaine_nomme": "champ_era5_temp_vent_annees_Dlarge",
+      "decoupage": {
+       "type": "temporel",
+       "colonne_bloc": "bloc",
+       "blocs_apprentissage_A": [
+        0.0
+       ],
+       "blocs_test_B": [
+        1.0
+       ],
+       "embargo": 0.0,
+       "conditions_partagees_autorisees": false,
+       "provenance": "annees 2000-2009 A, 2010-2019 B reservees, conditions annees distinctes"
+      },
+      "plage_D_apprentissage": [
+       0.0,
+       3.0
+      ],
+      "plage_b_apprentissage": [
+       1.0,
+       6.0
+      ],
+      "n_apprentissage_A": 350,
+      "n_test_B": 350,
+      "sha_canonique_A": "7b45f675c6d68a9f67a7a419b4bbfdb8b16a78a627cd7bb349004a8f12ba6e38",
+      "sha_canonique_B": "285bf08c6d14b98383c4e2a40a145b1991455411c94ad30938129bf08f788ac1",
+      "separation": "blocs déclarés disjoints, SHA distincts ; distinct ne prouve pas indépendance",
+      "portee": "domaine nommé et construction constante seulement ; transfert non démontré"
+     }
+    },
+    "statut_calibration_hors_echantillon": "NON_VALIDEE",
+    "calibration_hors_echantillon": {
+     "statut": "NON_VALIDEE",
+     "seuils_geles": {
+      "validee": {
+       "mae_log_test_max": 0.05,
+       "r2_log_test_min": 0.9,
+       "reduction_mae_vs_persistance_min": 0.5,
+       "ic95_largeur_dc_max": 0.3
+      },
+      "fragile": {
+       "mae_log_test_max": 0.15,
+       "r2_log_test_min": 0.5,
+       "reduction_mae_vs_persistance_min": 0.2,
+       "ic95_largeur_dc_max": 1.0
+      }
+     },
+     "zero_fuite_etabli": true,
+     "metriques": {
+      "mae_log_test": 0.2278600624782941,
+      "r2_log_test": 0.9016378518849875,
+      "reduction_mae_vs_persistance": 0.8340386819984307,
+      "ic95_largeurs_dc": {
+       "dc1": 0.6184319577046931,
+       "dc2": 0.5532788042285237
+      }
+     },
+     "criteres": {
+      "tenu_protocole": false,
+      "validee": false,
+      "fragile": false
+     },
+     "raisons": [
+      "MAE log test B 0.2279 > 0.15 déclarée"
+     ],
+     "note": "statut empirique gradué hors échantillon ; verdict_regime None et prediction NON_DEMONTREE inchangés, aucune loi ni référence 4 affirmée"
+    },
+    "note": "références apprises sur le bloc A déclaré, évaluées sur B jamais vu, domaine nommé seulement ; jamais de référence figée",
+    "seuils_protocole": {
+     "min_dimensions": 3,
+     "min_echelles": 4,
+     "span_ln_b_min": 1.0,
+     "s_abs_min": 0.05,
+     "mae_log_test_max": 0.15,
+     "reduction_mae_vs_persistance_min": 0.2,
+     "ic95_largeur_dc_max": 1.0,
+     "condition_jacobienne_max": 1000000.0
+    },
+    "colonnes_declarees": {
+     "dimension": "D",
+     "echelle_b": "b",
+     "observable_u": "u",
+     "observable_v": "v",
+     "condition": "condition",
+     "bloc": "bloc",
+     "serie": null
+    },
+    "normalisation_declaree": "chaque observable divisee par la mediane de ses ancres b=1 du bloc A seulement, facteur consigne ; D exposant total d'agregation declare 0..3 pas 0,5, lissage boite fractionnaire L=b^(D/3) par axe",
+    "decoupage_declare": {
+     "type": "temporel",
+     "colonne_bloc": "bloc",
+     "blocs_apprentissage_A": [
+      0.0
+     ],
+     "blocs_test_B": [
+      1.0
+     ],
+     "embargo": 0.0,
+     "conditions_partagees_autorisees": false,
+     "provenance": "annees 2000-2009 A, 2010-2019 B reservees, conditions annees distinctes"
+    },
+    "qualification": {
+     "version": "2.10.0-universel-propre-multi-references",
+     "lieu_logique": "avant C1-C5, apres la donnee",
+     "qualifie": true,
+     "raisons": [],
+     "avertissements": [],
+     "checks": [
+      {
+       "contrat": "support",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "n": 700,
+        "n_finis": 700,
+        "colonne": "u",
+        "n_finis_toutes_colonnes": 4200,
+        "n_cellules": 4200,
+        "colonnes_non_finies": [],
+        "constant": false,
+        "resolution": {
+         "span": 1.4864140406089423,
+         "resolution_declared": null,
+         "numerical_ulps": 32.0,
+         "representation_floor": 7.105427357601002e-15,
+         "effective_floor": 7.105427357601002e-15,
+         "unresolved": false,
+         "resolution_source": "representation_only"
+        },
+        "resolution_statut": "resolved_or_constant"
+       }
+      },
+      {
+       "contrat": "integrite_source",
+       "ok": true,
+       "bloquant": false,
+       "detail": {
+        "verified": true,
+        "expected": "cc10eb117c03391e0715262e08b63a5162ed781eed91abc96062c610e67c432c",
+        "canonical_sha256": "cc10eb117c03391e0715262e08b63a5162ed781eed91abc96062c610e67c432c",
+        "canonicalization": "only SCEAU_SHA256 digits zeroed",
+        "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+       }
+      },
+      {
+       "contrat": "contrat_nul",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "family": "none",
+        "n_requested": 0,
+        "seed": 0,
+        "alpha": 0.05,
+        "exchangeability": "undeclared",
+        "null_kinds": [
+         "permutation"
+        ],
+        "exchangeability_empirically_verified": false,
+        "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+        "p_resolution": null
+       }
+      },
+      {
+       "contrat": "temps_unites",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "order": "undeclared",
+        "dt": null,
+        "clock_provenance": null,
+        "clock_verified": false,
+        "physical_qualification": "NOT_ESTABLISHED"
+       }
+      },
+      {
+       "contrat": "selection_prospective",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "scope": "RETROSPECTIVE_FULL_INPUT",
+        "start_index": 0,
+        "end_index_exclusive": 700,
+        "n_selected_slots": 700,
+        "suffix_numeric_conversion": "NOT_APPLICABLE",
+        "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+        "causal_qualification": "NOT_ESTABLISHED",
+        "physical_qualification": "NOT_ESTABLISHED"
+       }
+      },
+      {
+       "contrat": "fenetre_theiler",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+        "samples": null
+       }
+      },
+      {
+       "contrat": "support_D2",
+       "ok": true,
+       "bloquant": false,
+       "detail": {
+        "status": "AVAILABLE_DESCRIPTIVE",
+        "value": null,
+        "pairs_eligible_directed": 486506
+       }
+      }
+     ],
+     "anciens_contrats_dormants": [
+      "--s55-axis",
+      "--s55-spectrum",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s57-multiflux",
+      "--prospective"
+     ],
+     "aucun_verdict_regime": true
+    },
+    "garde_m": {
+     "applicable": false,
+     "statut": "NON_APPLICABLE_OBSERVABLES_FLOT_DECLAREES",
+     "raison": "aucune série déclarée ; déclarer colonnes.serie pour la garde m"
+    },
+    "statut": "MULTI_REFERENCES_NON_DEMONTREE",
+    "ajustement_apprentissage_A": {
+     "params": {
+      "dc1": 0.17552641084449308,
+      "dc2": 0.4625324430313012,
+      "s1": 0.638578423411266,
+      "s2": 0.8489224609486267,
+      "a": -0.6555823415787745,
+      "b": 1.1800790609290577,
+      "c": 2.0524390131637222,
+      "d": -0.776188820954379
+     },
+     "se": {
+      "dc1": 0.15776325451650333,
+      "dc2": 0.1411425520991132,
+      "s1": 0.025601319989549794,
+      "s2": 0.03516608253704305,
+      "a": 0.13269424425091547,
+      "b": 0.252208999524441,
+      "c": 0.4173575604527036,
+      "d": 0.27900944281642626
+     },
+     "ic95": {
+      "dc1": [
+       -0.13368956800785345,
+       0.4847423896968396
+      ],
+      "dc2": [
+       0.18589304091703934,
+       0.7391718451455631
+      ],
+      "s1": [
+       0.5883998362317484,
+       0.6887570105907836
+      ],
+      "s2": [
+       0.7799969391760223,
+       0.917847982721231
+      ],
+      "a": [
+       -0.9156630603105689,
+       -0.39550162284698015
+      ],
+      "b": [
+       0.6857494218611533,
+       1.674408699996962
+      ],
+      "c": [
+       1.2344181946764232,
+       2.8704598316510213
+      ],
+      "d": [
+       -1.3230473288745745,
+       -0.2293303130341836
+      ]
+     },
+     "sigma_residuel": 0.2631775682816369,
+     "mae_log": 0.22075271426164145,
+     "rmse_log": 0.2612909664071252,
+     "n_residus": 560,
+     "condition_jacobienne": 86.25539495145334
+    },
+    "metriques_apprentissage_A": {
+     "mae_log": 0.22075271426164145,
+     "mae_log_u": 0.18963747836210385,
+     "mae_log_v": 0.251867950161179,
+     "mae_log_persistance_ancre": 1.4892232990825247,
+     "reduction_mae_vs_persistance": 0.851766545421602,
+     "r2_log": 0.9283144595754428,
+     "max_abs_log": 0.6995244940337159,
+     "n_points_hors_ancre": 280
+    },
+    "metriques_test_B": {
+     "mae_log": 0.2278600624782941,
+     "mae_log_u": 0.20071923663107372,
+     "mae_log_v": 0.25500088832551443,
+     "mae_log_persistance_ancre": 1.3729709140785413,
+     "reduction_mae_vs_persistance": 0.8340386819984307,
+     "r2_log": 0.9016378518849875,
+     "max_abs_log": 0.7968530330682837,
+     "n_points_hors_ancre": 280
+    },
+    "echecs": [
+     "MAE log test B 0.2279 > 0.15 déclarée"
+    ],
+    "n_lignes": 700,
+    "raison": "deux références apprises sur A non tenues sur B aux seuils déclarés",
+    "source": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_primaire_temp_vent.csv",
+    "input_sha256": "d7a53ea0147515786da5e8cda99ea4654b9f4e530cce2a961d14da3e9a9fa390",
+    "provenance": "fichier fourni par l'appelant ; protocole externe haché, découpage/domaine/seuils déclarés par l'appelant, références apprises par le code sur le bloc A déclaré, aucune donnée ni référence embarquée",
+    "version_moteur": "2.10.0-universel-propre-multi-references",
+    "version_monolithe": "2.10.0-universel-propre-multi-references",
+    "monolithe_sha256": "9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2",
+    "schema_id": "tlog-clean-multi-references-v1",
+    "schema_classes": {
+     "multi_references": "flot couple deux observables, dc1/dc2 apprises separement sur A, evaluees sur B, refus non identifiable, statut calibre gradue hors echantillon seuils geles"
+    },
+    "calibrations_provenance": {
+     "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+     },
+     "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+     },
+     "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+     },
+     "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+     },
+     "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+     }
+    },
+    "contrat_route_effectif": {
+     "route": "--multi-references",
+     "schema_id": "tlog-clean-multi-references-v1",
+     "arguments_effectifs": {
+      "--input": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_primaire_temp_vent.csv",
+      "--column": "u",
+      "--protocol": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/protocole_primaire_temp_vent.json",
+      "--output": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/sortie_primaire_temp_vent.json",
+      "--order": "undeclared",
+      "--exchangeability": "undeclared"
+     },
+     "flags": [
+      "--enable-multi-references"
+     ],
+     "n_null_effectif_max_par_type": 0,
+     "types_nuls_effectifs": [],
+     "ordre_declare": "undeclared",
+     "echangeabilite_declaree": "undeclared",
+     "allow_abbrev": false,
+     "colonne_effective": "u"
+    }
+   },
+   "csv": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_primaire_temp_vent.csv",
+   "protocole": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/protocole_primaire_temp_vent.json",
+   "stderr_queue": "",
+   "facteurs_normalisation_A": [
+    0.8671200355826993,
+    7.252587587994399
+   ],
+   "n_lignes": 700
+  },
+  "secondaire_temp_precip": {
+   "rc": 0,
+   "sortie": {
+    "version": "2.10.0-universel-propre-multi-references",
+    "mode": "multi_references_opt_in",
+    "domaine_nomme": "champ_era5_temp_precip_annees_Dlarge",
+    "protocole": {
+     "protocol_id": "secondaire_temp_precip",
+     "sha256": "1814233d17b0a198f8df3f2ed80be44de8c0f3f61445a7d9e050bbc73d842f08",
+     "preenregistre": true
+    },
+    "formule": "d ln u/dl = s1(dc1-D)-a*u-b*v ; d ln v/dl = s2(dc2-D)-c*v-d*u ; l=ln b ; dc1/dc2 apprises séparément sur A, évaluées sur B jamais vu",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "calibration": {
+     "dc1": -0.07121723657398252,
+     "dc2": 0.12647218065275895,
+     "s1": 0.6003170206204975,
+     "s2": 0.9126631490368837,
+     "couplages": {
+      "a": -0.32410019846655047,
+      "b": 0.5654927899583134,
+      "c": 0.9728671157049781,
+      "d": -0.23525184255259035
+     },
+     "ic95": {
+      "dc1": [
+       -0.45738102108092304,
+       0.31494654793295795
+      ],
+      "dc2": [
+       -0.15070735032214616,
+       0.40365171162766406
+      ],
+      "s1": [
+       0.5421461622741662,
+       0.6584878789668288
+      ],
+      "s2": [
+       0.8446450444172307,
+       0.9806812536565368
+      ],
+      "a": [
+       -0.5480108326705058,
+       -0.10018956426259518
+      ],
+      "b": [
+       0.1721522137074189,
+       0.9588333662092079
+      ],
+      "c": [
+       0.4366274704010611,
+       1.509106761008895
+      ],
+      "d": [
+       -0.5891451596560116,
+       0.1186414745508308
+      ]
+     },
+     "ic95_largeurs_dc": {
+      "dc1": 0.772327569013881,
+      "dc2": 0.5543590619498102
+     },
+     "appris_sur": "bloc A déclaré seulement",
+     "evalue_sur": "bloc B jamais vu, ancres initiales observées exclues des métriques",
+     "domaine_validite": {
+      "domaine_nomme": "champ_era5_temp_precip_annees_Dlarge",
+      "decoupage": {
+       "type": "temporel",
+       "colonne_bloc": "bloc",
+       "blocs_apprentissage_A": [
+        0.0
+       ],
+       "blocs_test_B": [
+        1.0
+       ],
+       "embargo": 0.0,
+       "conditions_partagees_autorisees": false,
+       "provenance": "annees 2000-2009 A, 2010-2019 B reservees, conditions annees distinctes"
+      },
+      "plage_D_apprentissage": [
+       0.0,
+       3.0
+      ],
+      "plage_b_apprentissage": [
+       1.0,
+       6.0
+      ],
+      "n_apprentissage_A": 350,
+      "n_test_B": 350,
+      "sha_canonique_A": "49a5688bd5ae2cd601903848be0757c7fd6188bff77b0e65cab2bb68d9ab77cc",
+      "sha_canonique_B": "4a07157315357d437f8ab636dfcd664962869de7410238de47015e48e6991ff7",
+      "separation": "blocs déclarés disjoints, SHA distincts ; distinct ne prouve pas indépendance",
+      "portee": "domaine nommé et construction constante seulement ; transfert non démontré"
+     }
+    },
+    "statut_calibration_hors_echantillon": "NON_VALIDEE",
+    "calibration_hors_echantillon": {
+     "statut": "NON_VALIDEE",
+     "seuils_geles": {
+      "validee": {
+       "mae_log_test_max": 0.05,
+       "r2_log_test_min": 0.9,
+       "reduction_mae_vs_persistance_min": 0.5,
+       "ic95_largeur_dc_max": 0.3
+      },
+      "fragile": {
+       "mae_log_test_max": 0.15,
+       "r2_log_test_min": 0.5,
+       "reduction_mae_vs_persistance_min": 0.2,
+       "ic95_largeur_dc_max": 1.0
+      }
+     },
+     "zero_fuite_etabli": true,
+     "metriques": {
+      "mae_log_test": 0.2885002354831272,
+      "r2_log_test": 0.868147302398521,
+      "reduction_mae_vs_persistance": 0.8062459902618055,
+      "ic95_largeurs_dc": {
+       "dc1": 0.772327569013881,
+       "dc2": 0.5543590619498102
+      }
+     },
+     "criteres": {
+      "tenu_protocole": false,
+      "validee": false,
+      "fragile": false
+     },
+     "raisons": [
+      "MAE log test B 0.2885 > 0.15 déclarée"
+     ],
+     "note": "statut empirique gradué hors échantillon ; verdict_regime None et prediction NON_DEMONTREE inchangés, aucune loi ni référence 4 affirmée"
+    },
+    "note": "références apprises sur le bloc A déclaré, évaluées sur B jamais vu, domaine nommé seulement ; jamais de référence figée",
+    "seuils_protocole": {
+     "min_dimensions": 3,
+     "min_echelles": 4,
+     "span_ln_b_min": 1.0,
+     "s_abs_min": 0.05,
+     "mae_log_test_max": 0.15,
+     "reduction_mae_vs_persistance_min": 0.2,
+     "ic95_largeur_dc_max": 1.0,
+     "condition_jacobienne_max": 1000000.0
+    },
+    "colonnes_declarees": {
+     "dimension": "D",
+     "echelle_b": "b",
+     "observable_u": "u",
+     "observable_v": "v",
+     "condition": "condition",
+     "bloc": "bloc",
+     "serie": null
+    },
+    "normalisation_declaree": "chaque observable divisee par la mediane de ses ancres b=1 du bloc A seulement, facteur consigne ; D exposant total d'agregation declare 0..3 pas 0,5, lissage boite fractionnaire L=b^(D/3) par axe",
+    "decoupage_declare": {
+     "type": "temporel",
+     "colonne_bloc": "bloc",
+     "blocs_apprentissage_A": [
+      0.0
+     ],
+     "blocs_test_B": [
+      1.0
+     ],
+     "embargo": 0.0,
+     "conditions_partagees_autorisees": false,
+     "provenance": "annees 2000-2009 A, 2010-2019 B reservees, conditions annees distinctes"
+    },
+    "qualification": {
+     "version": "2.10.0-universel-propre-multi-references",
+     "lieu_logique": "avant C1-C5, apres la donnee",
+     "qualifie": true,
+     "raisons": [],
+     "avertissements": [],
+     "checks": [
+      {
+       "contrat": "support",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "n": 700,
+        "n_finis": 700,
+        "colonne": "u",
+        "n_finis_toutes_colonnes": 4200,
+        "n_cellules": 4200,
+        "colonnes_non_finies": [],
+        "constant": false,
+        "resolution": {
+         "span": 1.4864140406089423,
+         "resolution_declared": null,
+         "numerical_ulps": 32.0,
+         "representation_floor": 7.105427357601002e-15,
+         "effective_floor": 7.105427357601002e-15,
+         "unresolved": false,
+         "resolution_source": "representation_only"
+        },
+        "resolution_statut": "resolved_or_constant"
+       }
+      },
+      {
+       "contrat": "integrite_source",
+       "ok": true,
+       "bloquant": false,
+       "detail": {
+        "verified": true,
+        "expected": "cc10eb117c03391e0715262e08b63a5162ed781eed91abc96062c610e67c432c",
+        "canonical_sha256": "cc10eb117c03391e0715262e08b63a5162ed781eed91abc96062c610e67c432c",
+        "canonicalization": "only SCEAU_SHA256 digits zeroed",
+        "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+       }
+      },
+      {
+       "contrat": "contrat_nul",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "family": "none",
+        "n_requested": 0,
+        "seed": 0,
+        "alpha": 0.05,
+        "exchangeability": "undeclared",
+        "null_kinds": [
+         "permutation"
+        ],
+        "exchangeability_empirically_verified": false,
+        "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+        "p_resolution": null
+       }
+      },
+      {
+       "contrat": "temps_unites",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "order": "undeclared",
+        "dt": null,
+        "clock_provenance": null,
+        "clock_verified": false,
+        "physical_qualification": "NOT_ESTABLISHED"
+       }
+      },
+      {
+       "contrat": "selection_prospective",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "scope": "RETROSPECTIVE_FULL_INPUT",
+        "start_index": 0,
+        "end_index_exclusive": 700,
+        "n_selected_slots": 700,
+        "suffix_numeric_conversion": "NOT_APPLICABLE",
+        "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+        "causal_qualification": "NOT_ESTABLISHED",
+        "physical_qualification": "NOT_ESTABLISHED"
+       }
+      },
+      {
+       "contrat": "fenetre_theiler",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+        "samples": null
+       }
+      },
+      {
+       "contrat": "support_D2",
+       "ok": true,
+       "bloquant": false,
+       "detail": {
+        "status": "AVAILABLE_DESCRIPTIVE",
+        "value": null,
+        "pairs_eligible_directed": 486506
+       }
+      }
+     ],
+     "anciens_contrats_dormants": [
+      "--s55-axis",
+      "--s55-spectrum",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s57-multiflux",
+      "--prospective"
+     ],
+     "aucun_verdict_regime": true
+    },
+    "garde_m": {
+     "applicable": false,
+     "statut": "NON_APPLICABLE_OBSERVABLES_FLOT_DECLAREES",
+     "raison": "aucune série déclarée ; déclarer colonnes.serie pour la garde m"
+    },
+    "statut": "MULTI_REFERENCES_NON_DEMONTREE",
+    "ajustement_apprentissage_A": {
+     "params": {
+      "dc1": -0.07121723657398252,
+      "dc2": 0.12647218065275895,
+      "s1": 0.6003170206204975,
+      "s2": 0.9126631490368837,
+      "a": -0.32410019846655047,
+      "b": 0.5654927899583134,
+      "c": 0.9728671157049781,
+      "d": -0.23525184255259035
+     },
+     "se": {
+      "dc1": 0.1970223390341533,
+      "dc2": 0.14141812804842097,
+      "s1": 0.02967900936037312,
+      "s2": 0.034703114601863844,
+      "a": 0.11424011949181392,
+      "b": 0.20068396747494618,
+      "c": 0.2735916557673046,
+      "d": 0.18055781484868427
+     },
+     "ic95": {
+      "dc1": [
+       -0.45738102108092304,
+       0.31494654793295795
+      ],
+      "dc2": [
+       -0.15070735032214616,
+       0.40365171162766406
+      ],
+      "s1": [
+       0.5421461622741662,
+       0.6584878789668288
+      ],
+      "s2": [
+       0.8446450444172307,
+       0.9806812536565368
+      ],
+      "a": [
+       -0.5480108326705058,
+       -0.10018956426259518
+      ],
+      "b": [
+       0.1721522137074189,
+       0.9588333662092079
+      ],
+      "c": [
+       0.4366274704010611,
+       1.509106761008895
+      ],
+      "d": [
+       -0.5891451596560116,
+       0.1186414745508308
+      ]
+     },
+     "sigma_residuel": 0.299516923884885,
+     "mae_log": 0.24969949983016215,
+     "rmse_log": 0.29736982147893637,
+     "n_residus": 560,
+     "condition_jacobienne": 49.31137050922621
+    },
+    "metriques_apprentissage_A": {
+     "mae_log": 0.24969949983016215,
+     "mae_log_u": 0.19596402529337803,
+     "mae_log_v": 0.3034349743669462,
+     "mae_log_persistance_ancre": 1.609382033245052,
+     "reduction_mae_vs_persistance": 0.8448475907695548,
+     "r2_log": 0.9267086230448369,
+     "max_abs_log": 0.70857862242744,
+     "n_points_hors_ancre": 280
+    },
+    "metriques_test_B": {
+     "mae_log": 0.2885002354831272,
+     "mae_log_u": 0.21943170747805338,
+     "mae_log_v": 0.35756876348820094,
+     "mae_log_persistance_ancre": 1.4890026579215385,
+     "reduction_mae_vs_persistance": 0.8062459902618055,
+     "r2_log": 0.868147302398521,
+     "max_abs_log": 1.6340660735746138,
+     "n_points_hors_ancre": 280
+    },
+    "echecs": [
+     "MAE log test B 0.2885 > 0.15 déclarée"
+    ],
+    "n_lignes": 700,
+    "raison": "deux références apprises sur A non tenues sur B aux seuils déclarés",
+    "source": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_secondaire_temp_precip.csv",
+    "input_sha256": "c3e274cfc3620f1c9c43e269580a98e30567f7837486cf258d7df46856575d0f",
+    "provenance": "fichier fourni par l'appelant ; protocole externe haché, découpage/domaine/seuils déclarés par l'appelant, références apprises par le code sur le bloc A déclaré, aucune donnée ni référence embarquée",
+    "version_moteur": "2.10.0-universel-propre-multi-references",
+    "version_monolithe": "2.10.0-universel-propre-multi-references",
+    "monolithe_sha256": "9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2",
+    "schema_id": "tlog-clean-multi-references-v1",
+    "schema_classes": {
+     "multi_references": "flot couple deux observables, dc1/dc2 apprises separement sur A, evaluees sur B, refus non identifiable, statut calibre gradue hors echantillon seuils geles"
+    },
+    "calibrations_provenance": {
+     "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+     },
+     "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+     },
+     "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+     },
+     "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+     },
+     "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+     }
+    },
+    "contrat_route_effectif": {
+     "route": "--multi-references",
+     "schema_id": "tlog-clean-multi-references-v1",
+     "arguments_effectifs": {
+      "--input": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_secondaire_temp_precip.csv",
+      "--column": "u",
+      "--protocol": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/protocole_secondaire_temp_precip.json",
+      "--output": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/sortie_secondaire_temp_precip.json",
+      "--order": "undeclared",
+      "--exchangeability": "undeclared"
+     },
+     "flags": [
+      "--enable-multi-references"
+     ],
+     "n_null_effectif_max_par_type": 0,
+     "types_nuls_effectifs": [],
+     "ordre_declare": "undeclared",
+     "echangeabilite_declaree": "undeclared",
+     "allow_abbrev": false,
+     "colonne_effective": "u"
+    }
+   },
+   "csv": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_secondaire_temp_precip.csv",
+   "protocole": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/protocole_secondaire_temp_precip.json",
+   "stderr_queue": "",
+   "facteurs_normalisation_A": [
+    0.8671200355826993,
+    2.6817251646269904
+   ],
+   "n_lignes": 700
+  },
+  "refus_sans_optin": {
+   "rc": 2,
+   "sortie": {
+    "version": "2.10.0-universel-propre-multi-references",
+    "mode": "multi_references_opt_in",
+    "domaine_nomme": "champ_era5_temp_vent_annees_Dlarge",
+    "protocole": {
+     "protocol_id": "refus_sans_optin",
+     "sha256": "05719b928fcfea5b55b81804808bccf39a87dd351eedf0e56e1cac4dbb0ea876",
+     "preenregistre": true
+    },
+    "formule": "d ln u/dl = s1(dc1-D)-a*u-b*v ; d ln v/dl = s2(dc2-D)-c*v-d*u ; l=ln b ; dc1/dc2 apprises séparément sur A, évaluées sur B jamais vu",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "calibration": null,
+    "statut_calibration_hors_echantillon": "NON_VALIDEE",
+    "calibration_hors_echantillon": {
+     "statut": "NON_VALIDEE",
+     "seuils_geles": {
+      "validee": {
+       "mae_log_test_max": 0.05,
+       "r2_log_test_min": 0.9,
+       "reduction_mae_vs_persistance_min": 0.5,
+       "ic95_largeur_dc_max": 0.3
+      },
+      "fragile": {
+       "mae_log_test_max": 0.15,
+       "r2_log_test_min": 0.5,
+       "reduction_mae_vs_persistance_min": 0.2,
+       "ic95_largeur_dc_max": 1.0
+      }
+     },
+     "zero_fuite_etabli": false,
+     "metriques": null,
+     "raisons": [
+      "refus fuite/découpage : opt-in explicite absent : --enable-multi-references requis"
+     ],
+     "note": "ni loi, ni référence 4, ni régime, ni prédiction supérieure"
+    },
+    "note": "références apprises sur le bloc A déclaré, évaluées sur B jamais vu, domaine nommé seulement ; jamais de référence figée",
+    "seuils_protocole": {
+     "min_dimensions": 3,
+     "min_echelles": 4,
+     "span_ln_b_min": 1.0,
+     "s_abs_min": 0.05,
+     "mae_log_test_max": 0.15,
+     "reduction_mae_vs_persistance_min": 0.2,
+     "ic95_largeur_dc_max": 1.0,
+     "condition_jacobienne_max": 1000000.0
+    },
+    "colonnes_declarees": {
+     "dimension": "D",
+     "echelle_b": "b",
+     "observable_u": "u",
+     "observable_v": "v",
+     "condition": "condition",
+     "bloc": "bloc",
+     "serie": null
+    },
+    "normalisation_declaree": "chaque observable divisee par la mediane de ses ancres b=1 du bloc A seulement, facteur consigne ; D exposant total d'agregation declare 0..3 pas 0,5, lissage boite fractionnaire L=b^(D/3) par axe",
+    "decoupage_declare": {
+     "type": "temporel",
+     "colonne_bloc": "bloc",
+     "blocs_apprentissage_A": [
+      0.0
+     ],
+     "blocs_test_B": [
+      1.0
+     ],
+     "embargo": 0.0,
+     "conditions_partagees_autorisees": false,
+     "provenance": "annees 2000-2009 A, 2010-2019 B reservees, conditions annees distinctes"
+    },
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "raisons_refus": [
+     "opt-in explicite absent : --enable-multi-references requis"
+    ],
+    "source": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_primaire_temp_vent.csv",
+    "input_sha256": "d7a53ea0147515786da5e8cda99ea4654b9f4e530cce2a961d14da3e9a9fa390",
+    "provenance": "fichier fourni par l'appelant ; protocole externe haché, découpage/domaine/seuils déclarés par l'appelant, références apprises par le code sur le bloc A déclaré, aucune donnée ni référence embarquée",
+    "qualification_gouvernance": {
+     "version": "2.10.0-universel-propre-multi-references",
+     "lieu_logique": "avant C1-C5, apres la donnee",
+     "qualifie": true,
+     "raisons": [],
+     "avertissements": [],
+     "checks": [
+      {
+       "contrat": "support",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "n": 700,
+        "n_finis": 700,
+        "colonne": "u",
+        "n_finis_toutes_colonnes": 4200,
+        "n_cellules": 4200,
+        "colonnes_non_finies": [],
+        "constant": false,
+        "resolution": {
+         "span": 1.4864140406089423,
+         "resolution_declared": null,
+         "numerical_ulps": 32.0,
+         "representation_floor": 7.105427357601002e-15,
+         "effective_floor": 7.105427357601002e-15,
+         "unresolved": false,
+         "resolution_source": "representation_only"
+        },
+        "resolution_statut": "resolved_or_constant"
+       }
+      },
+      {
+       "contrat": "integrite_source",
+       "ok": true,
+       "bloquant": false,
+       "detail": {
+        "verified": true,
+        "expected": "cc10eb117c03391e0715262e08b63a5162ed781eed91abc96062c610e67c432c",
+        "canonical_sha256": "cc10eb117c03391e0715262e08b63a5162ed781eed91abc96062c610e67c432c",
+        "canonicalization": "only SCEAU_SHA256 digits zeroed",
+        "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+       }
+      },
+      {
+       "contrat": "contrat_nul",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "family": "none",
+        "n_requested": 0,
+        "seed": 0,
+        "alpha": 0.05,
+        "exchangeability": "undeclared",
+        "null_kinds": [],
+        "exchangeability_empirically_verified": false,
+        "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+        "p_resolution": null
+       }
+      },
+      {
+       "contrat": "temps_unites",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "order": "undeclared",
+        "dt": null,
+        "clock_provenance": null,
+        "clock_verified": false,
+        "physical_qualification": "NOT_ESTABLISHED"
+       }
+      },
+      {
+       "contrat": "selection_prospective",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "scope": "RETROSPECTIVE_FULL_INPUT",
+        "start_index": 0,
+        "end_index_exclusive": 700,
+        "n_selected_slots": 700,
+        "suffix_numeric_conversion": "NOT_APPLICABLE",
+        "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+        "causal_qualification": "NOT_ESTABLISHED",
+        "physical_qualification": "NOT_ESTABLISHED"
+       }
+      },
+      {
+       "contrat": "fenetre_theiler",
+       "ok": true,
+       "bloquant": true,
+       "detail": {
+        "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+        "samples": null
+       }
+      },
+      {
+       "contrat": "support_D2",
+       "ok": true,
+       "bloquant": false,
+       "detail": {
+        "status": "AVAILABLE_DESCRIPTIVE",
+        "value": null,
+        "pairs_eligible_directed": 486506
+       }
+      }
+     ],
+     "anciens_contrats_dormants": [
+      "--s55-axis",
+      "--s55-spectrum",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s57-multiflux",
+      "--prospective"
+     ],
+     "aucun_verdict_regime": true
+    },
+    "version_moteur": "2.10.0-universel-propre-multi-references",
+    "version_monolithe": "2.10.0-universel-propre-multi-references",
+    "monolithe_sha256": "9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2",
+    "schema_id": "tlog-clean-multi-references-v1",
+    "schema_classes": {
+     "multi_references": "flot couple deux observables, dc1/dc2 apprises separement sur A, evaluees sur B, refus non identifiable, statut calibre gradue hors echantillon seuils geles"
+    },
+    "calibrations_provenance": {
+     "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+     },
+     "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+     },
+     "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+     },
+     "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+     },
+     "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+     }
+    },
+    "contrat_route_effectif": {
+     "route": "--multi-references",
+     "schema_id": "tlog-clean-multi-references-v1",
+     "arguments_effectifs": {
+      "--input": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_primaire_temp_vent.csv",
+      "--column": "u",
+      "--protocol": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/protocole_refus_sans_optin.json",
+      "--output": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/sortie_refus_sans_optin.json",
+      "--order": "undeclared",
+      "--exchangeability": "undeclared"
+     },
+     "flags": [],
+     "n_null_effectif_max_par_type": 0,
+     "types_nuls_effectifs": [],
+     "ordre_declare": "undeclared",
+     "echangeabilite_declaree": "undeclared",
+     "allow_abbrev": false,
+     "colonne_effective": "u"
+    }
+   },
+   "csv": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/table_primaire_temp_vent.csv",
+   "protocole": "~/workspace/tlog-prive-niveau-superieur/checkpoints/multi_d_large/protocole_refus_sans_optin.json",
+   "stderr_queue": ""
+  }
+ },
+ "monolithe_sha256_apres": "9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2",
+ "monolithe_intact": true
+}

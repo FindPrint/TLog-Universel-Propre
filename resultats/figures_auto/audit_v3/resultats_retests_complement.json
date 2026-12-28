@@ -1,0 +1,182 @@
+{
+ "--null-surrogate|nan_explicite.csv": {
+  "rc": 1,
+  "out": {
+   "stdout_head": ""
+  },
+  "stderr_last": "ValueError: surrogate: 1 valeur(s) non finie(s) (NaN/Inf) refusées — aucun compactage silencieux autorisé"
+ },
+ "--estimators-29|nan_explicite.csv": {
+  "rc": 2,
+  "out": {
+   "version": "2.3.0-universel-complet-propre",
+   "schema_id": "tlog-unified-estimators29-v2",
+   "statut": "REFUS_VALEURS_MANQUANTES",
+   "colonne": "x",
+   "raison": "estimators_29: 1 valeur(s) non finie(s) (NaN/Inf) refusées — aucun compactage silencieux autorisé",
+   "verdict_regime": null,
+   "prediction": "NON_DEMONTREE"
+  },
+  "stderr_last": ""
+ },
+ "--blackbox|nan_explicite.csv": {
+  "rc": 0,
+  "out": {
+   "statut": "ABSTENTION_CONTINUITE",
+   "continuity": {
+    "n_total": 240,
+    "n_finite": 239,
+    "n_nan": 1,
+    "n_inf": 0,
+    "continuity_ratio": 0.9958333333333333,
+    "max_gap": 1,
+    "n_gaps": 1,
+    "contigu": false
+   },
+   "raison": "valeurs non finies présentes ; aucun compactage silencieux",
+   "verdict_regime": null,
+   "prediction": "NON_DEMONTREE",
+   "version": "2.3.0-universel-complet-propre",
+   "schema_id": "tlog-unified-blackbox-v2",
+   "colonne": "x"
+  },
+  "stderr_last": ""
+ },
+ "--cascade-null|nan_explicite.csv": {
+  "rc": 1,
+  "out": {
+   "stdout_head": ""
+  },
+  "stderr_last": "ValueError: cascade_null: 1 valeur(s) non finie(s) (NaN/Inf) refusées — aucun compactage silencieux autorisé"
+ },
+ "--v8-agents|nan_explicite.csv": {
+  "rc": 1,
+  "out": {
+   "stdout_head": ""
+  },
+  "stderr_last": "ValueError: v8_agents: 1 valeur(s) non finie(s) (NaN/Inf) refusées — aucun compactage silencieux autorisé"
+ },
+ "--evaluate-gates|nan_explicite.csv": {
+  "rc": 1,
+  "out": {
+   "stdout_head": ""
+  },
+  "stderr_last": "ValueError: evaluate_gates: 1 valeur(s) non finie(s) (NaN/Inf) refusées — aucun compactage silencieux autorisé"
+ },
+ "--null-surrogate|nan.csv": {
+  "rc": 0,
+  "out": {
+   "version": "2.3.0-universel-complet-propre",
+   "schema_id": "tlog-unified-null-surrogate-v2",
+   "colonne": "x",
+   "order": "undeclared",
+   "ordre_note": "ordre non déclaré (mode prudent)",
+   "surrogate": {
+    "method": "iaaft",
+    "seed": 20261228,
+    "n": 239,
+    "iterations": 13,
+    "mean_delta": 3.469446951953614e-18,
+    "std_ratio": 0.9999999999999999,
+    "spectral_amp_corr": 0.9999452117891015,
+    "lag1_orig": 0.9277211120929197,
+    "lag1_surr": 0.9223228893312369,
+    "lag1_abs_delta": 0.0053982227616828915,
+    "surrogate_sample_head": [
+     -0.695403,
+     -1.199621,
+     -0.992506,
+     -1.04243,
+     -1.039965,
+     -1.003158,
+     -0.603544,
+     -0.465066
+    ],
+    "surrogate_sha256": "2190f4b705c6f294262cf156a85fae7637827070dac725ac5cc9be9a92887914"
+   },
+   "verdict_regime": null,
+   "prediction": "NON_DEMONTREE"
+  },
+  "stderr_last": ""
+ },
+ "--blackbox|nan.csv": {
+  "rc": 0,
+  "out": {
+   "statut": "OK_DESCRIPTIF",
+   "order": "undeclared",
+   "continuity": {
+    "n_total": 239,
+    "n_finite": 239,
+    "n_nan": 0,
+    "n_inf": 0,
+    "continuity_ratio": 1.0,
+    "max_gap": 0,
+    "n_gaps": 0,
+    "contigu": true
+   },
+   "acf": {
+    "tau_int": 7.325215464190434,
+    "tau_1e": 4.473715523715772,
+    "lag1": 0.9277211120929197,
+    "n_eff": 32.627026627183824,
+    "deg_constant": false
+   },
+   "ancres_separees_sans_moyenne": {
+    "saturation": {
+     "higuchi_fd": 1.212439718761641,
+     "tlog_higuchi": -15.265972279013821
+    },
+    "criticite": {
+     "dfa_alpha": 1.2375916851087705,
+     "dfa_dim": 1.7624083148912295,
+     "tlog_dfa": -12.254089307603191
+    },
+    "divergence": {
+     "twonn_takens_m3": 2.376929255407156,
+     "pca_participation_ratio": 2.0562182547632415,
+     "tlog_twonn": -8.888687774969048
+    },
+    "dynamique_complexite": {
+     "sample_entropy_m2": 1.0400849492208195
+    },
+    "null_reference": {
+     "beta": 0.3564264068353538,
+     "r2": 0.03432483821985133,
+     "applicable": false,
+     "note": "contrôle d'applicabilité non bloquant (R^2 >= 0.5 et beta dans [1, 3])"
+    }
+   },
+   "cisaillement_inter_ancres_delta": 1.164489536645515,
+   "non_convergence_est_un_signal": true,
+   "null_iaaft": {
+    "n_null": 2,
+    "rang_higuchi_pct": 100.0,
+    "rang_sample_entropy_pct": 100.0
+   },
+   "tlog_note": "T_log(n,d) = (d-4)*log(n) évalué par ancre ; référence 4 non démontrée",
+   "verdict_regime": null,
+   "prediction": "NON_DEMONTREE",
+   "version": "2.3.0-universel-complet-propre",
+   "schema_id": "tlog-unified-blackbox-v2",
+   "colonne": "x"
+  },
+  "stderr_last": ""
+ },
+ "_dfa_mapping": {
+  "alpha_blanc": 0.4344083510207427,
+  "d_v3_3_moins_alpha": 2.5655916489792574,
+  "d_correct_alpha_le_1_2_moins_alpha": 1.5655916489792574,
+  "alpha_sine": 1.2574427058426958,
+  "d_v3": 1.7425572941573042
+ },
+ "_v8_moyenne_verifiee": {
+  "phi_sine": [
+   0.4776829691447666,
+   1.1983635203598166,
+   2.6297610766596824
+  ],
+  "moyenne": 1.4352691887214217,
+  "score_a_c_rapporte": 1.4352691887214217,
+  "ancres_moyennees_rapporte": false
+ }
+}

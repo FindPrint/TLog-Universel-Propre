@@ -1,0 +1,141 @@
+{
+ "S1_transition": {
+  "etiquette": "ABSTENTION_POINT",
+  "seuil": 40.1003,
+  "zone": [
+   39.8496,
+   55.137800000000006
+  ],
+  "route": "bruite_scan",
+  "statut": "LECTURE",
+  "cascade_seuils": [
+   40.1003,
+   55.1378
+  ],
+  "qui_mene": [
+   {
+    "nom": "flux_A",
+    "seuil_pct": 40.0,
+    "seuil_controle": 40.1003,
+    "score": 4.27808684053975,
+    "rang_arrivee": 1,
+    "role": "mene"
+   },
+   {
+    "nom": "flux_B",
+    "seuil_pct": 55.0,
+    "seuil_controle": 55.1378,
+    "score": 3.220424742700289,
+    "rang_arrivee": 2,
+    "role": "suit_dernier"
+   }
+  ],
+  "verdict_regime": null,
+  "ancres_vals": {
+   "C1": 0.42351131427211847,
+   "C2": 1.1203458386796437,
+   "C3": 1.590993715725764,
+   "C4": 3.978147624270721,
+   "C5": 6.0,
+   "C6": 0.8960816304348459,
+   "C7": null,
+   "C8": null
+  }
+ },
+ "S2_stationnaire": {
+  "etiquette": "ABSTENTION_POINT",
+  "seuil": 12.0301,
+  "zone": [
+   12.0301,
+   79.6992
+  ],
+  "route": "bruite_scan",
+  "statut": "LECTURE",
+  "cascade_seuils": [
+   79.9499,
+   82.7068
+  ],
+  "qui_mene": [
+   {
+    "nom": "flux_A",
+    "seuil_pct": 89.0,
+    "seuil_controle": 89.2231,
+    "score": 0.30375921437278963,
+    "rang_arrivee": 1,
+    "role": "mene"
+   }
+  ],
+  "verdict_regime": null,
+  "ancres_vals": {
+   "C1": 0.019392583575607164,
+   "C2": 1.052430246866719,
+   "C3": 1.400398308755135,
+   "C4": 0.40936429227093535,
+   "C5": 6.0,
+   "C6": 0.7170183432323365,
+   "C7": null,
+   "C8": null
+  }
+ },
+ "S3_sigmoide": {
+  "etiquette": "ABSTENTION_POINT",
+  "seuil": 51.1278,
+  "zone": [
+   40.12536,
+   61.1529
+  ],
+  "route": "bruite_scan",
+  "statut": "LECTURE",
+  "cascade_seuils": [
+   27.8195,
+   40.3509,
+   50.8772,
+   61.1529,
+   65.6642
+  ],
+  "qui_mene": [
+   {
+    "nom": "flux_C",
+    "seuil_pct": 10.5,
+    "seuil_controle": 10.5263,
+    "score": 0.401878122017551,
+    "rang_arrivee": 1,
+    "role": "mene"
+   },
+   {
+    "nom": "flux_A",
+    "seuil_pct": 50.75,
+    "seuil_controle": 50.8772,
+    "score": 5.468971768142005,
+    "rang_arrivee": 2,
+    "role": "suit"
+   },
+   {
+    "nom": "flux_B",
+    "seuil_pct": 51.0,
+    "seuil_controle": 51.1278,
+    "score": 4.448189609096229,
+    "rang_arrivee": 3,
+    "role": "suit_dernier"
+   }
+  ],
+  "verdict_regime": null,
+  "ancres_vals": {
+   "C1": -0.03425311893917583,
+   "C2": 1.239696499768514,
+   "C3": 1.4120622045406763,
+   "C4": 4.324231017231139,
+   "C5": 3.5,
+   "C6": 0.7726061094385739,
+   "C7": null,
+   "C8": null
+  }
+ },
+ "S4_reel_solaire": {
+  "etiquette": "LECTURE_SANS_SEUIL",
+  "seuil": null,
+  "zone": null,
+  "n": 3335,
+  "verdict_regime": null
+ }
+}
