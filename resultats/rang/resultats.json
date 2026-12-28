@@ -1,0 +1,361 @@
+{
+  "protocole": "checkpoints/rang/PROTOCOLE.md",
+  "protocole_sha256": "700dca5d18d5b2e1593bf8a68a7eb631a2aa8d7fa96f06f2f56f805e5faf7f66",
+  "traits_source": "checkpoints/dev15/3_transfert/traits_positions.csv",
+  "traits_sha256": "d0ef0c47a4d1837fd5304c7d4db9b941d7e77ea09c37f3cfdf79a5bc584aba59",
+  "monolithe_sha256": "1f75adfeee84fa444e1ba2a6adca7e39ddc75616a6615cce2806c1ff5b8b6333",
+  "formule": "pn_rang_score_traits section 33 : C2 Higuchi (+), C4 lag1 (-), C6 SampleEn (+), standardisation par A, composite moyenne z, rang percentile midrank contre A",
+  "domaines": {
+    "climat": {
+      "n": 94,
+      "evenements": 6
+    },
+    "solaire": {
+      "n": 512,
+      "evenements": 33
+    },
+    "finance": {
+      "n": 281,
+      "evenements": 31
+    }
+  },
+  "paires": [
+    {
+      "calibration_A": "climat",
+      "test_B": "solaire",
+      "n_A": 94,
+      "n_B": 512,
+      "evenements_B": 33,
+      "prevalence_B": 0.064453125,
+      "auc_rang_B": 0.7797494780793319,
+      "rang_median_B": 50.0,
+      "couverture_quantile": {
+        "q50": {
+          "fraction_b_rang_le_q": 0.53125,
+          "cible_nominale": 0.5,
+          "ecart_points": 3.125
+        },
+        "q80": {
+          "fraction_b_rang_le_q": 0.7578125,
+          "cible_nominale": 0.8,
+          "ecart_points": -4.21875
+        },
+        "q90": {
+          "fraction_b_rang_le_q": 0.87109375,
+          "cible_nominale": 0.9,
+          "ecart_points": -2.890625
+        },
+        "q95": {
+          "fraction_b_rang_le_q": 0.908203125,
+          "cible_nominale": 0.95,
+          "ecart_points": -4.1796875
+        }
+      },
+      "taux_evenement_par_bande_rang": {
+        "[0,50)": {
+          "n": 253,
+          "evenements": 3,
+          "taux_evenement": 0.011857707509881422
+        },
+        "[50,80)": {
+          "n": 135,
+          "evenements": 13,
+          "taux_evenement": 0.0962962962962963
+        },
+        "[80,90)": {
+          "n": 58,
+          "evenements": 5,
+          "taux_evenement": 0.08620689655172414
+        },
+        "[90,100)": {
+          "n": 66,
+          "evenements": 12,
+          "taux_evenement": 0.18181818181818182
+        }
+      }
+    },
+    {
+      "calibration_A": "climat",
+      "test_B": "finance",
+      "n_A": 94,
+      "n_B": 281,
+      "evenements_B": 31,
+      "prevalence_B": 0.1103202846975089,
+      "auc_rang_B": 0.5788387096774193,
+      "rang_median_B": 0.0,
+      "couverture_quantile": {
+        "q50": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.5,
+          "ecart_points": 50.0
+        },
+        "q80": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.8,
+          "ecart_points": 20.0
+        },
+        "q90": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.9,
+          "ecart_points": 10.0
+        },
+        "q95": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.95,
+          "ecart_points": 5.0
+        }
+      },
+      "taux_evenement_par_bande_rang": {
+        "[0,50)": {
+          "n": 281,
+          "evenements": 31,
+          "taux_evenement": 0.1103202846975089
+        },
+        "[50,80)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[80,90)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[90,100)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        }
+      }
+    },
+    {
+      "calibration_A": "solaire",
+      "test_B": "climat",
+      "n_A": 512,
+      "n_B": 94,
+      "evenements_B": 6,
+      "prevalence_B": 0.06382978723404255,
+      "auc_rang_B": 0.8721590909090909,
+      "rang_median_B": 57.03125,
+      "couverture_quantile": {
+        "q50": {
+          "fraction_b_rang_le_q": 0.3829787234042553,
+          "cible_nominale": 0.5,
+          "ecart_points": -11.702127659574465
+        },
+        "q80": {
+          "fraction_b_rang_le_q": 0.776595744680851,
+          "cible_nominale": 0.8,
+          "ecart_points": -2.340425531914903
+        },
+        "q90": {
+          "fraction_b_rang_le_q": 0.9042553191489362,
+          "cible_nominale": 0.9,
+          "ecart_points": 0.4255319148936252
+        },
+        "q95": {
+          "fraction_b_rang_le_q": 0.9893617021276596,
+          "cible_nominale": 0.95,
+          "ecart_points": 3.9361702127659584
+        }
+      },
+      "taux_evenement_par_bande_rang": {
+        "[0,50)": {
+          "n": 36,
+          "evenements": 0,
+          "taux_evenement": 0.0
+        },
+        "[50,80)": {
+          "n": 37,
+          "evenements": 2,
+          "taux_evenement": 0.05405405405405406
+        },
+        "[80,90)": {
+          "n": 12,
+          "evenements": 1,
+          "taux_evenement": 0.08333333333333333
+        },
+        "[90,100)": {
+          "n": 9,
+          "evenements": 3,
+          "taux_evenement": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "calibration_A": "solaire",
+      "test_B": "finance",
+      "n_A": 512,
+      "n_B": 281,
+      "evenements_B": 31,
+      "prevalence_B": 0.1103202846975089,
+      "auc_rang_B": 0.591741935483871,
+      "rang_median_B": 0.0,
+      "couverture_quantile": {
+        "q50": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.5,
+          "ecart_points": 50.0
+        },
+        "q80": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.8,
+          "ecart_points": 20.0
+        },
+        "q90": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.9,
+          "ecart_points": 10.0
+        },
+        "q95": {
+          "fraction_b_rang_le_q": 1.0,
+          "cible_nominale": 0.95,
+          "ecart_points": 5.0
+        }
+      },
+      "taux_evenement_par_bande_rang": {
+        "[0,50)": {
+          "n": 281,
+          "evenements": 31,
+          "taux_evenement": 0.1103202846975089
+        },
+        "[50,80)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[80,90)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[90,100)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        }
+      }
+    },
+    {
+      "calibration_A": "finance",
+      "test_B": "climat",
+      "n_A": 281,
+      "n_B": 94,
+      "evenements_B": 6,
+      "prevalence_B": 0.06382978723404255,
+      "auc_rang_B": 0.5397727272727273,
+      "rang_median_B": 100.0,
+      "couverture_quantile": {
+        "q50": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.5,
+          "ecart_points": -50.0
+        },
+        "q80": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.8,
+          "ecart_points": -80.0
+        },
+        "q90": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.9,
+          "ecart_points": -90.0
+        },
+        "q95": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.95,
+          "ecart_points": -95.0
+        }
+      },
+      "taux_evenement_par_bande_rang": {
+        "[0,50)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[50,80)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[80,90)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[90,100)": {
+          "n": 94,
+          "evenements": 6,
+          "taux_evenement": 0.06382978723404255
+        }
+      }
+    },
+    {
+      "calibration_A": "finance",
+      "test_B": "solaire",
+      "n_A": 281,
+      "n_B": 512,
+      "evenements_B": 33,
+      "prevalence_B": 0.064453125,
+      "auc_rang_B": 0.5093945720250522,
+      "rang_median_B": 100.0,
+      "couverture_quantile": {
+        "q50": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.5,
+          "ecart_points": -50.0
+        },
+        "q80": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.8,
+          "ecart_points": -80.0
+        },
+        "q90": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.9,
+          "ecart_points": -90.0
+        },
+        "q95": {
+          "fraction_b_rang_le_q": 0.0,
+          "cible_nominale": 0.95,
+          "ecart_points": -95.0
+        }
+      },
+      "taux_evenement_par_bande_rang": {
+        "[0,50)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[50,80)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[80,90)": {
+          "n": 0,
+          "evenements": 0,
+          "taux_evenement": null
+        },
+        "[90,100)": {
+          "n": 512,
+          "evenements": 33,
+          "taux_evenement": 0.064453125
+        }
+      }
+    }
+  ],
+  "mediane_auc_B": 0.5852903225806452,
+  "paires_auc_ge_070": 2,
+  "critere_produit_rang": "mediane AUC_B >= 0,70 ET >= 4/6 paires >= 0,70",
+  "produit_rang_tenu": false,
+  "couverture_ecart_abs_median_points": {
+    "q50": 50.0,
+    "q80": 20.0,
+    "q90": 10.0,
+    "q95": 5.0
+  },
+  "alarme": null,
+  "verdict_regime": null,
+  "note": "rang seulement ; couverture = décalage de distribution B contre référence A, pas une alarme ; fenêtres chevauchantes, AUC descriptifs, événement par construction"
+}

@@ -1,0 +1,706 @@
+{
+  "protocole_sha256": "9a0d1605f7bc17499eb311e6cc10cc335c2e8035ead0e297958a73bc5acb01a5",
+  "monolithe": "~/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py",
+  "monolithe_sha256_avant": "dd024074d2dc2ddabac80ea5670b2e92d2d8e06533d69380998721a895ce2d35",
+  "monolithe_sha256_apres": "dd024074d2dc2ddabac80ea5670b2e92d2d8e06533d69380998721a895ce2d35",
+  "seuils_geles": {
+    "min_dimensions": 3,
+    "min_echelles": 4,
+    "span_ln_b_min": 1.0,
+    "tolerance_reference": 0.25,
+    "tolerance_pente_s": 0.15,
+    "s_abs_min": 0.2,
+    "rmse_ratio_libre_pentes_libres_max": 2.0,
+    "rmse_ratio_fixe_libre_max": 2.0
+  },
+  "meta": {
+    "grille_manifest": {
+      "source": "Open-Meteo Historical Weather API, réanalyse ERA5 (ECMWF/Copernicus) servie par Open-Meteo, CC BY 4.0 avec attribution",
+      "nature": "réanalyse, pas mesure de station directe",
+      "requetes": [
+        {
+          "latitude_demandee": -55,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55,-55&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4779398,
+          "sha256_reponse": "fd917751fa5a1bbf3dd13d423884a9a09b018777ee4c5b9a2e8306283d978809"
+        },
+        {
+          "latitude_demandee": -45,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45,-45&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4833265,
+          "sha256_reponse": "002e8f56ce1ce7f04a352876579fd75450a2690da1368d6d427dce45892b302e"
+        },
+        {
+          "latitude_demandee": -35,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35,-35&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4926808,
+          "sha256_reponse": "fca699565b7cb58df360719caa119ca26b4b25afd32c415bf0d5b7aea8efacfe"
+        },
+        {
+          "latitude_demandee": -25,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25,-25&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4921349,
+          "sha256_reponse": "6612ead72261105902a2517511eac1473c6be6013527fa0e376dd44c777e3e74"
+        },
+        {
+          "latitude_demandee": -15,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15,-15&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4918831,
+          "sha256_reponse": "bb6d772b3c4bec37bcd6efb4cf5519e77e832db6882578b505acfc7addce5e8a"
+        },
+        {
+          "latitude_demandee": -5,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4909899,
+          "sha256_reponse": "233f1f0d59ad2267d6da99d77350051a505a5f434f9aeee2b150e70f21ef23d0"
+        },
+        {
+          "latitude_demandee": 5,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4932435,
+          "sha256_reponse": "7ab4128a575cac63c56fe728571b44c559c0590a72e40ae2b9aa059531b7980b"
+        },
+        {
+          "latitude_demandee": 15,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4919808,
+          "sha256_reponse": "636b53e403b0126da0d36232b3cfc177c5f611f95935f5ba0b524648d130c172"
+        },
+        {
+          "latitude_demandee": 25,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4915240,
+          "sha256_reponse": "81d35dabbb5f5cc112cf74272e75da7252da20b251a6e6068a2a696b485e3475"
+        },
+        {
+          "latitude_demandee": 35,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4899734,
+          "sha256_reponse": "f534177fffdcb9cc29307184ac76343ea89ee770b96abfda4c1625941722a552"
+        },
+        {
+          "latitude_demandee": 45,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45,45&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4871630,
+          "sha256_reponse": "b3ebfbdbce6fb9a31c3bc9b395ecb3e97972feb31f279d7c50b68e8ee46b606f"
+        },
+        {
+          "latitude_demandee": 55,
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55&longitude=-180,-165,-150,-135,-120,-105,-90,-75,-60,-45,-30,-15,0,15,30,45,60,75,90,105,120,135,150,165&start_date=2000-01-01&end_date=2019-12-31&daily=temperature_2m_mean,precipitation_sum,wind_speed_10m_max&models=era5&timezone=UTC",
+          "octets": 4863289,
+          "sha256_reponse": "2a8e1e958eb2c8bebccec64454baa87810d541155faa7bcb727f216973b17384"
+        }
+      ],
+      "grille_mensuelle": {
+        "fichier": "grille_mensuelle.npz",
+        "sha256": "e91ee64db6c9ed7307993df2dcac8cc9867063232bd9d93a3d4efd0f3eb59a66",
+        "forme_par_variable": [
+          240,
+          12,
+          24
+        ],
+        "mois": "2000-01 a 2019-12, moyennes mensuelles des valeurs journalières"
+      }
+    },
+    "grille_codes_condition": {
+      "1": "temperature_2m_mean_moitie1",
+      "2": "temperature_2m_mean_moitie2",
+      "3": "precipitation_sum_moitie1",
+      "4": "precipitation_sum_moitie2",
+      "5": "wind_speed_10m_max_moitie1",
+      "6": "wind_speed_10m_max_moitie2"
+    },
+    "series_provenance_copies": {
+      "solaire": {
+        "source_atelier": "checkpoints/dev12/data/solaire.csv",
+        "copie": "serie_solaire.csv",
+        "sha256": "3e5f4964ddbef70f2cd32e54a0d6d2cd908976d98505bd88ddc70204a045faf1",
+        "provenance_copie": "provenance_solaire.json",
+        "n": 3335
+      },
+      "climat": {
+        "source_atelier": "checkpoints/dev12/data/climat_t_valeur.csv",
+        "copie": "serie_climat.csv",
+        "sha256": "82d6a67cb727424102cf94e6f26af69400051f00f80935e777f20b8a592a4ab1",
+        "provenance_copie": "provenance_climat.json",
+        "n": 825
+      },
+      "finance": {
+        "source_atelier": "checkpoints/dev12/data/finance_t_valeur.csv",
+        "copie": "serie_finance.csv",
+        "sha256": "f2df92e6c0113dddb4bb9fef30f88cbfe0b93f6f3bcf0c241ef9f4c5d4a95457",
+        "provenance_copie": "provenance_finance.json",
+        "n": 1408
+      },
+      "hydrologie": {
+        "source_atelier": "checkpoints/dev22/3_rang/data/hydrologie_debit.csv",
+        "copie": "serie_hydrologie.csv",
+        "sha256": "2c818f91f2ed1f20e60515208083ec07aa81d409bdc36eb4779496355084c878",
+        "provenance_copie": "provenance_hydrologie.md",
+        "n": 1512
+      }
+    }
+  },
+  "resultats": [
+    {
+      "cas": "G1_mecanisme_bloc_B",
+      "rc": 0,
+      "statut": "TLOG_NON_DEMONTRE",
+      "R_libre": 0.07376646724149931,
+      "s_libre": 0.7148008264680302,
+      "rmse_libre": 0.18566717723804257,
+      "ratio_libre_pentes": 1.1044736693392627,
+      "ratio_fixe_libre": 2.7166545893599543,
+      "ic95_R": [
+        -0.38308058571330295,
+        0.5306135201963016
+      ],
+      "echecs": [
+        "pente s libre 0.7148 hors tolérance 0.15 de 1.0000",
+        "RMSE référence fixée 2.72 fois le libre (max 2)"
+      ],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": 0.0,
+        "s": 1.0,
+        "type": "reference_declaree",
+        "provenance": "opérateur moyenne de bloc déclaré : Var(moyenne de b^D valeurs indépendantes même variance) = sigma2 b^(-D), donc s=1, R=0 ; mécanisme sans corrélation, champ réel corrélé nommé"
+      },
+      "tension": null,
+      "input_sha256": "527d98c2ae5deada6c882f3161d83f360d9017f5d73714244f6eeb9bdeeb2807",
+      "stderr": null
+    },
+    {
+      "cas": "G2_calibre_A_vers_B",
+      "rc": 0,
+      "statut": "TLOG_EVALUE_CALIBRE_DOMAINE_NOMME",
+      "R_libre": 0.07376646724149931,
+      "s_libre": 0.7148008264680302,
+      "rmse_libre": 0.18566717723804257,
+      "ratio_libre_pentes": 1.1044736693392625,
+      "ratio_fixe_libre": 1.1776985130706623,
+      "ic95_R": [
+        -0.3830805857133013,
+        0.5306135201962999
+      ],
+      "echecs": [],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": 0.20748511550425644,
+        "s": 0.8200822549033263,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "champ grillé ERA5 blocs D=1/2/3, même construction, période B",
+        "jeu_A": {
+          "id": "grille_A",
+          "sha256": "6e9028fdc9125274c95ead08e5600231b74fa5c6f82f85f981a0f63fc49140a2"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": {
+        "1.0": {
+          "D": 1.0,
+          "tension": 1.1645135616532476,
+          "signe": "divergence",
+          "ln_b_span": 1.791759469228055
+        },
+        "2.0": {
+          "D": 2.0,
+          "tension": 2.6339037074221783,
+          "signe": "divergence",
+          "ln_b_span": 1.791759469228055
+        },
+        "3.0": {
+          "D": 3.0,
+          "tension": 4.103293853191109,
+          "signe": "divergence",
+          "ln_b_span": 1.791759469228055
+        }
+      },
+      "input_sha256": "527d98c2ae5deada6c882f3161d83f360d9017f5d73714244f6eeb9bdeeb2807",
+      "stderr": null,
+      "appris_A": {
+        "R": 0.20748511550425644,
+        "s": 0.8200822549033263,
+        "rmse": 0.19392312910734594
+      }
+    },
+    {
+      "cas": "G3_refus_sans_conditions",
+      "rc": 2,
+      "statut": "REFUSE_CONDITIONS_ABSENTES",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": null,
+      "raisons_refus": [
+        "référence absente : opérateur/interaction non déclaré ; calibration externe absente"
+      ],
+      "garde_m": null,
+      "reference": {},
+      "tension": null,
+      "input_sha256": "527d98c2ae5deada6c882f3161d83f360d9017f5d73714244f6eeb9bdeeb2807",
+      "stderr": null
+    },
+    {
+      "cas": "G4_refus_meme_jeu",
+      "rc": 2,
+      "statut": "REFUSE_CONDITIONS_ABSENTES",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": null,
+      "raisons_refus": [
+        "référence absente : opérateur/interaction non déclaré ; jeu A de calibration identique au jeu B testé (même SHA) : séparation requise"
+      ],
+      "garde_m": null,
+      "reference": {},
+      "tension": null,
+      "input_sha256": "527d98c2ae5deada6c882f3161d83f360d9017f5d73714244f6eeb9bdeeb2807",
+      "stderr": null
+    },
+    {
+      "cas": "M_solaire_calibre_A_vers_B",
+      "rc": 0,
+      "statut": "TLOG_EVALUE_CALIBRE_DOMAINE_NOMME",
+      "R_libre": -0.18909421039437083,
+      "s_libre": -0.28772807983735493,
+      "rmse_libre": 0.15415538403634338,
+      "ratio_libre_pentes": 1.0036815195896642,
+      "ratio_fixe_libre": 1.104003346903722,
+      "ic95_R": [
+        -0.6548880109096334,
+        0.27669959012089185
+      ],
+      "echecs": [],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": -0.26302065214511383,
+        "s": -0.2458919518204461,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "même série solaire, même construction p/b, seconde moitié temporelle seulement",
+        "jeu_A": {
+          "id": "moment_solaire_A",
+          "sha256": "bce05a7e54aab9d479ec95670b581f5542782884b4e01c9e5460da3780a5545d"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": {
+        "0.5": {
+          "D": 0.5,
+          "tension": -0.5962684854534883,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "1.0": {
+          "D": 1.0,
+          "tension": -0.986997415120839,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "1.5": {
+          "D": 1.5,
+          "tension": -1.3777263447881896,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "2.0": {
+          "D": 2.0,
+          "tension": -1.76845527445554,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "3.0": {
+          "D": 3.0,
+          "tension": -2.549913133790241,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        }
+      },
+      "input_sha256": "92ed6f8ed6f2e60fa9d508336d901ea596439aee5c7f775933f111b7574c5599",
+      "stderr": null,
+      "appris_A": {
+        "R": -0.26302065214511383,
+        "s": -0.2458919518204461,
+        "rmse": 0.14507555298658953
+      },
+      "n_serie": 3335
+    },
+    {
+      "cas": "M_solaire_refus_sans_conditions",
+      "rc": 2,
+      "statut": "REFUSE_CONDITIONS_ABSENTES",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": null,
+      "raisons_refus": [
+        "référence absente : opérateur/interaction non déclaré ; calibration externe absente"
+      ],
+      "garde_m": null,
+      "reference": {},
+      "tension": null,
+      "input_sha256": "92ed6f8ed6f2e60fa9d508336d901ea596439aee5c7f775933f111b7574c5599",
+      "stderr": null
+    },
+    {
+      "cas": "M_climat_calibre_A_vers_B",
+      "rc": 0,
+      "statut": "TLOG_EVALUE_CALIBRE_DOMAINE_NOMME",
+      "R_libre": -0.20957028514947576,
+      "s_libre": -0.24780122653244877,
+      "rmse_libre": 0.5501215106266435,
+      "ratio_libre_pentes": 1.0001529692458828,
+      "ratio_fixe_libre": 1.1420636270748148,
+      "ic95_R": [
+        -0.6134525692332298,
+        0.19431199893427828
+      ],
+      "echecs": [],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": -0.20232549281580173,
+        "s": -0.10714909057544161,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "même série climat, même construction p/b, seconde moitié temporelle seulement",
+        "jeu_A": {
+          "id": "moment_climat_A",
+          "sha256": "5129ab0c027daa949e83dd3949972e721e63e9260fcf36bf56953b229ee6037a"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": {
+        "0.5": {
+          "D": 0.5,
+          "tension": -0.23915979418969507,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "1.0": {
+          "D": 1.0,
+          "tension": -0.4094225830504856,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "1.5": {
+          "D": 1.5,
+          "tension": -0.5796853719112762,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "2.0": {
+          "D": 2.0,
+          "tension": -0.7499481607720667,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "3.0": {
+          "D": 3.0,
+          "tension": -1.0904737384936478,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        }
+      },
+      "input_sha256": "5c03a92307b5743c75df70bc51d5c4af6e9444f88df5709587b781f12e7a19d7",
+      "stderr": null,
+      "appris_A": {
+        "R": -0.20232549281580173,
+        "s": -0.10714909057544161,
+        "rmse": 0.7295548320955076
+      },
+      "n_serie": 825
+    },
+    {
+      "cas": "M_climat_refus_sans_conditions",
+      "rc": 2,
+      "statut": "REFUSE_CONDITIONS_ABSENTES",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": null,
+      "raisons_refus": [
+        "référence absente : opérateur/interaction non déclaré ; calibration externe absente"
+      ],
+      "garde_m": null,
+      "reference": {},
+      "tension": null,
+      "input_sha256": "5c03a92307b5743c75df70bc51d5c4af6e9444f88df5709587b781f12e7a19d7",
+      "stderr": null
+    },
+    {
+      "cas": "M_finance_calibre_A_vers_B",
+      "rc": 0,
+      "statut": "TLOG_EVALUE_CALIBRE_DOMAINE_NOMME",
+      "R_libre": -0.014546047736929536,
+      "s_libre": -0.49928000838998154,
+      "rmse_libre": 0.03220754476471942,
+      "ratio_libre_pentes": 1.0094455681420966,
+      "ratio_fixe_libre": 1.5325270542914025,
+      "ic95_R": [
+        -0.0856949008111224,
+        0.05660280533726332
+      ],
+      "echecs": [],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": -0.019668406443658717,
+        "s": -0.4790730123419831,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "même série finance, même construction p/b, seconde moitié temporelle seulement",
+        "jeu_A": {
+          "id": "moment_finance_A",
+          "sha256": "ea5e2d36b8178e4ec1c4bcb69f159258484dbdca3a71a5d88d01fe720d58a378"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": {
+        "0.5": {
+          "D": 0.5,
+          "tension": -0.7912054496203388,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "1.0": {
+          "D": 1.0,
+          "tension": -1.5524653605652226,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "1.5": {
+          "D": 1.5,
+          "tension": -2.3137252715101067,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "2.0": {
+          "D": 2.0,
+          "tension": -3.07498518245499,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        },
+        "3.0": {
+          "D": 3.0,
+          "tension": -4.597505004344758,
+          "signe": "divergence",
+          "ln_b_span": 3.1780538303479453
+        }
+      },
+      "input_sha256": "61cf4c4dc65b0c51e6f50aae3e1eac6458dfe4e5df3e2bf5783bd28414cd6c5e",
+      "stderr": null,
+      "appris_A": {
+        "R": -0.019668406443658717,
+        "s": -0.4790730123419831,
+        "rmse": 0.05734759176150444
+      },
+      "n_serie": 1408
+    },
+    {
+      "cas": "M_finance_refus_sans_conditions",
+      "rc": 2,
+      "statut": "REFUSE_CONDITIONS_ABSENTES",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": null,
+      "raisons_refus": [
+        "référence absente : opérateur/interaction non déclaré ; calibration externe absente"
+      ],
+      "garde_m": null,
+      "reference": {},
+      "tension": null,
+      "input_sha256": "61cf4c4dc65b0c51e6f50aae3e1eac6458dfe4e5df3e2bf5783bd28414cd6c5e",
+      "stderr": null
+    },
+    {
+      "cas": "M_hydrologie_calibre_A_vers_B",
+      "rc": 0,
+      "statut": "TLOG_NON_DEMONTRE",
+      "R_libre": null,
+      "s_libre": -0.11992651191975323,
+      "rmse_libre": 0.31110608460537564,
+      "ratio_libre_pentes": 1.000199085773935,
+      "ratio_fixe_libre": 1.074216104447834,
+      "ic95_R": null,
+      "echecs": [
+        "pente s libre -0.1199 sous le plancher 0.2 : référence non identifiable, leurre sans axe possible"
+      ],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": -0.3400029695428177,
+        "s": -0.04522090565718351,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "même série hydrologie, même construction p/b, seconde moitié temporelle seulement",
+        "jeu_A": {
+          "id": "moment_hydrologie_A",
+          "sha256": "504ca82952bf045e17b5791f111255956a6baaeda629763025884ac4123d7bf4"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": null,
+      "input_sha256": "6acb4c992daa5839b786aec8f67a8223159210426c042f3c9426e4c4d22a5873",
+      "stderr": null,
+      "appris_A": {
+        "R": -0.3400029695428177,
+        "s": -0.04522090565718351,
+        "rmse": 0.34705123223489326
+      },
+      "n_serie": 1512
+    },
+    {
+      "cas": "M_hydrologie_refus_sans_conditions",
+      "rc": 2,
+      "statut": "REFUSE_CONDITIONS_ABSENTES",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": null,
+      "raisons_refus": [
+        "référence absente : opérateur/interaction non déclaré ; calibration externe absente"
+      ],
+      "garde_m": null,
+      "reference": {},
+      "tension": null,
+      "input_sha256": "6acb4c992daa5839b786aec8f67a8223159210426c042f3c9426e4c4d22a5873",
+      "stderr": null
+    },
+    {
+      "cas": "M_transfert_solaire_vers_finance",
+      "rc": 0,
+      "statut": "TLOG_NON_DEMONTRE",
+      "R_libre": -0.014546047736929536,
+      "s_libre": -0.49928000838998154,
+      "rmse_libre": 0.03220754476471942,
+      "ratio_libre_pentes": 1.0094455681420966,
+      "ratio_fixe_libre": 13.73177902537796,
+      "ic95_R": [
+        -0.0856949008111224,
+        0.05660280533726332
+      ],
+      "echecs": [
+        "pente s libre -0.4993 hors tolérance 0.15 de -0.2459",
+        "RMSE référence fixée 13.73 fois le libre (max 2)"
+      ],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": -0.26302065214511383,
+        "s": -0.2458919518204461,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "même série solaire, même construction p/b, seconde moitié temporelle seulement",
+        "jeu_A": {
+          "id": "moment_solaire_A",
+          "sha256": "bce05a7e54aab9d479ec95670b581f5542782884b4e01c9e5460da3780a5545d"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": null,
+      "input_sha256": "61cf4c4dc65b0c51e6f50aae3e1eac6458dfe4e5df3e2bf5783bd28414cd6c5e",
+      "stderr": null,
+      "descriptif_controle": true
+    },
+    {
+      "cas": "M_transfert_finance_vers_solaire",
+      "rc": 0,
+      "statut": "TLOG_NON_DEMONTRE",
+      "R_libre": -0.18909421039437083,
+      "s_libre": -0.28772807983735493,
+      "rmse_libre": 0.15415538403634338,
+      "ratio_libre_pentes": 1.0036815195896642,
+      "ratio_fixe_libre": 2.3721931816133877,
+      "ic95_R": [
+        -0.6548880109096334,
+        0.27669959012089185
+      ],
+      "echecs": [
+        "pente s libre -0.2877 hors tolérance 0.15 de -0.4791",
+        "RMSE référence fixée 2.37 fois le libre (max 2)"
+      ],
+      "raisons_refus": null,
+      "garde_m": "NON_APPLICABLE_OBSERVABLE_FLOT_DECLARE",
+      "reference": {
+        "R": -0.019668406443658717,
+        "s": -0.4790730123419831,
+        "a": null,
+        "provenance": "R,s appris sur le jeu A seulement par conditions_tlog_ajuster du monolithe, campagne reel_tlog 2026-12-28, protocole gelé 9a0d1605",
+        "domaine_validite": "même série finance, même construction p/b, seconde moitié temporelle seulement",
+        "jeu_A": {
+          "id": "moment_finance_A",
+          "sha256": "ea5e2d36b8178e4ec1c4bcb69f159258484dbdca3a71a5d88d01fe720d58a378"
+        },
+        "separation": "SHA jeu A distinct du jeu B ; distinct ne prouve pas indépendance"
+      },
+      "tension": null,
+      "input_sha256": "92ed6f8ed6f2e60fa9d508336d901ea596439aee5c7f775933f111b7574c5599",
+      "stderr": null,
+      "descriptif_controle": true
+    },
+    {
+      "cas": "G5_garde_m_serie_reelle",
+      "rc": 0,
+      "statut": "TLOG_NON_DEMONTRE",
+      "R_libre": null,
+      "s_libre": null,
+      "rmse_libre": null,
+      "ratio_libre_pentes": null,
+      "ratio_fixe_libre": null,
+      "ic95_R": null,
+      "echecs": [
+        "garde artefact m : ARTEFACT_M_SUSPECT, T_log bloqué"
+      ],
+      "raisons_refus": null,
+      "garde_m": "REFUSEE_C7_DANS_NUL",
+      "reference": {},
+      "tension": null,
+      "input_sha256": "a42e02cd5c7d41af356603a9b4a4fca8df5ad0e74e0a9a0a4ebb21fd1969d78f",
+      "stderr": null
+    }
+  ],
+  "criteres": {
+    "G1_mecanisme_tenu": false,
+    "G2_calibre_tenu": true,
+    "G3_refus": true,
+    "G4_refus_meme_jeu": true,
+    "M_calibres_tenus": {
+      "solaire": true,
+      "climat": true,
+      "finance": true,
+      "hydrologie": false
+    },
+    "M_refus": {
+      "solaire": true,
+      "climat": true,
+      "finance": true,
+      "hydrologie": true
+    },
+    "G5_garde_coherente": true
+  }
+}
