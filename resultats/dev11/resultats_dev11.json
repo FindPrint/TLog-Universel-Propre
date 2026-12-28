@@ -1,0 +1,976 @@
+{
+ "chantier": "dev11_alerte_calibree_prospectif_neuf",
+ "regle_gelee_sha256": "bfb0ae38a7320b72c85a6d66268a5d05dc7963d0b3f6343b6f55d0f8dc00187e",
+ "seuil_calibre": 1.0,
+ "evaluation_prospectif_B": {
+  "par_systeme": {
+   "ising_L36": {
+    "sensibilite": 0.3333333333333333,
+    "tp": 4,
+    "n_trans": 12,
+    "specificite": 1.0,
+    "fausses_alertes": 0,
+    "n_temoin": 12,
+    "lead_median_fraction": 0.04719999999999999
+   },
+   "kuramoto_N137": {
+    "sensibilite": 0.75,
+    "tp": 9,
+    "n_trans": 12,
+    "specificite": 0.08333333333333337,
+    "fausses_alertes": 11,
+    "n_temoin": 12,
+    "lead_median_fraction": 0.08327499999999997
+   },
+   "branchement": {
+    "sensibilite": 1.0,
+    "tp": 12,
+    "n_trans": 12,
+    "specificite": 0.0,
+    "fausses_alertes": 12,
+    "n_temoin": 12,
+    "lead_median_fraction": 0.187375
+   },
+   "logistique": {
+    "sensibilite": 0.0,
+    "tp": 0,
+    "n_trans": 12,
+    "specificite": 1.0,
+    "fausses_alertes": 0,
+    "n_temoin": 12,
+    "lead_median_fraction": null
+   }
+  },
+  "sensibilite": 0.5208333333333334,
+  "tp": 25,
+  "n_trans": 48,
+  "specificite": 0.5208333333333333,
+  "fausses_alertes": 23,
+  "n_temoin": 48,
+  "lead_median_fraction": 0.124875,
+  "leads_fraction": [
+   0.125325,
+   0.06282499999999999,
+   0.00032499999999998866,
+   0.03157499999999999,
+   0.08327499999999997,
+   0.11452499999999997,
+   0.052024999999999974,
+   0.020774999999999978,
+   0.052024999999999974,
+   0.11452499999999997,
+   0.145775,
+   0.052024999999999974,
+   0.145775,
+   0.218625,
+   0.124875,
+   0.124875,
+   0.218625,
+   0.156125,
+   0.187375,
+   0.187375,
+   0.062375,
+   0.218625,
+   0.187375,
+   0.218625,
+   0.124875
+  ]
+ },
+ "criteres": {
+  "sensibilite": {
+   "valeur": 0.5208333333333334,
+   "seuil": 0.7,
+   "ok": false,
+   "ic95_wilson": [
+    0.3833,
+    0.6553
+   ]
+  },
+  "specificite": {
+   "valeur": 0.5208333333333333,
+   "seuil": 0.8,
+   "ok": false,
+   "ic95_wilson": [
+    0.3833,
+    0.6553
+   ]
+  },
+  "lead_median": {
+   "valeur_fraction": 0.124875,
+   "ok": true
+  },
+  "systemes_sens_ge_050": {
+   "valeur": 2,
+   "seuil": 3,
+   "ok": false
+  }
+ },
+ "verdict": "NON TENU",
+ "duree_s": 52.6,
+ "runs": [
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 0,
+   "graine": 930001,
+   "t_etoile": 1876.3,
+   "t_alerte": 1375,
+   "lead_fraction": 0.1253
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 1,
+   "graine": 930002,
+   "t_etoile": 1876.3,
+   "t_alerte": 2125,
+   "lead_fraction": -0.0622
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 2,
+   "graine": 930003,
+   "t_etoile": 1876.3,
+   "t_alerte": 1625,
+   "lead_fraction": 0.0628
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 3,
+   "graine": 930004,
+   "t_etoile": 1876.3,
+   "t_alerte": 2500,
+   "lead_fraction": -0.1559
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 4,
+   "graine": 930005,
+   "t_etoile": 1876.3,
+   "t_alerte": 2250,
+   "lead_fraction": -0.0934
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 5,
+   "graine": 930006,
+   "t_etoile": 1876.3,
+   "t_alerte": 2000,
+   "lead_fraction": -0.0309
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 6,
+   "graine": 930007,
+   "t_etoile": 1876.3,
+   "t_alerte": 2125,
+   "lead_fraction": -0.0622
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 7,
+   "graine": 930008,
+   "t_etoile": 1876.3,
+   "t_alerte": 1875,
+   "lead_fraction": 0.0003
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 8,
+   "graine": 930009,
+   "t_etoile": 1876.3,
+   "t_alerte": 1750,
+   "lead_fraction": 0.0316
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 9,
+   "graine": 930010,
+   "t_etoile": 1876.3,
+   "t_alerte": 2625,
+   "lead_fraction": -0.1872
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 10,
+   "graine": 930011,
+   "t_etoile": 1876.3,
+   "t_alerte": 2125,
+   "lead_fraction": -0.0622
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "transition",
+   "rep": 11,
+   "graine": 930012,
+   "t_etoile": 1876.3,
+   "t_alerte": 2375,
+   "lead_fraction": -0.1247
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 0,
+   "graine": 930001,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 1,
+   "graine": 930002,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 2,
+   "graine": 930003,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 3,
+   "graine": 930004,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 4,
+   "graine": 930005,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 5,
+   "graine": 930006,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 6,
+   "graine": 930007,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 7,
+   "graine": 930008,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 8,
+   "graine": 930009,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 9,
+   "graine": 930010,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 10,
+   "graine": 930011,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "ising_L36",
+   "condition": "temoin",
+   "rep": 11,
+   "graine": 930012,
+   "t_etoile": 1876.3,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 0,
+   "graine": 931001,
+   "t_etoile": 1708.1,
+   "t_alerte": 1375,
+   "lead_fraction": 0.0833
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 1,
+   "graine": 931002,
+   "t_etoile": 1708.1,
+   "t_alerte": 1250,
+   "lead_fraction": 0.1145
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 2,
+   "graine": 931003,
+   "t_etoile": 1708.1,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 3,
+   "graine": 931004,
+   "t_etoile": 1708.1,
+   "t_alerte": 1500,
+   "lead_fraction": 0.052
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 4,
+   "graine": 931005,
+   "t_etoile": 1708.1,
+   "t_alerte": 1625,
+   "lead_fraction": 0.0208
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 5,
+   "graine": 931006,
+   "t_etoile": 1708.1,
+   "t_alerte": 1500,
+   "lead_fraction": 0.052
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 6,
+   "graine": 931007,
+   "t_etoile": 1708.1,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 7,
+   "graine": 931008,
+   "t_etoile": 1708.1,
+   "t_alerte": 1250,
+   "lead_fraction": 0.1145
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 8,
+   "graine": 931009,
+   "t_etoile": 1708.1,
+   "t_alerte": 1125,
+   "lead_fraction": 0.1458
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 9,
+   "graine": 931010,
+   "t_etoile": 1708.1,
+   "t_alerte": 1500,
+   "lead_fraction": 0.052
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 10,
+   "graine": 931011,
+   "t_etoile": 1708.1,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "transition",
+   "rep": 11,
+   "graine": 931012,
+   "t_etoile": 1708.1,
+   "t_alerte": 1125,
+   "lead_fraction": 0.1458
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 0,
+   "graine": 931001,
+   "t_etoile": 1708.1,
+   "t_alerte": 1500,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 1,
+   "graine": 931002,
+   "t_etoile": 1708.1,
+   "t_alerte": 1250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 2,
+   "graine": 931003,
+   "t_etoile": 1708.1,
+   "t_alerte": 1250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 3,
+   "graine": 931004,
+   "t_etoile": 1708.1,
+   "t_alerte": 1125,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 4,
+   "graine": 931005,
+   "t_etoile": 1708.1,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 5,
+   "graine": 931006,
+   "t_etoile": 1708.1,
+   "t_alerte": 1625,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 6,
+   "graine": 931007,
+   "t_etoile": 1708.1,
+   "t_alerte": 2125,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 7,
+   "graine": 931008,
+   "t_etoile": 1708.1,
+   "t_alerte": 1125,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 8,
+   "graine": 931009,
+   "t_etoile": 1708.1,
+   "t_alerte": 2250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 9,
+   "graine": 931010,
+   "t_etoile": 1708.1,
+   "t_alerte": 2375,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 10,
+   "graine": 931011,
+   "t_etoile": 1708.1,
+   "t_alerte": 2125,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "kuramoto_N137",
+   "condition": "temoin",
+   "rep": 11,
+   "graine": 931012,
+   "t_etoile": 1708.1,
+   "t_alerte": 2375,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 0,
+   "graine": 932001,
+   "t_etoile": 1999.5,
+   "t_alerte": 1125,
+   "lead_fraction": 0.2186
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 1,
+   "graine": 932002,
+   "t_etoile": 1999.5,
+   "t_alerte": 1500,
+   "lead_fraction": 0.1249
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 2,
+   "graine": 932003,
+   "t_etoile": 1999.5,
+   "t_alerte": 1500,
+   "lead_fraction": 0.1249
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 3,
+   "graine": 932004,
+   "t_etoile": 1999.5,
+   "t_alerte": 1125,
+   "lead_fraction": 0.2186
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 4,
+   "graine": 932005,
+   "t_etoile": 1999.5,
+   "t_alerte": 1375,
+   "lead_fraction": 0.1561
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 5,
+   "graine": 932006,
+   "t_etoile": 1999.5,
+   "t_alerte": 1250,
+   "lead_fraction": 0.1874
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 6,
+   "graine": 932007,
+   "t_etoile": 1999.5,
+   "t_alerte": 1250,
+   "lead_fraction": 0.1874
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 7,
+   "graine": 932008,
+   "t_etoile": 1999.5,
+   "t_alerte": 1750,
+   "lead_fraction": 0.0624
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 8,
+   "graine": 932009,
+   "t_etoile": 1999.5,
+   "t_alerte": 1125,
+   "lead_fraction": 0.2186
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 9,
+   "graine": 932010,
+   "t_etoile": 1999.5,
+   "t_alerte": 1250,
+   "lead_fraction": 0.1874
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 10,
+   "graine": 932011,
+   "t_etoile": 1999.5,
+   "t_alerte": 1125,
+   "lead_fraction": 0.2186
+  },
+  {
+   "systeme": "branchement",
+   "condition": "transition",
+   "rep": 11,
+   "graine": 932012,
+   "t_etoile": 1999.5,
+   "t_alerte": 1500,
+   "lead_fraction": 0.1249
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 0,
+   "graine": 932001,
+   "t_etoile": 1999.5,
+   "t_alerte": 2375,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 1,
+   "graine": 932002,
+   "t_etoile": 1999.5,
+   "t_alerte": 1250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 2,
+   "graine": 932003,
+   "t_etoile": 1999.5,
+   "t_alerte": 1250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 3,
+   "graine": 932004,
+   "t_etoile": 1999.5,
+   "t_alerte": 1500,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 4,
+   "graine": 932005,
+   "t_etoile": 1999.5,
+   "t_alerte": 3250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 5,
+   "graine": 932006,
+   "t_etoile": 1999.5,
+   "t_alerte": 2000,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 6,
+   "graine": 932007,
+   "t_etoile": 1999.5,
+   "t_alerte": 1125,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 7,
+   "graine": 932008,
+   "t_etoile": 1999.5,
+   "t_alerte": 1625,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 8,
+   "graine": 932009,
+   "t_etoile": 1999.5,
+   "t_alerte": 1250,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 9,
+   "graine": 932010,
+   "t_etoile": 1999.5,
+   "t_alerte": 2375,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 10,
+   "graine": 932011,
+   "t_etoile": 1999.5,
+   "t_alerte": 2000,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "branchement",
+   "condition": "temoin",
+   "rep": 11,
+   "graine": 932012,
+   "t_etoile": 1999.5,
+   "t_alerte": 2625,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 0,
+   "graine": 933001,
+   "t_etoile": 2113.4,
+   "t_alerte": 2500,
+   "lead_fraction": -0.0966
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 1,
+   "graine": 933002,
+   "t_etoile": 2113.4,
+   "t_alerte": 2375,
+   "lead_fraction": -0.0654
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 2,
+   "graine": 933003,
+   "t_etoile": 2113.4,
+   "t_alerte": 3125,
+   "lead_fraction": -0.2529
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 3,
+   "graine": 933004,
+   "t_etoile": 2113.4,
+   "t_alerte": 2375,
+   "lead_fraction": -0.0654
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 4,
+   "graine": 933005,
+   "t_etoile": 2113.4,
+   "t_alerte": 2375,
+   "lead_fraction": -0.0654
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 5,
+   "graine": 933006,
+   "t_etoile": 2113.4,
+   "t_alerte": 2500,
+   "lead_fraction": -0.0966
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 6,
+   "graine": 933007,
+   "t_etoile": 2113.4,
+   "t_alerte": 3375,
+   "lead_fraction": -0.3154
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 7,
+   "graine": 933008,
+   "t_etoile": 2113.4,
+   "t_alerte": 2500,
+   "lead_fraction": -0.0966
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 8,
+   "graine": 933009,
+   "t_etoile": 2113.4,
+   "t_alerte": 3250,
+   "lead_fraction": -0.2841
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 9,
+   "graine": 933010,
+   "t_etoile": 2113.4,
+   "t_alerte": 2375,
+   "lead_fraction": -0.0654
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 10,
+   "graine": 933011,
+   "t_etoile": 2113.4,
+   "t_alerte": 2375,
+   "lead_fraction": -0.0654
+  },
+  {
+   "systeme": "logistique",
+   "condition": "transition",
+   "rep": 11,
+   "graine": 933012,
+   "t_etoile": 2113.4,
+   "t_alerte": 2875,
+   "lead_fraction": -0.1904
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 0,
+   "graine": 933001,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 1,
+   "graine": 933002,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 2,
+   "graine": 933003,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 3,
+   "graine": 933004,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 4,
+   "graine": 933005,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 5,
+   "graine": 933006,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 6,
+   "graine": 933007,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 7,
+   "graine": 933008,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 8,
+   "graine": 933009,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 9,
+   "graine": 933010,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 10,
+   "graine": 933011,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  },
+  {
+   "systeme": "logistique",
+   "condition": "temoin",
+   "rep": 11,
+   "graine": 933012,
+   "t_etoile": 2113.4,
+   "t_alerte": null,
+   "lead_fraction": null
+  }
+ ]
+}

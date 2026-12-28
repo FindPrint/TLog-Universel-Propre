@@ -1,0 +1,182 @@
+{
+  "S1_quartique": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_TENUE_DOMAINE_NOMME",
+    "R_calibre_A": 4.000602181858193,
+    "s_calibre_A": 1.0007669447680887,
+    "ic95_R_A": [
+      3.976976662491688,
+      4.0242277012246985
+    ],
+    "erreur_D_moyenne_B": 0.0037327252322790403,
+    "erreur_D_max_B": 0.007762973332969381,
+    "echecs": [],
+    "raisons_refus": null
+  },
+  "S2_sextique": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_TENUE_DOMAINE_NOMME",
+    "R_calibre_A": 3.0005473429423697,
+    "s_calibre_A": 1.9998481360838876,
+    "ic95_R_A": [
+      2.992156308261503,
+      3.0089383776232363
+    ],
+    "erreur_D_moyenne_B": 0.003261056702428674,
+    "erreur_D_max_B": 0.007980326531815685,
+    "echecs": [],
+    "raisons_refus": null
+  },
+  "S3_leurre_reference_2p5": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_TENUE_DOMAINE_NOMME",
+    "R_calibre_A": 2.501907963807176,
+    "s_calibre_A": 1.0020554405374287,
+    "ic95_R_A": [
+      2.4652027125846723,
+      2.5386132150296796
+    ],
+    "erreur_D_moyenne_B": 0.005324220001187189,
+    "erreur_D_max_B": 0.011120834999470475,
+    "echecs": [],
+    "raisons_refus": null
+  },
+  "S4_leurre_sans_reference": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_NON_DEMONTREE",
+    "R_calibre_A": null,
+    "s_calibre_A": 0.0020772984402447348,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": [
+      "pente s apprise sur A 0.002077 sous le plancher 0.2 : référence non identifiable dès l'apprentissage, leurre sans axe possible",
+      "pente s libre sur B -0.001387 sous le plancher 0.2 : référence non identifiable sur le test",
+      "aucune trajectoire B évaluable pour l'inversion D"
+    ],
+    "raisons_refus": null
+  },
+  "S5a_blocs_recouvrants": {
+    "rc": 2,
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "R_calibre_A": null,
+    "s_calibre_A": null,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": null,
+    "raisons_refus": [
+      "blocs A et B recouvrants : [0.0], jamais le même jeu des deux côtés",
+      "découpage temporel non croissant : max A 0 >= min B 0, le test ne précède jamais l'apprentissage"
+    ]
+  },
+  "S5b_lignes_dupliquees": {
+    "rc": 2,
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "R_calibre_A": null,
+    "s_calibre_A": null,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": null,
+    "raisons_refus": [
+      "fuite : 72 ligne(s) identique(s) entre A et B, jamais le même jeu des deux côtés",
+      "fuite : contenu A identique au contenu B (même SHA canonique)"
+    ]
+  },
+  "S5c_temporel_inverse": {
+    "rc": 2,
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "R_calibre_A": null,
+    "s_calibre_A": null,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": null,
+    "raisons_refus": [
+      "découpage temporel non croissant : max A 1 >= min B 0, le test ne précède jamais l'apprentissage"
+    ]
+  },
+  "S5d_decoupage_absent": {
+    "rc": 2,
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "R_calibre_A": null,
+    "s_calibre_A": null,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": null,
+    "raisons_refus": [
+      "découpage non déclaré ou type inconnu : None (temporel ou blocs requis)",
+      "blocs d'apprentissage/test non déclarés explicitement"
+    ]
+  },
+  "S5e_reference_fournie": {
+    "rc": 2,
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "R_calibre_A": null,
+    "s_calibre_A": null,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": null,
+    "raisons_refus": [
+      "réponse fournie dans le protocole (reference) : la calibration auto doit apprendre R et s sur A, pas les recevoir"
+    ]
+  },
+  "S5f_optin_absent": {
+    "rc": 2,
+    "statut": "REFUSE_FUITE_OU_DECOUPAGE",
+    "R_calibre_A": null,
+    "s_calibre_A": null,
+    "ic95_R_A": null,
+    "erreur_D_moyenne_B": null,
+    "erreur_D_max_B": null,
+    "echecs": null,
+    "raisons_refus": [
+      "opt-in explicite absent : --enable-calibration-d requis, la calibration auto ne démarre jamais seule"
+    ]
+  },
+  "R1_era5": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_TENUE_DOMAINE_NOMME",
+    "R_calibre_A": 0.20748511550425644,
+    "s_calibre_A": 0.8200822549033263,
+    "ic95_R_A": [
+      -0.19332159234807314,
+      0.608291823356586
+    ],
+    "erreur_D_moyenne_B": 0.21688317925014533,
+    "erreur_D_max_B": 0.6679959145639232,
+    "echecs": [],
+    "raisons_refus": null
+  },
+  "R2_solaire": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_TENUE_DOMAINE_NOMME",
+    "R_calibre_A": -0.26302065214511383,
+    "s_calibre_A": -0.2458919518204461,
+    "ic95_R_A": [
+      -0.8457052057945449,
+      0.3196639015043172
+    ],
+    "erreur_D_moyenne_B": 0.23955583961668214,
+    "erreur_D_max_B": 0.4158670171955281,
+    "echecs": [],
+    "raisons_refus": null
+  },
+  "R3_finance": {
+    "rc": 0,
+    "statut": "CALIBRATION_D_TENUE_DOMAINE_NOMME",
+    "R_calibre_A": -0.019668406443658717,
+    "s_calibre_A": -0.4790730123419831,
+    "ic95_R_A": [
+      -0.11181798356643559,
+      0.07248117067911815
+    ],
+    "erreur_D_moyenne_B": 0.06297817036803924,
+    "erreur_D_max_B": 0.11215297942926128,
+    "echecs": [],
+    "raisons_refus": null
+  }
+}
