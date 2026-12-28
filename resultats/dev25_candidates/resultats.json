@@ -1,0 +1,2562 @@
+{
+ "provenance": {
+  "candidat": "~/workspace/user/files/TLog_V3_2_5_Universel_Candidate_0_9h7l.py",
+  "candidat_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "propre": "~/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py",
+  "propre_sha256": "091e5bf72ae7b3f4d43c9297db28261083da59dfd69a00d990568e7517051ef1",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "candidat_sha256_apres": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "propre_sha256_apres": "091e5bf72ae7b3f4d43c9297db28261083da59dfd69a00d990568e7517051ef1"
+ },
+ "csv": [
+  {
+   "cas": "trou_milieu",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "trou_debut",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     null,
+     null
+    ],
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "trou_fin",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "trous_consecutifs",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    4,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "ligne_espaces",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: could not convert string to float: '   '"
+   }
+  },
+  {
+   "cas": "cellule_vide",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    2,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     null
+    ],
+    [
+     null,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     true
+    ],
+    [
+     true,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: could not convert string to float: ''"
+   }
+  },
+  {
+   "cas": "cellule_espaces",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     null
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     true
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: could not convert string to float: '  '"
+   }
+  },
+  {
+   "cas": "bom_entete",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "﻿a",
+     "b"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "bom_sans_entete",
+   "header": false,
+   "resultat": "ok",
+   "names": null,
+   "shape": [
+    2,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "cas": "crlf",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "sans_newline_final",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "entete_duplique",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: En-tête/colonnes numériques valides requis",
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "a"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "entete_vide",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: En-tête/colonnes numériques valides requis",
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     ""
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "entete_espaces",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: En-tête/colonnes numériques valides requis",
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "  "
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "entete_espaces_autour",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    " a"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "note": "comportement consigne",
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     " a"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "entete_casse",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "A"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "A"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "ligne_tronquee",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: Nombre de colonnes incohérent",
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (2,) + inhomogeneous part."
+   }
+  },
+  {
+   "cas": "ligne_trop_longue",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: Nombre de colonnes incohérent",
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "cas": "non_numerique",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: could not convert string to float: 'x'",
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: could not convert string to float: 'x'"
+   }
+  },
+  {
+   "cas": "litteral_nan",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     null
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     true
+    ]
+   ],
+   "ok": true,
+   "note": "comportement consigne",
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: Valeurs non finies dans le tableau axe externe."
+   }
+  },
+  {
+   "cas": "litteral_inf",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     null
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     true
+    ]
+   ],
+   "ok": true,
+   "note": "comportement consigne",
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: Valeurs non finies dans le tableau axe externe."
+   }
+  },
+  {
+   "cas": "litteral_moins_inf",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     null
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     true
+    ]
+   ],
+   "ok": true,
+   "note": "comportement consigne",
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: Valeurs non finies dans le tableau axe externe."
+   }
+  },
+  {
+   "cas": "fichier_vide",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: En-tête/colonnes numériques valides requis",
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: CSV trop court."
+   }
+  },
+  {
+   "cas": "entete_seul",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    0,
+    2
+   ],
+   "valeurs": [],
+   "non_finis": [],
+   "ok": true,
+   "note": "comportement consigne",
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: CSV trop court."
+   }
+  },
+  {
+   "cas": "colonne_unique_trous",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a"
+   ],
+   "shape": [
+    3,
+    1
+   ],
+   "valeurs": [
+    [
+     1.0
+    ],
+    [
+     null
+    ],
+    [
+     3.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false
+    ],
+    [
+     true
+    ],
+    [
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a"
+    ],
+    "shape": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "cas": "sans_entete_premier_trou",
+   "header": false,
+   "resultat": "ok",
+   "names": null,
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     null,
+     null
+    ],
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "cas": "sans_entete_trou_milieu",
+   "header": false,
+   "resultat": "ok",
+   "names": null,
+   "shape": [
+    3,
+    2
+   ],
+   "valeurs": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "cas": "valeur_guillemets",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1.5,
+     2.0
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "cas": "guillemet_non_ferme",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "Error: unexpected end of data",
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: could not convert string to float: '1,2\\n'"
+   }
+  },
+  {
+   "cas": "separateur_point_virgule",
+   "header": true,
+   "resultat": "refus",
+   "erreur": "ValueError: could not convert string to float: '1;2'",
+   "ok": true,
+   "propre": {
+    "resultat": "refus",
+    "erreur": "ValueError: could not convert string to float: '1;2'"
+   }
+  },
+  {
+   "cas": "notation_scientifique",
+   "header": true,
+   "resultat": "ok",
+   "names": [
+    "a",
+    "b"
+   ],
+   "shape": [
+    1,
+    2
+   ],
+   "valeurs": [
+    [
+     1000.0,
+     -0.025
+    ]
+   ],
+   "non_finis": [
+    [
+     false,
+     false
+    ]
+   ],
+   "ok": true,
+   "propre": {
+    "resultat": "ok",
+    "header": [
+     "a",
+     "b"
+    ],
+    "shape": [
+     1,
+     2
+    ]
+   }
+  }
+ ],
+ "uniformize": [
+  {
+   "cas": "masse_milieu_31uniques",
+   "ok": true,
+   "n": 400,
+   "n_unique": 31,
+   "n_raw_admissible": 0,
+   "applied": "uniformize_not_applied_no_raw_admissible_split",
+   "evaluable": false,
+   "n_out": 400,
+   "t0_control": null,
+   "max_separation": null,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 31,
+    "t0_control": 0.8333333333333334
+   }
+  },
+  {
+   "cas": "masse_bord_bas",
+   "ok": true,
+   "n": 400,
+   "n_unique": 31,
+   "n_raw_admissible": 0,
+   "applied": "uniformize_not_applied_no_raw_admissible_split",
+   "evaluable": false,
+   "n_out": 400,
+   "t0_control": null,
+   "max_separation": null,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 31,
+    "t0_control": 0.8333333333333334
+   }
+  },
+  {
+   "cas": "masse_bord_haut",
+   "ok": true,
+   "n": 400,
+   "n_unique": 31,
+   "n_raw_admissible": 0,
+   "applied": "uniformize_not_applied_no_raw_admissible_split",
+   "evaluable": false,
+   "n_out": 400,
+   "t0_control": null,
+   "max_separation": null,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 31,
+    "t0_control": 0.8
+   }
+  },
+  {
+   "cas": "masses_deux_bords",
+   "ok": true,
+   "n": 400,
+   "n_unique": 42,
+   "n_raw_admissible": 41,
+   "applied": "uniformize",
+   "evaluable": true,
+   "n_out": 42,
+   "t0_control": 0.5121951219512195,
+   "max_separation": 2.239526331115563,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 42,
+    "t0_control": 0.5121951219512195
+   }
+  },
+  {
+   "cas": "masse_milieu_split_existe",
+   "ok": true,
+   "n": 400,
+   "n_unique": 201,
+   "n_raw_admissible": 138,
+   "applied": "uniformize",
+   "evaluable": true,
+   "n_out": 201,
+   "t0_control": 0.08,
+   "max_separation": 1.315218090599145,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 201,
+    "t0_control": 0.08
+   }
+  },
+  {
+   "cas": "continu_sans_exaequo",
+   "ok": true,
+   "n": 400,
+   "n_unique": 400,
+   "n_raw_admissible": 337,
+   "applied": "uniformize",
+   "evaluable": true,
+   "n_out": 400,
+   "t0_control": 0.8771765520815542,
+   "max_separation": 1.502093946022449,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 400,
+    "t0_control": 0.8771765520815542
+   }
+  },
+  {
+   "cas": "discret_3uniques_sans_split",
+   "ok": true,
+   "n": 400,
+   "n_unique": 3,
+   "n_raw_admissible": 0,
+   "applied": "uniformize_not_applied_no_raw_admissible_split",
+   "evaluable": false,
+   "n_out": 400,
+   "t0_control": null,
+   "max_separation": null,
+   "propre": {
+    "applied": "inverse_density_fallback_discrete",
+    "evaluable": false,
+    "n": 400,
+    "t0_control": null
+   }
+  },
+  {
+   "cas": "deux_masses_palier",
+   "ok": true,
+   "n": 400,
+   "n_unique": 102,
+   "n_raw_admissible": 101,
+   "applied": "uniformize",
+   "evaluable": true,
+   "n_out": 102,
+   "t0_control": 0.504950495049505,
+   "max_separation": 2.953854023848875,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 102,
+    "t0_control": 0.504950495049505
+   }
+  },
+  {
+   "cas": "masse_milieu_petit_n",
+   "ok": true,
+   "n": 200,
+   "n_unique": 23,
+   "n_raw_admissible": 0,
+   "applied": "uniformize_not_applied_no_raw_admissible_split",
+   "evaluable": false,
+   "n_out": 200,
+   "t0_control": null,
+   "max_separation": null,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n": 23,
+    "t0_control": 0.3181818181818182
+   }
+  },
+  {
+   "cas": "rotation_col0",
+   "ok": true,
+   "n_raw_admissible": 0,
+   "applied": "uniformize_not_applied_no_raw_admissible_split",
+   "evaluable": false
+  },
+  {
+   "cas": "rotation_col1",
+   "ok": true,
+   "n_raw_admissible": 337,
+   "applied": "uniformize",
+   "evaluable": true
+  },
+  {
+   "cas": "rotation_col2",
+   "ok": true,
+   "n_raw_admissible": 337,
+   "applied": "uniformize",
+   "evaluable": true
+  },
+  {
+   "cas": "rotation_col3",
+   "ok": true,
+   "n_raw_admissible": 337,
+   "applied": "uniformize",
+   "evaluable": true
+  },
+  {
+   "cas": "rotation_col4",
+   "ok": true,
+   "n_raw_admissible": 337,
+   "applied": "uniformize",
+   "evaluable": true
+  },
+  {
+   "cas": "local_masse_milieu",
+   "ok": true,
+   "applied": "uniformize",
+   "evaluable": false,
+   "n_scales": 0,
+   "non_evaluable_reason": "aucune_echelle_admissible",
+   "etiquette_incomplete": true,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n_scales": 4
+   }
+  },
+  {
+   "cas": "local_split_existe",
+   "ok": true,
+   "applied": "uniformize",
+   "evaluable": true,
+   "n_scales": 4,
+   "non_evaluable_reason": null,
+   "etiquette_incomplete": false,
+   "propre": {
+    "applied": "uniformize",
+    "evaluable": true,
+    "n_scales": 4
+   }
+  },
+  {
+   "cas": "nul_lisse_residualisation_masse",
+   "ok": true,
+   "secondes": 0.001,
+   "contient_raw_no_split": true,
+   "contient_uniformize_not_applied": true,
+   "cles": [
+    "mode",
+    "version",
+    "source",
+    "controle_principal",
+    "scan_mode_defaut",
+    "aggregation",
+    "topk",
+    "exhaustive",
+    "min_group_frac",
+    "tie_safe",
+    "density_correction",
+    "local_scan",
+    "null_mode",
+    "rotations",
+    "n_nuls_par_controle",
+    "hygiene_principal",
+    "ecritures_disque_temporaires",
+    "duree_s",
+    "resultats"
+   ]
+  }
+ ],
+ "dev_held": [
+  {
+   "cas": "meme_chemin",
+   "ok": true,
+   "resultat": "refus",
+   "erreur": "ValueError: DEV et HELD identiques : séparation des fichiers requise",
+   "attendu": "refus"
+  },
+  {
+   "cas": "copie_renommee_identique",
+   "ok": true,
+   "resultat": "refus",
+   "erreur": "ValueError: DEV et HELD identiques : séparation des fichiers requise",
+   "attendu": "refus"
+  },
+  {
+   "cas": "lien_symbolique",
+   "ok": true,
+   "resultat": "refus",
+   "erreur": "ValueError: DEV et HELD identiques : séparation des fichiers requise",
+   "attendu": "refus"
+  },
+  {
+   "cas": "lignes_reordonnees",
+   "ok": true,
+   "resultat": "ok",
+   "rc": 0,
+   "independence": "NOT_ESTABLISHED_BY_DISTINCT_FILES",
+   "attendu": "note_etiquette"
+  },
+  {
+   "cas": "colonnes_reordonnees",
+   "ok": false,
+   "resultat": "refus",
+   "erreur": "ValueError: En-têtes DEV/HELD différents",
+   "attendu": "note_etiquette"
+  },
+  {
+   "cas": "contenus_differents",
+   "ok": true,
+   "resultat": "ok",
+   "rc": 0,
+   "independence": "NOT_ESTABLISHED_BY_DISTINCT_FILES",
+   "attendu": "note_etiquette"
+  },
+  {
+   "cas": "entetes_differents",
+   "ok": true,
+   "resultat": "refus",
+   "erreur": "ValueError: En-têtes DEV/HELD différents",
+   "attendu": "refus"
+  }
+ ],
+ "resolution": [
+  {
+   "cas": "mag1e-240_k0",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-240_k1",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-240_k8",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-240_k31",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-240_k32",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-240_k33",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-240_k64",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-240_k1000",
+   "ok": true,
+   "magnitude": 1e-240,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-100_k0",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-100_k1",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-100_k8",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-100_k31",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-100_k32",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-100_k33",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-100_k64",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-100_k1000",
+   "ok": true,
+   "magnitude": 1e-100,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-10_k0",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-10_k1",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-10_k8",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-10_k31",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-10_k32",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e-10_k33",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-10_k64",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e-10_k1000",
+   "ok": true,
+   "magnitude": 1e-10,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1_k0",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1_k1",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1_k8",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1_k31",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1_k32",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1_k33",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1_k64",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1_k1000",
+   "ok": true,
+   "magnitude": 1.0,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+10_k0",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+10_k1",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+10_k8",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+10_k31",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+10_k32",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+10_k33",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+10_k64",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+10_k1000",
+   "ok": true,
+   "magnitude": 10000000000.0,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+100_k0",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+100_k1",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+100_k8",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+100_k31",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+100_k32",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+100_k33",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+100_k64",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+100_k1000",
+   "ok": true,
+   "magnitude": 1e+100,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+240_k0",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+240_k1",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+240_k8",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+240_k31",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+240_k32",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag1e+240_k33",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+240_k64",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag1e+240_k1000",
+   "ok": true,
+   "magnitude": 1e+240,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag-1e+100_k0",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 0,
+   "span_ulp_reel": 0.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Série constante (variance nulle).",
+   "attendu": "refus_constante",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag-1e+100_k1",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 1,
+   "span_ulp_reel": 1.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag-1e+100_k8",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 8,
+   "span_ulp_reel": 8.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag-1e+100_k31",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 31,
+   "span_ulp_reel": 31.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag-1e+100_k32",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 32,
+   "span_ulp_reel": 32.0,
+   "resultat": "refus",
+   "erreur": "ValueError: Résolution insuffisante : support numérique non résolu.",
+   "attendu": "refus_resolution",
+   "unresolved": true,
+   "propre_unresolved": true,
+   "propre_etendue_none": true
+  },
+  {
+   "cas": "mag-1e+100_k33",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 33,
+   "span_ulp_reel": 33.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag-1e+100_k64",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 64,
+   "span_ulp_reel": 64.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "mag-1e+100_k1000",
+   "ok": true,
+   "magnitude": -1e+100,
+   "k_ulp_vise": 1000,
+   "span_ulp_reel": 1000.0,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe",
+   "unresolved": false,
+   "propre_unresolved": false,
+   "propre_etendue_none": false
+  },
+  {
+   "cas": "invariance_unite_x1e-150",
+   "ok": true,
+   "resultat": "refus: Résolution insuffisante : support numérique non résolu.",
+   "span": 3.527327117102784e-165
+  },
+  {
+   "cas": "invariance_unite_x1e-50",
+   "ok": true,
+   "resultat": "refus: Résolution insuffisante : support numérique non résolu.",
+   "span": 3.5608379046599245e-65
+  },
+  {
+   "cas": "invariance_unite_x1e+50",
+   "ok": true,
+   "resultat": "refus: Résolution insuffisante : support numérique non résolu.",
+   "span": 3.530761863803683e+35
+  },
+  {
+   "cas": "invariance_unite_x1e+150",
+   "ok": true,
+   "resultat": "refus: Résolution insuffisante : support numérique non résolu.",
+   "span": 3.6341936214780345e+135
+  },
+  {
+   "cas": "normale_large",
+   "ok": true,
+   "resultat": "passe",
+   "erreur": null,
+   "attendu": "passe"
+  },
+  {
+   "cas": "avec_trou",
+   "ok": true,
+   "resultat": "refus",
+   "erreur": "Trous non finis aux indices [50] (segments=[[50, 50]]) — refus strict, aucune compaction.",
+   "attendu": "refus_trou"
+  },
+  {
+   "cas": "trop_courte",
+   "ok": true,
+   "resultat": "refus",
+   "erreur": "Série trop courte (n=10 < 20).",
+   "attendu": "refus_courte"
+  }
+ ],
+ "exact4": [
+  {
+   "cas": "n0",
+   "alpha": 0.02,
+   "secondes": 0.0002,
+   "n": 0,
+   "status": "unavailable",
+   "p": null,
+   "log_p": null,
+   "p_underflow": null,
+   "p_numeric_status": "UNAVAILABLE_NO_OBSERVATIONS",
+   "decision_numeric_status": "UNAVAILABLE_NO_OBSERVATIONS",
+   "reject": null,
+   "fiber_size": 0,
+   "ok": true,
+   "attendu": "indisponible"
+  },
+  {
+   "cas": "fibre1",
+   "alpha": 0.02,
+   "secondes": 0.0003,
+   "n": 5,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 1,
+   "p_brute": 1.0,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "equilibre_petit",
+   "alpha": 0.02,
+   "secondes": 0.0005,
+   "n": 160,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 21,
+   "p_brute": 1.0,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "extreme_parite",
+   "alpha": 0.02,
+   "secondes": 0.0007,
+   "n": 400,
+   "status": "ok",
+   "p": 9.698407764548807e-114,
+   "log_p": -260.2227388772703,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": true,
+   "fiber_size": 51,
+   "p_brute": 9.698407764548807e-114,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "aleatoire_n64",
+   "alpha": 0.02,
+   "secondes": 0.0004,
+   "n": 64,
+   "status": "ok",
+   "p": 0.2199384441221212,
+   "log_p": -1.514407571225847,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 4,
+   "p_brute": 0.2199384441221212,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "aleatoire_n200",
+   "alpha": 0.02,
+   "secondes": 0.0004,
+   "n": 200,
+   "status": "ok",
+   "p": 0.2904703594614752,
+   "log_p": -1.236253740730728,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 14,
+   "p_brute": 0.2904703594614752,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "aleatoire_n800",
+   "alpha": 0.02,
+   "secondes": 0.001,
+   "n": 800,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 75,
+   "p_brute": 1.0,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "alpha_0.001",
+   "alpha": 0.001,
+   "secondes": 0.0005,
+   "n": 200,
+   "status": "ok",
+   "p": 0.2973760819443342,
+   "log_p": -1.2127576720492517,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 19,
+   "p_brute": 0.2973760819443342,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "alpha_0.05",
+   "alpha": 0.05,
+   "secondes": 0.0004,
+   "n": 200,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 16,
+   "p_brute": 1.0,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "alpha_0.5",
+   "alpha": 0.5,
+   "secondes": 0.0004,
+   "n": 200,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 13,
+   "p_brute": 1.0,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "moyen_n2000",
+   "alpha": 0.02,
+   "secondes": 0.0028,
+   "n": 2000,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "EXACT_RATIONAL_MASS_VS_BINARY64_ALPHA",
+   "reject": false,
+   "fiber_size": 251,
+   "p_brute_log": 0.9999999999999998,
+   "ecart": 2.220446049250313e-16,
+   "ok": true,
+   "attendu": "exact"
+  },
+  {
+   "cas": "au_dela_n4096",
+   "alpha": 0.02,
+   "secondes": 0.0011,
+   "n": 4800,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "APPROXIMATE_EXTENDED_MASS",
+   "reject": false,
+   "fiber_size": 601,
+   "p_brute_log": 1.0,
+   "ecart": 0.0,
+   "ok": true,
+   "attendu": "approche"
+  },
+  {
+   "cas": "grand_n200k",
+   "alpha": 0.02,
+   "secondes": 0.0486,
+   "n": 200000,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "APPROXIMATE_EXTENDED_MASS",
+   "reject": false,
+   "fiber_size": 25001,
+   "p_brute_log": 1.0000000000000002,
+   "ecart": 2.220446049250313e-16,
+   "ok": true,
+   "attendu": "approche"
+  },
+  {
+   "cas": "interaction_forte_sousdebordement",
+   "alpha": 0.02,
+   "secondes": 0.8261,
+   "n": 160800,
+   "status": "ok",
+   "p": 0.0,
+   "log_p": -106405.18182504871,
+   "p_underflow": true,
+   "p_numeric_status": "UNDERFLOW_REPRESENTATIONAL_ZERO_NOT_EXACT_ZERO",
+   "decision_numeric_status": "APPROXIMATE_EXTENDED_LOG_MASS",
+   "reject": true,
+   "fiber_size": 20101,
+   "ok": true,
+   "attendu": "approche"
+  },
+  {
+   "cas": "plafond_1e6",
+   "alpha": 0.02,
+   "secondes": 0.2536,
+   "n": 1000000,
+   "status": "ok",
+   "p": 1.0,
+   "log_p": 0.0,
+   "p_underflow": false,
+   "p_numeric_status": "REPRESENTED_BINARY64",
+   "decision_numeric_status": "APPROXIMATE_EXTENDED_MASS",
+   "reject": false,
+   "fiber_size": 125001,
+   "ok": true,
+   "attendu": "approche"
+  },
+  {
+   "cas": "au_dela_plafond",
+   "alpha": 0.02,
+   "secondes": 0.0001,
+   "n": 1000016,
+   "resultat": "refus",
+   "erreur": "ValueError: limite énumération: 1 000 000 enregistrements",
+   "ok": true
+  },
+  {
+   "cas": "compte_negatif",
+   "alpha": 0.02,
+   "secondes": 0.0,
+   "n": 149,
+   "resultat": "refus",
+   "erreur": "ValueError: 16 comptages entiers non négatifs dans ordre binaire 0000...1111 requis",
+   "ok": true
+  },
+  {
+   "cas": "compte_non_entier",
+   "alpha": 0.02,
+   "secondes": 0.0,
+   "n": 151,
+   "resultat": "refus",
+   "erreur": "ValueError: 16 comptages entiers non négatifs dans ordre binaire 0000...1111 requis",
+   "ok": true
+  },
+  {
+   "cas": "mauvaise_taille",
+   "alpha": 0.02,
+   "secondes": 0.0,
+   "n": 150,
+   "resultat": "refus",
+   "erreur": "ValueError: 16 comptages entiers non négatifs dans ordre binaire 0000...1111 requis",
+   "ok": true
+  },
+  {
+   "cas": "alpha_invalide",
+   "alpha": 1.5,
+   "secondes": 0.0,
+   "n": 160,
+   "resultat": "refus",
+   "erreur": "ValueError: alpha entre 0 et 1 requis",
+   "ok": true
+  },
+  {
+   "cas": "alpha_zero",
+   "alpha": 0.0,
+   "secondes": 0.0,
+   "n": 160,
+   "resultat": "refus",
+   "erreur": "ValueError: alpha entre 0 et 1 requis",
+   "ok": true
+  },
+  {
+   "cas": "scipy_gammaln_coherence",
+   "ok": true,
+   "ecart_max": 1.1641532182693481e-10,
+   "note": "coherence des poids seulement, pas d'equivalent scipy du test conditionnel"
+  }
+ ],
+ "notes": [],
+ "resume": {
+  "csv": {
+   "total": 31,
+   "ok": 31,
+   "echecs": []
+  },
+  "uniformize": {
+   "total": 17,
+   "ok": 17,
+   "echecs": []
+  },
+  "dev_held": {
+   "total": 7,
+   "ok": 6,
+   "echecs": [
+    "colonnes_reordonnees"
+   ]
+  },
+  "resolution": {
+   "total": 71,
+   "ok": 71,
+   "echecs": []
+  },
+  "exact4": {
+   "total": 22,
+   "ok": 22,
+   "echecs": []
+  }
+ }
+}

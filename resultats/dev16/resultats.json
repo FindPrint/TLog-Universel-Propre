@@ -1,0 +1,517 @@
+{
+  "protocole_sha256": "d4029d7fc21e8d9eee4e5ce6973b3aa9e57778f9e3b5c7e087856ce082dde740",
+  "monolithe_sha256": "b3935ab78f7322ee2b70ca8ec656cf9515ae13ee1f4abb082386077ff159b965",
+  "traits": [
+    "pos_z",
+    "largeur_z",
+    "cohen_z",
+    "pos_med",
+    "largeur_med",
+    "cohen_max",
+    "ecart_positions",
+    "iqr_positions",
+    "ordre_diff_moins_z",
+    "ordre_abs_moins_z"
+  ],
+  "domaines": {
+    "climat": {
+      "positions": 94,
+      "evenements": 6
+    },
+    "solaire": {
+      "positions": 512,
+      "evenements": 33
+    },
+    "finance": {
+      "positions": 281,
+      "evenements": 31
+    }
+  },
+  "cascade": {
+    "paires": {
+      "climat->solaire": {
+        "test_B": {
+          "auc": 0.5819573606629974,
+          "sensibilite": 0.5757575757575758,
+          "specificite": 0.5386221294363257,
+          "tp": 19,
+          "fp": 221,
+          "fn": 14,
+          "tn": 258,
+          "seuil": 0.06512934442274983
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.8787878787878788,
+          "sensibilite": 1.0,
+          "specificite": 0.6931818181818182,
+          "tp": 6,
+          "fp": 27,
+          "fn": 0,
+          "tn": 61,
+          "seuil": 0.06512934442274983
+        }
+      },
+      "climat->finance": {
+        "test_B": {
+          "auc": 0.6123870967741936,
+          "sensibilite": 0.7096774193548387,
+          "specificite": 0.528,
+          "tp": 22,
+          "fp": 118,
+          "fn": 9,
+          "tn": 132,
+          "seuil": 0.06512934442274983
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.8787878787878788,
+          "sensibilite": 1.0,
+          "specificite": 0.6931818181818182,
+          "tp": 6,
+          "fp": 27,
+          "fn": 0,
+          "tn": 61,
+          "seuil": 0.06512934442274983
+        }
+      },
+      "solaire->climat": {
+        "test_B": {
+          "auc": 0.6685606060606061,
+          "sensibilite": 0.8333333333333334,
+          "specificite": 0.4090909090909091,
+          "tp": 5,
+          "fp": 52,
+          "fn": 1,
+          "tn": 36,
+          "seuil": 0.06253853530023627
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7610552286961473,
+          "sensibilite": 0.7272727272727273,
+          "specificite": 0.6722338204592901,
+          "tp": 24,
+          "fp": 157,
+          "fn": 9,
+          "tn": 322,
+          "seuil": 0.06253853530023627
+        }
+      },
+      "solaire->finance": {
+        "test_B": {
+          "auc": 0.46,
+          "sensibilite": 0.41935483870967744,
+          "specificite": 0.408,
+          "tp": 13,
+          "fp": 148,
+          "fn": 18,
+          "tn": 102,
+          "seuil": 0.06253853530023627
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7610552286961473,
+          "sensibilite": 0.7272727272727273,
+          "specificite": 0.6722338204592901,
+          "tp": 24,
+          "fp": 157,
+          "fn": 9,
+          "tn": 322,
+          "seuil": 0.06253853530023627
+        }
+      },
+      "finance->climat": {
+        "test_B": {
+          "auc": 0.6306818181818182,
+          "sensibilite": 0.3333333333333333,
+          "specificite": 0.7272727272727273,
+          "tp": 2,
+          "fp": 24,
+          "fn": 4,
+          "tn": 64,
+          "seuil": 0.11474546124616597
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7645161290322581,
+          "sensibilite": 0.8064516129032258,
+          "specificite": 0.74,
+          "tp": 25,
+          "fp": 65,
+          "fn": 6,
+          "tn": 185,
+          "seuil": 0.11474546124616597
+        }
+      },
+      "finance->solaire": {
+        "test_B": {
+          "auc": 0.4708673372556462,
+          "sensibilite": 0.3939393939393939,
+          "specificite": 0.4592901878914405,
+          "tp": 13,
+          "fp": 259,
+          "fn": 20,
+          "tn": 220,
+          "seuil": 0.11474546124616597
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7645161290322581,
+          "sensibilite": 0.8064516129032258,
+          "specificite": 0.74,
+          "tp": 25,
+          "fp": 65,
+          "fn": 6,
+          "tn": 185,
+          "seuil": 0.11474546124616597
+        }
+      }
+    },
+    "paires_tenues": "0/6",
+    "mediane_auc_B": 0.5971722287185954,
+    "tenu": false
+  },
+  "c1c8_dev15_youden": {
+    "paires": {
+      "climat->solaire": {
+        "test_B": {
+          "auc": 0.7870563674321504,
+          "sensibilite": 0.36363636363636365,
+          "specificite": 0.9039665970772442,
+          "tp": 12,
+          "fp": 46,
+          "fn": 21,
+          "tn": 433,
+          "seuil": 0.188779662597631
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.9375,
+          "sensibilite": 1.0,
+          "specificite": 0.9090909090909091,
+          "tp": 6,
+          "fp": 8,
+          "fn": 0,
+          "tn": 80,
+          "seuil": 0.188779662597631
+        }
+      },
+      "climat->finance": {
+        "test_B": {
+          "auc": 0.7585806451612903,
+          "sensibilite": 0.0,
+          "specificite": 1.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 31,
+          "tn": 250,
+          "seuil": 0.188779662597631
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.9375,
+          "sensibilite": 1.0,
+          "specificite": 0.9090909090909091,
+          "tp": 6,
+          "fp": 8,
+          "fn": 0,
+          "tn": 80,
+          "seuil": 0.188779662597631
+        }
+      },
+      "solaire->climat": {
+        "test_B": {
+          "auc": 0.9375,
+          "sensibilite": 1.0,
+          "specificite": 0.20454545454545456,
+          "tp": 6,
+          "fp": 70,
+          "fn": 0,
+          "tn": 18,
+          "seuil": 0.04432794639216509
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7849054216486366,
+          "sensibilite": 0.9090909090909091,
+          "specificite": 0.5720250521920668,
+          "tp": 30,
+          "fp": 205,
+          "fn": 3,
+          "tn": 274,
+          "seuil": 0.04432794639216509
+        }
+      },
+      "solaire->finance": {
+        "test_B": {
+          "auc": 0.7347096774193549,
+          "sensibilite": 0.06451612903225806,
+          "specificite": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 29,
+          "tn": 250,
+          "seuil": 0.04432794639216509
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7849054216486366,
+          "sensibilite": 0.9090909090909091,
+          "specificite": 0.5720250521920668,
+          "tp": 30,
+          "fp": 205,
+          "fn": 3,
+          "tn": 274,
+          "seuil": 0.04432794639216509
+        }
+      },
+      "finance->climat": {
+        "test_B": {
+          "auc": 0.9356060606060606,
+          "sensibilite": 1.0,
+          "specificite": 0.0,
+          "tp": 6,
+          "fp": 88,
+          "fn": 0,
+          "tn": 0,
+          "seuil": 0.09396769881724706
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7772903225806451,
+          "sensibilite": 0.8387096774193549,
+          "specificite": 0.664,
+          "tp": 26,
+          "fp": 84,
+          "fn": 5,
+          "tn": 166,
+          "seuil": 0.09396769881724706
+        }
+      },
+      "finance->solaire": {
+        "test_B": {
+          "auc": 0.765546909597014,
+          "sensibilite": 1.0,
+          "specificite": 0.0,
+          "tp": 33,
+          "fp": 479,
+          "fn": 0,
+          "tn": 0,
+          "seuil": 0.09396769881724706
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.7772903225806451,
+          "sensibilite": 0.8387096774193549,
+          "specificite": 0.664,
+          "tp": 26,
+          "fp": 84,
+          "fn": 5,
+          "tn": 166,
+          "seuil": 0.09396769881724706
+        }
+      }
+    },
+    "paires_tenues": "0/6",
+    "mediane_auc_B": 0.7763016385145822,
+    "tenu": false
+  },
+  "combine": {
+    "paires": {
+      "climat->solaire": {
+        "test_B": {
+          "auc": 0.7785791105206554,
+          "sensibilite": 0.36363636363636365,
+          "specificite": 0.906054279749478,
+          "tp": 12,
+          "fp": 45,
+          "fn": 21,
+          "tn": 434,
+          "seuil": 0.18478991470940062
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.9545454545454546,
+          "sensibilite": 1.0,
+          "specificite": 0.8863636363636364,
+          "tp": 6,
+          "fp": 10,
+          "fn": 0,
+          "tn": 78,
+          "seuil": 0.18478991470940062
+        }
+      },
+      "climat->finance": {
+        "test_B": {
+          "auc": 0.7338064516129033,
+          "sensibilite": 0.0,
+          "specificite": 1.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 31,
+          "tn": 250,
+          "seuil": 0.18478991470940062
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.9545454545454546,
+          "sensibilite": 1.0,
+          "specificite": 0.8863636363636364,
+          "tp": 6,
+          "fp": 10,
+          "fn": 0,
+          "tn": 78,
+          "seuil": 0.18478991470940062
+        }
+      },
+      "solaire->climat": {
+        "test_B": {
+          "auc": 0.8446969696969697,
+          "sensibilite": 1.0,
+          "specificite": 0.4772727272727273,
+          "tp": 6,
+          "fp": 46,
+          "fn": 0,
+          "tn": 42,
+          "seuil": 0.09022884942947106
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.8327323337761751,
+          "sensibilite": 0.6666666666666666,
+          "specificite": 0.824634655532359,
+          "tp": 22,
+          "fp": 84,
+          "fn": 11,
+          "tn": 395,
+          "seuil": 0.09022884942947106
+        }
+      },
+      "solaire->finance": {
+        "test_B": {
+          "auc": 0.5763870967741935,
+          "sensibilite": 0.2903225806451613,
+          "specificite": 0.724,
+          "tp": 9,
+          "fp": 69,
+          "fn": 22,
+          "tn": 181,
+          "seuil": 0.09022884942947106
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.8327323337761751,
+          "sensibilite": 0.6666666666666666,
+          "specificite": 0.824634655532359,
+          "tp": 22,
+          "fp": 84,
+          "fn": 11,
+          "tn": 395,
+          "seuil": 0.09022884942947106
+        }
+      },
+      "finance->climat": {
+        "test_B": {
+          "auc": 0.9147727272727273,
+          "sensibilite": 1.0,
+          "specificite": 0.0,
+          "tp": 6,
+          "fp": 88,
+          "fn": 0,
+          "tn": 0,
+          "seuil": 0.12969933659022578
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.8478709677419355,
+          "sensibilite": 0.7741935483870968,
+          "specificite": 0.784,
+          "tp": 24,
+          "fp": 54,
+          "fn": 7,
+          "tn": 196,
+          "seuil": 0.12969933659022578
+        }
+      },
+      "finance->solaire": {
+        "test_B": {
+          "auc": 0.7329664072879104,
+          "sensibilite": 1.0,
+          "specificite": 0.0,
+          "tp": 33,
+          "fp": 479,
+          "fn": 0,
+          "tn": 0,
+          "seuil": 0.12969933659022578
+        },
+        "tenu": false,
+        "calibration_A": {
+          "auc": 0.8478709677419355,
+          "sensibilite": 0.7741935483870968,
+          "specificite": 0.784,
+          "tp": 24,
+          "fp": 54,
+          "fn": 7,
+          "tn": 196,
+          "seuil": 0.12969933659022578
+        }
+      }
+    },
+    "paires_tenues": "0/6",
+    "mediane_auc_B": 0.7561927810667793,
+    "tenu": false
+  },
+  "univarie": {
+    "pos_z": {
+      "mediane_auc_B_oriente": 0.4926314760508309,
+      "min": 0.39624849750110713,
+      "max": 0.6037515024988929
+    },
+    "largeur_z": {
+      "mediane_auc_B_oriente": 0.40276459796292785,
+      "min": 0.3193548387096774,
+      "max": 0.6806451612903226
+    },
+    "cohen_z": {
+      "mediane_auc_B_oriente": 0.5549242424242424,
+      "min": 0.5335483870967742,
+      "max": 0.6343392168026823
+    },
+    "pos_med": {
+      "mediane_auc_B_oriente": 0.4761043499511241,
+      "min": 0.4133295375466566,
+      "max": 0.5866704624533434
+    },
+    "largeur_med": {
+      "mediane_auc_B_oriente": 0.4395248044965787,
+      "min": 0.40570633263743916,
+      "max": 0.5878064516129032
+    },
+    "cohen_max": {
+      "mediane_auc_B_oriente": 0.6216774193548387,
+      "min": 0.6061238691718859,
+      "max": 0.625
+    },
+    "ecart_positions": {
+      "mediane_auc_B_oriente": 0.5359848484848485,
+      "min": 0.5192258064516129,
+      "max": 0.5807869931043209
+    },
+    "iqr_positions": {
+      "mediane_auc_B_oriente": 0.5729166666666666,
+      "min": 0.5091612903225806,
+      "max": 0.5789523628772063
+    },
+    "ordre_diff_moins_z": {
+      "mediane_auc_B_oriente": 0.5487758587967356,
+      "min": 0.5019354838709678,
+      "max": 0.5643939393939394
+    },
+    "ordre_abs_moins_z": {
+      "mediane_auc_B_oriente": 0.44187084555229716,
+      "min": 0.41769469222496364,
+      "max": 0.5823053077750364
+    }
+  }
+}

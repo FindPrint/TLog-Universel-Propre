@@ -1,0 +1,441 @@
+{
+ "design": {
+  "systemes": {
+   "blanc": 1000,
+   "logistique": 2000,
+   "ar1": 3000
+  },
+  "n": 1024,
+  "m": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "retard": 1,
+  "n_vecteurs": 1016,
+  "n_series": 16,
+  "n_pipeline_alertes": 8,
+  "n_null_c7_dev8": 5,
+  "intervalle": [
+   3.5,
+   4.5
+  ],
+  "critere_suit_m": {
+   "pente_entre": [
+    0.7,
+    1.3
+   ],
+   "correlation_min": 0.9
+  }
+ },
+ "provenance": {
+  "protocole": "PROTOCOLE_DEV9.md (gelé 2026-12-27, go 14h05)",
+  "dev8": "checkpoints/dev8/A_artefact/RAPPORT_DEV8_A.md",
+  "copie": "~/workspace/tlog-prive-niveau-superieur/monolith/TLog_Private_Next_Monolith.py",
+  "copie_sha_avant": "f7d86e2f7416ce5214d1e7dd0e5fa4c0f238b349fe420597e891b42ac77c8116",
+  "copie_sha_apres": "c9e5be80aded47ca3e0466a20be68999e8a2742fbe5d0777bc641e41ae67ccb3",
+  "original": "~/workspace/tlog-archive-retest-2026-12-27/monolith/TLog_V3_2_4_Universel_Candidate.py",
+  "original_sha256": "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464",
+  "sha_inchanges_pendant_run": true,
+  "series": "synthétiques graines fixes, régénérées, SHA comparés aux checkpoints dev8",
+  "duree_run_s": 20.79
+ },
+ "autotest_garde_m": {
+  "all_passed": true,
+  "passed": 9,
+  "total": 9,
+  "checks": {
+   "blanc_suit_m": true,
+   "logistique_ne_suit_pas_m": true,
+   "plateau_avec_c7_alerte": true,
+   "plateau_sans_c7_refusee": true,
+   "plateau_c7_dans_nul_refusee": true,
+   "suit_m_meme_avec_c7_refusee": true,
+   "m_unique_non_testable": true,
+   "qualification_declare_m": true,
+   "pas_de_verdict": true
+  },
+  "scope": "private_garde_m_software_only"
+ },
+ "equivalence_routes": {
+  "cles_identiques": [
+   "ancres",
+   "ancres_c1c7_nul2_blanc",
+   "ancres_c1c7_sans_nul",
+   "c5_nul2",
+   "cassure_v4",
+   "qualification",
+   "twonn_lb_natifs"
+  ],
+  "cles_differentes": [],
+  "routes_ajoutees": [
+   "--private-garde-m"
+  ],
+  "routes_retirees": [],
+  "selftests_ajoutes": [
+   "private_garde_m"
+  ],
+  "exclusion": "détail sceau integrite_source (hash du fichier, change avec la section ajoutée) ; ok/avertissement gardés"
+ },
+ "reproduction_dev8": {
+  "max_abs_diff_d_par_m": 0.0,
+  "series_sha_identiques": 48,
+  "sur": 48
+ },
+ "agregats": {
+  "blanc": {
+   "d_median_par_m": {
+    "2": {
+     "TwoNN": 1.986793877405706,
+     "LevinaBickel": 2.1001142199840834
+    },
+    "3": {
+     "TwoNN": 2.95611232867828,
+     "LevinaBickel": 3.139836476918676
+    },
+    "4": {
+     "TwoNN": 3.976522169451628,
+     "LevinaBickel": 4.165280978962478
+    },
+    "5": {
+     "TwoNN": 5.052884344398674,
+     "LevinaBickel": 5.170803818941309
+    },
+    "6": {
+     "TwoNN": 5.894006361062768,
+     "LevinaBickel": 6.143939807396048
+    },
+    "7": {
+     "TwoNN": 6.925606001745,
+     "LevinaBickel": 7.0223585484811695
+    },
+    "8": {
+     "TwoNN": 7.712965511319647,
+     "LevinaBickel": 7.846301247322783
+    }
+   },
+   "dans_intervalle_m4_sur16": {
+    "TwoNN": 16,
+    "LevinaBickel": 16
+   },
+   "pente_mediane": {
+    "TwoNN": 0.9417550343150292,
+    "LevinaBickel": 0.963032245787727
+   },
+   "pente_min_max": {
+    "TwoNN": [
+     0.8516352631136231,
+     1.0666979080521009
+    ],
+    "LevinaBickel": [
+     0.915962721920895,
+     1.0168477052118445
+    ]
+   },
+   "suit_m_sur16": {
+    "TwoNN": 16,
+    "LevinaBickel": 16
+   },
+   "statut_artefact_sur16": 16,
+   "avant_brute_sur8": 8,
+   "avant_qualifiee_c7_sur8": 2,
+   "apres_gardee_sur8": 0,
+   "apres_statuts": {
+    "REFUSEE_ARTEFACT_M": 8
+   },
+   "apres_sans_c7_statuts": {
+    "REFUSEE_ARTEFACT_M": 8
+   },
+   "m4_seul_statuts": {
+    "REFUSEE_NON_TESTABLE_M": 8
+   }
+  },
+  "logistique": {
+   "d_median_par_m": {
+    "2": {
+     "TwoNN": 1.0156700037371285,
+     "LevinaBickel": 1.039218835540138
+    },
+    "3": {
+     "TwoNN": 1.0155146681259724,
+     "LevinaBickel": 1.0382015105615365
+    },
+    "4": {
+     "TwoNN": 1.0157192125629244,
+     "LevinaBickel": 1.0411870573005313
+    },
+    "5": {
+     "TwoNN": 1.0157055599366522,
+     "LevinaBickel": 1.06671935359154
+    },
+    "6": {
+     "TwoNN": 1.0249243795942546,
+     "LevinaBickel": 1.1588958092356292
+    },
+    "7": {
+     "TwoNN": 1.0590381743024695,
+     "LevinaBickel": 1.2829344315732936
+    },
+    "8": {
+     "TwoNN": 1.1106737681492995,
+     "LevinaBickel": 1.4471644556158085
+    }
+   },
+   "dans_intervalle_m4_sur16": {
+    "TwoNN": 0,
+    "LevinaBickel": 0
+   },
+   "pente_mediane": {
+    "TwoNN": 0.013823503514125007,
+    "LevinaBickel": 0.0657286442106399
+   },
+   "pente_min_max": {
+    "TwoNN": [
+     0.005478681928068071,
+     0.01970200669609775
+    ],
+    "LevinaBickel": [
+     0.04982678026951984,
+     0.07867646585390066
+    ]
+   },
+   "suit_m_sur16": {
+    "TwoNN": 0,
+    "LevinaBickel": 0
+   },
+   "statut_artefact_sur16": 0,
+   "avant_brute_sur8": 0,
+   "avant_qualifiee_c7_sur8": 0,
+   "apres_gardee_sur8": 0,
+   "apres_statuts": {
+    "AUCUNE_ALERTE": 8
+   },
+   "apres_sans_c7_statuts": {
+    "AUCUNE_ALERTE": 8
+   },
+   "m4_seul_statuts": {
+    "AUCUNE_ALERTE": 8
+   }
+  },
+  "ar1": {
+   "d_median_par_m": {
+    "2": {
+     "TwoNN": 2.018031811929149,
+     "LevinaBickel": 2.1120456475612626
+    },
+    "3": {
+     "TwoNN": 3.0616036074883692,
+     "LevinaBickel": 3.121455897651328
+    },
+    "4": {
+     "TwoNN": 3.9869865708170016,
+     "LevinaBickel": 4.024845776657638
+    },
+    "5": {
+     "TwoNN": 4.908920264504873,
+     "LevinaBickel": 4.845029070081447
+    },
+    "6": {
+     "TwoNN": 5.659650383346495,
+     "LevinaBickel": 5.546222872222249
+    },
+    "7": {
+     "TwoNN": 6.537583271134608,
+     "LevinaBickel": 6.141195960267775
+    },
+    "8": {
+     "TwoNN": 7.124223072157942,
+     "LevinaBickel": 6.758025514005412
+    }
+   },
+   "dans_intervalle_m4_sur16": {
+    "TwoNN": 16,
+    "LevinaBickel": 16
+   },
+   "pente_mediane": {
+    "TwoNN": 0.8663359904755554,
+    "LevinaBickel": 0.7686693141692301
+   },
+   "pente_min_max": {
+    "TwoNN": [
+     0.7427915901478396,
+     0.9688344491653641
+    ],
+    "LevinaBickel": [
+     0.7237946545420342,
+     0.8147702531052579
+    ]
+   },
+   "suit_m_sur16": {
+    "TwoNN": 16,
+    "LevinaBickel": 16
+   },
+   "statut_artefact_sur16": 16,
+   "avant_brute_sur8": 8,
+   "avant_qualifiee_c7_sur8": 4,
+   "apres_gardee_sur8": 0,
+   "apres_statuts": {
+    "REFUSEE_ARTEFACT_M": 8
+   },
+   "apres_sans_c7_statuts": {
+    "REFUSEE_ARTEFACT_M": 8
+   },
+   "m4_seul_statuts": {
+    "REFUSEE_NON_TESTABLE_M": 8
+   }
+  }
+ },
+ "c7_calculee_par_garde": {
+  "blanc": {
+   "statut": "REFUSEE_ARTEFACT_M",
+   "alerte_brute": true,
+   "alerte_gardee": false,
+   "c7_source": "calcule_n_null_5",
+   "pentes": {
+    "TwoNN": 0.9957384181879582,
+    "LevinaBickel": 0.9497904369440544
+   }
+  },
+  "logistique": {
+   "statut": "AUCUNE_ALERTE",
+   "alerte_brute": false,
+   "alerte_gardee": false,
+   "c7_source": "calcule_n_null_5",
+   "pentes": {
+    "TwoNN": 0.017190202570737084,
+    "LevinaBickel": 0.06274882225862108
+   }
+  },
+  "ar1": {
+   "statut": "REFUSEE_ARTEFACT_M",
+   "alerte_brute": true,
+   "alerte_gardee": false,
+   "c7_source": "calcule_n_null_5",
+   "pentes": {
+    "TwoNN": 0.75472440361914,
+    "LevinaBickel": 0.7612105492951716
+   }
+  }
+ },
+ "selftests_extension": {
+  "S46_integration": {
+   "all_passed": true,
+   "passed": 6,
+   "total": 6,
+   "s": 0.02
+  },
+  "S47_LB_model_guard": {
+   "all_passed": true,
+   "passed": 5,
+   "total": 5,
+   "s": 0.06
+  },
+  "S51_D1_grid_metadata": {
+   "all_passed": true,
+   "passed": 6,
+   "total": 6,
+   "s": 0.22
+  },
+  "S55_additive_contract": {
+   "all_passed": false,
+   "passed": 5,
+   "total": 6,
+   "s": 0.09
+  },
+  "S57_qualification": {
+   "all_passed": false,
+   "passed": 9,
+   "total": 10,
+   "s": 5.69
+  },
+  "S57_multiflux": {
+   "all_passed": true,
+   "passed": 17,
+   "total": 17,
+   "s": 0.0
+  },
+  "S61_prospective": {
+   "all_passed": true,
+   "passed": 4,
+   "total": 4,
+   "s": 0.1
+  },
+  "S61_stable_separation": {
+   "all_passed": true,
+   "passed": 8,
+   "total": 8,
+   "s": 0.03
+  },
+  "S62_D2_original_slots": {
+   "all_passed": true,
+   "passed": 6,
+   "total": 6,
+   "s": 0.01
+  },
+  "S62_qualified_separation": {
+   "all_passed": true,
+   "passed": 8,
+   "total": 8,
+   "s": 0.07
+  },
+  "private_next_dev2": {
+   "all_passed": true,
+   "passed": 5,
+   "total": 5,
+   "s": 2.3
+  },
+  "private_next_dev3": {
+   "all_passed": true,
+   "passed": 4,
+   "total": 4,
+   "s": 1.29
+  },
+  "private_next_dev6_c5": {
+   "all_passed": true,
+   "passed": 5,
+   "total": 5,
+   "s": 65.14
+  },
+  "private_next_trois_verdicts": {
+   "all_passed": true,
+   "passed": 4,
+   "total": 4,
+   "s": 0.19
+  },
+  "private_qualification": {
+   "all_passed": true,
+   "passed": 5,
+   "total": 5,
+   "s": 0.08
+  },
+  "private_next_dev7_cassure_v4": {
+   "all_passed": true,
+   "passed": 5,
+   "total": 5,
+   "s": 1.71
+  },
+  "private_next_dev7_f3_scores": {
+   "all_passed": true,
+   "passed": 10,
+   "total": 10,
+   "s": 31.62
+  },
+  "private_c1c7": {
+   "all_passed": true,
+   "passed": 6,
+   "total": 6,
+   "s": 9.19
+  },
+  "private_garde_m": {
+   "all_passed": true,
+   "passed": 9,
+   "total": 9,
+   "s": 0.26
+  }
+ },
+ "selftests_preexistants": "S55_additive_contract 5/6 et S57_qualification 9/10 identiques sur copie reconstruite sans section 28 (SHA f7d86e2f exact) : échecs préexistants à dev9, non introduits par la garde"
+}

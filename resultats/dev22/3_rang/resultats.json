@@ -1,0 +1,555 @@
+{
+  "protocole": "checkpoints/dev22/3_rang/PROTOCOLE.md",
+  "protocole_sha256": "56a85a2657c944af2b743984e20a768bebc1a539ed1403a2476b1be6cd676711",
+  "monolithe_sha256": "a17b6068c162633587f92816f8f61c42cdc0a1a8ca2f563d466aa4e6e5b02b2f",
+  "script_traits_dev15_sha256": "b87093594c78fe4e86f56b6bcb0a37169f8f1b0c315a120c289dac2dd00640ec",
+  "parametres": {
+    "W": 240,
+    "pas": 6,
+    "H": 24,
+    "periode": 12,
+    "graine_base": 20261228
+  },
+  "domaines": {
+    "hydrologie_debit": {
+      "n_mois": 1512,
+      "debut": "1900-01",
+      "fin": "2025-12",
+      "prepare_sha256": "2c818f91f2ed1f20e60515208083ec07aa81d409bdc36eb4779496355084c878",
+      "positions": 208,
+      "evenements_total": 58,
+      "prevalence_totale": 0.27884615384615385,
+      "n_calibration_signes": 104,
+      "n_test": 104,
+      "evenements_test": 32,
+      "prevalence_test": 0.3076923076923077,
+      "evaluable": true,
+      "signes": {
+        "C1": {
+          "auc_calibration_premiere_moitie": 0.34122287968441817,
+          "signe": -1
+        },
+        "C2": {
+          "auc_calibration_premiere_moitie": 0.4935897435897436,
+          "signe": -1
+        },
+        "C3": {
+          "auc_calibration_premiere_moitie": 0.5562130177514792,
+          "signe": 1
+        },
+        "C4": {
+          "auc_calibration_premiere_moitie": 0.5004930966469427,
+          "signe": 1
+        },
+        "C5": {
+          "auc_calibration_premiere_moitie": 0.623767258382643,
+          "signe": 1
+        },
+        "C6": {
+          "auc_calibration_premiere_moitie": 0.5162721893491125,
+          "signe": 1
+        },
+        "C7": {
+          "auc_calibration_premiere_moitie": 0.532051282051282,
+          "signe": 1
+        },
+        "C8": {
+          "auc_calibration_premiere_moitie": 0.5177514792899408,
+          "signe": 1
+        }
+      },
+      "par_classe": {
+        "C1": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.3797743055555556,
+          "rang_median": 29.49598641556036,
+          "couverture_q80_fraction_le_80": 0.875,
+          "couverture_q90_fraction_le_90": 0.9038461538461539
+        },
+        "C2": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.4314236111111111,
+          "rang_median": 78.78706854642684,
+          "couverture_q80_fraction_le_80": 0.5096153846153846,
+          "couverture_q90_fraction_le_90": 0.6538461538461539
+        },
+        "C3": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.4982638888888889,
+          "rang_median": 48.91536603493125,
+          "couverture_q80_fraction_le_80": 0.7980769230769231,
+          "couverture_q90_fraction_le_90": 0.8653846153846154
+        },
+        "C4": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.3697916666666667,
+          "rang_median": 87.60474860335196,
+          "couverture_q80_fraction_le_80": 0.3942307692307692,
+          "couverture_q90_fraction_le_90": 0.6442307692307693
+        },
+        "C5": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.5512152777777778,
+          "rang_median": 65.30638852672752,
+          "couverture_q80_fraction_le_80": 0.6730769230769231,
+          "couverture_q90_fraction_le_90": 0.875
+        },
+        "C6": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.671875,
+          "rang_median": 70.42458847111705,
+          "couverture_q80_fraction_le_80": 0.6346153846153846,
+          "couverture_q90_fraction_le_90": 0.8557692307692307
+        },
+        "C7": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.4318576388888889,
+          "rang_median": 71.75109443402127,
+          "couverture_q80_fraction_le_80": 0.6153846153846154,
+          "couverture_q90_fraction_le_90": 0.7884615384615384
+        },
+        "C8": {
+          "n": 104,
+          "evenements": 32,
+          "auc": 0.3283420138888889,
+          "rang_median": 71.62900476419424,
+          "couverture_q80_fraction_le_80": 0.5769230769230769,
+          "couverture_q90_fraction_le_90": 0.7307692307692307
+        }
+      },
+      "composite_principal_z_c2_c4_c6": {
+        "n": 104,
+        "evenements": 32,
+        "auc": 0.6427951388888888,
+        "rang_median": 27.322744391681677,
+        "couverture_q80_fraction_le_80": 0.8846153846153846,
+        "couverture_q90_fraction_le_90": 0.9711538461538461
+      },
+      "composite_secondaire_borne_c1_c8": {
+        "n": 104,
+        "evenements": 32,
+        "auc": 0.3589409722222222,
+        "rang_median": 60.80603687916975,
+        "couverture_q80_fraction_le_80": 0.9807692307692307,
+        "couverture_q90_fraction_le_90": 1.0
+      }
+    },
+    "niveau_marin": {
+      "n_mois": 1267,
+      "debut": "1920-06",
+      "fin": "2025-12",
+      "prepare_sha256": "04d20e6fedb54f7e9abf5a25c958e98f97d9697a49197645be35f6e3bb9bfe3e",
+      "positions": 168,
+      "evenements_total": 60,
+      "prevalence_totale": 0.35714285714285715,
+      "n_calibration_signes": 84,
+      "n_test": 84,
+      "evenements_test": 22,
+      "prevalence_test": 0.2619047619047619,
+      "evaluable": true,
+      "signes": {
+        "C1": {
+          "auc_calibration_premiere_moitie": 0.4662471395881007,
+          "signe": -1
+        },
+        "C2": {
+          "auc_calibration_premiere_moitie": 0.5892448512585813,
+          "signe": 1
+        },
+        "C3": {
+          "auc_calibration_premiere_moitie": 0.6693363844393593,
+          "signe": 1
+        },
+        "C4": {
+          "auc_calibration_premiere_moitie": 0.4010297482837529,
+          "signe": -1
+        },
+        "C5": {
+          "auc_calibration_premiere_moitie": 0.5881006864988558,
+          "signe": 1
+        },
+        "C6": {
+          "auc_calibration_premiere_moitie": 0.5145881006864989,
+          "signe": 1
+        },
+        "C7": {
+          "auc_calibration_premiere_moitie": 0.4204805491990847,
+          "signe": -1
+        },
+        "C8": {
+          "auc_calibration_premiere_moitie": 0.4862700228832952,
+          "signe": -1
+        }
+      },
+      "par_classe": {
+        "C1": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.593475073313783,
+          "rang_median": 60.91847265221878,
+          "couverture_q80_fraction_le_80": 0.8095238095238095,
+          "couverture_q90_fraction_le_90": 0.8809523809523809
+        },
+        "C2": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.6671554252199413,
+          "rang_median": 39.36663459014959,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C3": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.46114369501466274,
+          "rang_median": 53.377940859054604,
+          "couverture_q80_fraction_le_80": 0.8214285714285714,
+          "couverture_q90_fraction_le_90": 0.9047619047619048
+        },
+        "C4": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.7434017595307918,
+          "rang_median": 29.888876783963397,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C5": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.5718475073313783,
+          "rang_median": 44.91379310344828,
+          "couverture_q80_fraction_le_80": 0.8571428571428571,
+          "couverture_q90_fraction_le_90": 0.9404761904761905
+        },
+        "C6": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.6202346041055719,
+          "rang_median": 27.969924812030076,
+          "couverture_q80_fraction_le_80": 0.9166666666666666,
+          "couverture_q90_fraction_le_90": 0.9880952380952381
+        },
+        "C7": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.7434017595307918,
+          "rang_median": 28.721822541966432,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C8": {
+          "n": 84,
+          "evenements": 22,
+          "auc": 0.5197947214076246,
+          "rang_median": 40.48690342278644,
+          "couverture_q80_fraction_le_80": 0.8095238095238095,
+          "couverture_q90_fraction_le_90": 0.9166666666666666
+        }
+      },
+      "composite_principal_z_c2_c4_c6": {
+        "n": 84,
+        "evenements": 22,
+        "auc": 0.7133431085043989,
+        "rang_median": 23.970401125025113,
+        "couverture_q80_fraction_le_80": 1.0,
+        "couverture_q90_fraction_le_90": 1.0
+      },
+      "composite_secondaire_borne_c1_c8": {
+        "n": 84,
+        "evenements": 22,
+        "auc": 0.6920821114369502,
+        "rang_median": 38.17579908675799,
+        "couverture_q80_fraction_le_80": 1.0,
+        "couverture_q90_fraction_le_90": 1.0
+      }
+    },
+    "geomagnetique_ap": {
+      "n_mois": 1128,
+      "debut": "1932-01",
+      "fin": "2025-12",
+      "prepare_sha256": "1d4f4c992eff1f020e9e458bc1d080e2484c2411a77e533ea01a639b1f36c8af",
+      "positions": 144,
+      "evenements_total": 34,
+      "prevalence_totale": 0.2361111111111111,
+      "n_calibration_signes": 72,
+      "n_test": 72,
+      "evenements_test": 15,
+      "prevalence_test": 0.20833333333333334,
+      "evaluable": true,
+      "signes": {
+        "C1": {
+          "auc_calibration_premiere_moitie": 0.637537239324727,
+          "signe": 1
+        },
+        "C2": {
+          "auc_calibration_premiere_moitie": 0.27507447864945384,
+          "signe": -1
+        },
+        "C3": {
+          "auc_calibration_premiere_moitie": 0.48659384309831183,
+          "signe": -1
+        },
+        "C4": {
+          "auc_calibration_premiere_moitie": 0.33962264150943394,
+          "signe": -1
+        },
+        "C5": {
+          "auc_calibration_premiere_moitie": 0.8162859980139027,
+          "signe": 1
+        },
+        "C6": {
+          "auc_calibration_premiere_moitie": 0.7010923535253227,
+          "signe": 1
+        },
+        "C7": {
+          "auc_calibration_premiere_moitie": 0.29493545183714004,
+          "signe": -1
+        },
+        "C8": {
+          "auc_calibration_premiere_moitie": 0.7149950347567031,
+          "signe": 1
+        }
+      },
+      "par_classe": {
+        "C1": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.6339181286549708,
+          "rang_median": 31.872616323417237,
+          "couverture_q80_fraction_le_80": 0.7777777777777778,
+          "couverture_q90_fraction_le_90": 0.8611111111111112
+        },
+        "C2": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.6526315789473685,
+          "rang_median": 88.47968909040438,
+          "couverture_q80_fraction_le_80": 0.4166666666666667,
+          "couverture_q90_fraction_le_90": 0.5277777777777778
+        },
+        "C3": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.560233918128655,
+          "rang_median": 64.97113997113996,
+          "couverture_q80_fraction_le_80": 0.6944444444444444,
+          "couverture_q90_fraction_le_90": 0.8055555555555556
+        },
+        "C4": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.5532163742690058,
+          "rang_median": 10.737812911725953,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C5": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.6783625730994152,
+          "rang_median": 49.33086648165279,
+          "couverture_q80_fraction_le_80": 0.8194444444444444,
+          "couverture_q90_fraction_le_90": 0.875
+        },
+        "C6": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.5614035087719298,
+          "rang_median": 15.208695652173912,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C7": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.43508771929824563,
+          "rang_median": 23.99513568868408,
+          "couverture_q80_fraction_le_80": 0.9583333333333334,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C8": {
+          "n": 72,
+          "evenements": 15,
+          "auc": 0.43508771929824563,
+          "rang_median": 42.45301879248301,
+          "couverture_q80_fraction_le_80": 0.8888888888888888,
+          "couverture_q90_fraction_le_90": 0.9722222222222222
+        }
+      },
+      "composite_principal_z_c2_c4_c6": {
+        "n": 72,
+        "evenements": 15,
+        "auc": 0.47953216374269003,
+        "rang_median": 8.556394417753374,
+        "couverture_q80_fraction_le_80": 1.0,
+        "couverture_q90_fraction_le_90": 1.0
+      },
+      "composite_secondaire_borne_c1_c8": {
+        "n": 72,
+        "evenements": 15,
+        "auc": 0.6292397660818714,
+        "rang_median": 41.891288463099784,
+        "couverture_q80_fraction_le_80": 1.0,
+        "couverture_q90_fraction_le_90": 1.0
+      }
+    },
+    "sismique_compte": {
+      "n_mois": 636,
+      "debut": "1973-01",
+      "fin": "2025-12",
+      "prepare_sha256": "b18f45b6679f4b969e6decfd7777aa2a7ac4106d3e65150901e65a5cf677ff65",
+      "positions": 62,
+      "evenements_total": 30,
+      "prevalence_totale": 0.4838709677419355,
+      "n_calibration_signes": 31,
+      "n_test": 31,
+      "evenements_test": 9,
+      "prevalence_test": 0.2903225806451613,
+      "evaluable": true,
+      "signes": {
+        "C1": {
+          "auc_calibration_premiere_moitie": 0.3761904761904762,
+          "signe": -1
+        },
+        "C2": {
+          "auc_calibration_premiere_moitie": 0.3523809523809524,
+          "signe": -1
+        },
+        "C3": {
+          "auc_calibration_premiere_moitie": 0.4666666666666667,
+          "signe": -1
+        },
+        "C4": {
+          "auc_calibration_premiere_moitie": 0.4714285714285714,
+          "signe": -1
+        },
+        "C5": {
+          "auc_calibration_premiere_moitie": 0.4380952380952381,
+          "signe": -1
+        },
+        "C6": {
+          "auc_calibration_premiere_moitie": 0.5428571428571428,
+          "signe": 1
+        },
+        "C7": {
+          "auc_calibration_premiere_moitie": 0.47619047619047616,
+          "signe": -1
+        },
+        "C8": {
+          "auc_calibration_premiere_moitie": 0.6428571428571429,
+          "signe": 1
+        }
+      },
+      "par_classe": {
+        "C1": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.6313131313131313,
+          "rang_median": 24.24242424242425,
+          "couverture_q80_fraction_le_80": 0.8387096774193549,
+          "couverture_q90_fraction_le_90": 0.8387096774193549
+        },
+        "C2": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.4166666666666667,
+          "rang_median": 90.56603773584905,
+          "couverture_q80_fraction_le_80": 0.22580645161290322,
+          "couverture_q90_fraction_le_90": 0.45161290322580644
+        },
+        "C3": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.5353535353535354,
+          "rang_median": 37.5,
+          "couverture_q80_fraction_le_80": 0.8709677419354839,
+          "couverture_q90_fraction_le_90": 0.9354838709677419
+        },
+        "C4": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.12121212121212122,
+          "rang_median": 33.9622641509434,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C5": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.5959595959595959,
+          "rang_median": 53.333333333333336,
+          "couverture_q80_fraction_le_80": 0.7741935483870968,
+          "couverture_q90_fraction_le_90": 0.8387096774193549
+        },
+        "C6": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.6035353535353535,
+          "rang_median": 5.2631578947368425,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C7": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.20202020202020202,
+          "rang_median": 39.473684210526315,
+          "couverture_q80_fraction_le_80": 1.0,
+          "couverture_q90_fraction_le_90": 1.0
+        },
+        "C8": {
+          "n": 31,
+          "evenements": 9,
+          "auc": 0.6388888888888888,
+          "rang_median": 24.390243902439025,
+          "couverture_q80_fraction_le_80": 0.9354838709677419,
+          "couverture_q90_fraction_le_90": 0.967741935483871
+        }
+      },
+      "composite_principal_z_c2_c4_c6": {
+        "n": 31,
+        "evenements": 9,
+        "auc": 0.3409090909090909,
+        "rang_median": 10.256410256410257,
+        "couverture_q80_fraction_le_80": 1.0,
+        "couverture_q90_fraction_le_90": 1.0
+      },
+      "composite_secondaire_borne_c1_c8": {
+        "n": 31,
+        "evenements": 9,
+        "auc": 0.43434343434343436,
+        "rang_median": 40.78947368421053,
+        "couverture_q80_fraction_le_80": 1.0,
+        "couverture_q90_fraction_le_90": 1.0
+      }
+    }
+  },
+  "domaines_evaluables": 4,
+  "mediane_auc_composite_principal_z_c2_c4_c6": 0.5611636513157894,
+  "mediane_auc_composite_secondaire_borne_c1_c8": 0.5317916002126528,
+  "mediane_auc_par_classe": {
+    "C1": 0.6123941023134571,
+    "C2": 0.5420275950292398,
+    "C3": 0.5168087121212122,
+    "C4": 0.46150402046783623,
+    "C5": 0.5839035516454871,
+    "C6": 0.6118849788204627,
+    "C7": 0.43347267909356724,
+    "C8": 0.4774412203529351
+  },
+  "critere_principal": ">=3 domaines evaluables ET mediane AUC composite z C2/C4/C6 >= 0,70",
+  "verdict": "NON_TENU",
+  "alarme": null,
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "conclusion_clinique": null,
+  "conclusion_financiere": null
+}
