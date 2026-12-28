@@ -1,0 +1,3777 @@
+{
+ "n_series": 138,
+ "n_systems": 46,
+ "groupes": {
+  "confine": 110,
+  "fuite": 22,
+  "chaotique_lyap": 48,
+  "stable_lyap": 48,
+  "critique": 18,
+  "noncritique": 51
+ },
+ "champs": {
+  "Higuchi": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.5516528925619835,
+   "auc_chaotique_vs_stable": 0.15234375,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5174291938997821,
+   "spearman_lyapunov": -0.5078772474293904,
+   "spearman_log_ratio": -0.27240951325407053,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.018029993671576497,
+   "mediane_confine": 1.8109977053748034,
+   "mediane_fuite": 1.9615697228108133,
+   "mediane_critique": 1.7962948558461003,
+   "n_valide": 138
+  },
+  "Katz": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.6826446280991736,
+   "auc_chaotique_vs_stable": 0.1879340277777778,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.4738562091503268,
+   "spearman_lyapunov": -0.49906994865185894,
+   "spearman_log_ratio": -0.4117318648957144,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.018951129513503622,
+   "mediane_confine": 1.0255011437259132,
+   "mediane_fuite": 1.0002579074460163,
+   "mediane_critique": 1.0365943987100406,
+   "n_valide": 138
+  },
+  "Petrosian": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.4863636363636364,
+   "auc_chaotique_vs_stable": 0.17122395833333334,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.6187363834422658,
+   "spearman_lyapunov": -0.48304185330796134,
+   "spearman_log_ratio": -0.18766552165209888,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.2041614594764438,
+   "mediane_confine": 1.023525938236157,
+   "mediane_fuite": 1.0316478846387858,
+   "mediane_critique": 1.0314730761264195,
+   "n_valide": 138
+  },
+  "Sevcik": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.7068819031435853,
+   "auc_chaotique_vs_stable": 0.2105034722222222,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.44560185185185186,
+   "spearman_lyapunov": -0.4677412562538116,
+   "spearman_log_ratio": -0.44887186568565474,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.014464184356310895,
+   "mediane_confine": 1.6389598503245106,
+   "mediane_fuite": 1.3984712946741382,
+   "mediane_critique": 1.5869777879453268,
+   "n_valide": 135
+  },
+  "BoxCounting": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.372982158028887,
+   "auc_chaotique_vs_stable": 0.3715277777777778,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.9571759259259259,
+   "spearman_lyapunov": -0.026356044654673876,
+   "spearman_log_ratio": 0.19053770905127093,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.4426561544186311,
+   "mediane_confine": 1.0100938545779896,
+   "mediane_fuite": 1.059470644634259,
+   "mediane_critique": 1.099530882952149,
+   "n_valide": 135
+  },
+  "DFA_Dim": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.675446049277825,
+   "auc_chaotique_vs_stable": 0.14149305555555555,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5190972222222222,
+   "spearman_lyapunov": -0.570969102345361,
+   "spearman_log_ratio": -0.3220545348569405,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.0024838630887763233,
+   "mediane_confine": 1.635243816496209,
+   "mediane_fuite": 1.4979037921278944,
+   "mediane_critique": 1.7481949157142318,
+   "n_valide": 135
+  },
+  "PermutationEntropy": {
+   "classe": "C1",
+   "auc_confine_vs_fuite": 0.4570247933884298,
+   "auc_chaotique_vs_stable": 0.2981770833333333,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.656318082788671,
+   "spearman_lyapunov": -0.16127017079933953,
+   "spearman_log_ratio": 0.024972389941698547,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.1657630886519981,
+   "mediane_confine": 0.7737053348547743,
+   "mediane_fuite": 0.8808820656205871,
+   "mediane_critique": 0.8473231340496861,
+   "n_valide": 138
+  },
+  "CorrelationD2": {
+   "classe": "C2",
+   "auc_confine_vs_fuite": 0.8297872340425532,
+   "auc_chaotique_vs_stable": 0.7832647462277091,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.37037037037037035,
+   "spearman_lyapunov": 0.5656556465067368,
+   "spearman_log_ratio": -0.15735817540485003,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.287310138672676,
+   "mediane_confine": 1.1456431611739832,
+   "mediane_fuite": 0.49480389544136766,
+   "mediane_critique": 0.46401018740126226,
+   "n_valide": 59
+  },
+  "InformationD1": {
+   "classe": "C2",
+   "auc_confine_vs_fuite": 0.5322314049586777,
+   "auc_chaotique_vs_stable": 0.7803819444444444,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5348583877995643,
+   "spearman_lyapunov": 0.5877916598134152,
+   "spearman_log_ratio": 0.1620141320398447,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.07589347813220625,
+   "mediane_confine": 1.3907011715402082,
+   "mediane_fuite": 1.1894538409261144,
+   "mediane_critique": 1.1464545535271116,
+   "n_valide": 138
+  },
+  "TwoNN": {
+   "classe": "C2",
+   "auc_confine_vs_fuite": 0.5890196078431372,
+   "auc_chaotique_vs_stable": 0.5923392612859097,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.6183673469387755,
+   "spearman_lyapunov": 0.3397665358303256,
+   "spearman_log_ratio": 0.21540546374214764,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.09828386445073341,
+   "mediane_confine": 3.6703559177660248,
+   "mediane_fuite": 2.0722490663407376,
+   "mediane_critique": 3.744134918182619,
+   "n_valide": 104
+  },
+  "VisibilityGraph": {
+   "classe": "C2",
+   "auc_confine_vs_fuite": 0.6632231404958677,
+   "auc_chaotique_vs_stable": 0.5295138888888888,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.38344226579520696,
+   "spearman_lyapunov": 0.017932757468076998,
+   "spearman_log_ratio": -0.17030582345601475,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.0910807793048899,
+   "mediane_confine": 1.7879567424670169,
+   "mediane_fuite": 1.6805912596768138,
+   "mediane_critique": 1.7248624728282516,
+   "n_valide": 138
+  },
+  "FisherInfo": {
+   "classe": "C2",
+   "auc_confine_vs_fuite": 0.6520661157024793,
+   "auc_chaotique_vs_stable": 0.22265625,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.7004357298474946,
+   "spearman_lyapunov": -0.49661526564337954,
+   "spearman_log_ratio": -0.22598238300403342,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.28945324119433014,
+   "mediane_confine": 0.17488789289051895,
+   "mediane_fuite": 0.11810248298303792,
+   "mediane_critique": 0.48699722751818825,
+   "n_valide": 138
+  },
+  "LevinaBickel": {
+   "classe": "C3",
+   "auc_confine_vs_fuite": 0.5618181818181818,
+   "auc_chaotique_vs_stable": 0.6414473684210527,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5049645390070922,
+   "spearman_lyapunov": 0.3316660961088509,
+   "spearman_log_ratio": 0.06589119988942183,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.04306454575600636,
+   "mediane_confine": 1.4477405425466232,
+   "mediane_fuite": 1.37659133713252,
+   "mediane_critique": 1.3285410765945553,
+   "n_valide": 128
+  },
+  "PCAIntrinsic95": {
+   "classe": "C3",
+   "auc_confine_vs_fuite": 0.6574380165289256,
+   "auc_chaotique_vs_stable": 0.7786458333333334,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.7952069716775599,
+   "spearman_lyapunov": 0.40938792630453913,
+   "spearman_log_ratio": -0.04208773221618839,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.2945011731477537,
+   "mediane_confine": 7.0,
+   "mediane_fuite": 2.0,
+   "mediane_critique": 5.0,
+   "n_valide": 138
+  },
+  "LocalPCA": {
+   "classe": "C3",
+   "auc_confine_vs_fuite": 0.630622009569378,
+   "auc_chaotique_vs_stable": 0.6515151515151515,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.46904761904761905,
+   "spearman_lyapunov": 0.3428404589657091,
+   "spearman_log_ratio": -0.010279932404241535,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.12448058937577562,
+   "mediane_confine": 3.0,
+   "mediane_fuite": 1.5,
+   "mediane_critique": 2.0,
+   "n_valide": 123
+  },
+  "GraphDimension": {
+   "classe": "C3",
+   "auc_confine_vs_fuite": 0.6706864564007421,
+   "auc_chaotique_vs_stable": 0.8350694444444444,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.37777777777777777,
+   "spearman_lyapunov": 0.6420258466889665,
+   "spearman_log_ratio": -0.08966450492180376,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.2875773901248626,
+   "mediane_confine": 1.017448871859673,
+   "mediane_fuite": 0.9151825113752129,
+   "mediane_critique": 0.9046880650870283,
+   "n_valide": 126
+  },
+  "MFA_Dim": {
+   "classe": "C3",
+   "auc_confine_vs_fuite": 0.5996503496503497,
+   "auc_chaotique_vs_stable": 0.7016369047619048,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5138888888888888,
+   "spearman_lyapunov": 0.31345119119696757,
+   "spearman_log_ratio": 0.08919363876399901,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.04529362624018524,
+   "mediane_confine": 5.0,
+   "mediane_fuite": 3.0,
+   "mediane_critique": 5.0,
+   "n_valide": 132
+  },
+  "LZ76_Witness": {
+   "classe": "C3",
+   "auc_confine_vs_fuite": 0.5541322314049587,
+   "auc_chaotique_vs_stable": 0.7684461805555556,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.33877995642701525,
+   "spearman_lyapunov": 0.4058886814124559,
+   "spearman_log_ratio": 0.0003861169605140307,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.2270932707425496,
+   "mediane_confine": 0.1398137496294416,
+   "mediane_fuite": 0.12336507320244847,
+   "mediane_critique": 0.12336507320244847,
+   "n_valide": 138
+  },
+  "SpectralBeta": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.7169421487603306,
+   "auc_chaotique_vs_stable": 0.5134548611111112,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.3627450980392157,
+   "spearman_lyapunov": 0.07028851617789529,
+   "spearman_log_ratio": -0.0751130245128367,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.09730168317289992,
+   "mediane_confine": 2.5753562482645194,
+   "mediane_fuite": 0.30453682150779293,
+   "mediane_critique": 1.8000032448499999,
+   "n_valide": 138
+  },
+  "SpectralR2": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.565702479338843,
+   "auc_chaotique_vs_stable": 0.4162326388888889,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.434640522875817,
+   "spearman_lyapunov": -0.15772978253887715,
+   "spearman_log_ratio": 0.022658759347354823,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.004987019526180733,
+   "mediane_confine": 0.6645270885850715,
+   "mediane_fuite": 0.2286011817030018,
+   "mediane_critique": 0.4372260147828302,
+   "n_valide": 138
+  },
+  "SpectralDimension": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.11666666666666667,
+   "auc_chaotique_vs_stable": 0.625,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.1111111111111111,
+   "spearman_lyapunov": -0.05664411840370207,
+   "spearman_log_ratio": 0.7480248794708674,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.5587662407057373,
+   "mediane_confine": 1.566764585563724,
+   "mediane_fuite": 1.8679032642688567,
+   "mediane_critique": 1.5786710656613012,
+   "n_valide": 19
+  },
+  "SpectralDimensionBruteInfo": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.2830578512396694,
+   "auc_chaotique_vs_stable": 0.4865451388888889,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5588235294117647,
+   "spearman_lyapunov": -0.07028851617789529,
+   "spearman_log_ratio": 0.0751130245128367,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.024003456620518254,
+   "mediane_confine": 1.2123218758677403,
+   "mediane_fuite": 2.347731589246104,
+   "mediane_critique": 1.599998377575,
+   "n_valide": 138
+  },
+  "SpectralRegime": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": null,
+   "auc_chaotique_vs_stable": null,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": null,
+   "spearman_lyapunov": null,
+   "spearman_log_ratio": null,
+   "spearman_abs_d_moins4_vs_dist_crit": null,
+   "mediane_confine": null,
+   "mediane_fuite": null,
+   "mediane_critique": null,
+   "n_valide": 0
+  },
+  "Hurst": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.324553950722175,
+   "auc_chaotique_vs_stable": 0.8585069444444444,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.4809027777777778,
+   "spearman_lyapunov": 0.570969102345361,
+   "spearman_log_ratio": 0.3220545348569405,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.0016153220818625252,
+   "mediane_confine": 0.3647561835037909,
+   "mediane_fuite": 0.5020962078721056,
+   "mediane_critique": 0.2518050842857683,
+   "n_valide": 135
+  },
+  "HurstRS_Raw": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.24511469838572641,
+   "auc_chaotique_vs_stable": 0.8289930555555556,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.5925925925925926,
+   "spearman_lyapunov": 0.6092228510534811,
+   "spearman_log_ratio": 0.5403820616941869,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.07898887223230468,
+   "mediane_confine": 0.5562538574597776,
+   "mediane_fuite": 0.9166746248170823,
+   "mediane_critique": 0.5741849598193989,
+   "n_valide": 135
+  },
+  "SampleEn": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.534297520661157,
+   "auc_chaotique_vs_stable": 0.6193576388888888,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.42538126361655776,
+   "spearman_lyapunov": 0.2729207415635196,
+   "spearman_log_ratio": 0.01579750710643533,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.13013439188351075,
+   "mediane_confine": 0.27784848727120853,
+   "mediane_fuite": 0.2943504803284681,
+   "mediane_critique": 0.23123749727689052,
+   "n_valide": 138
+  },
+  "MaxLyapunov": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.4264232008592911,
+   "auc_chaotique_vs_stable": 0.7916666666666666,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.38666666666666666,
+   "spearman_lyapunov": 0.3659436985825906,
+   "spearman_log_ratio": 0.0324202252493525,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.2701092568557406,
+   "mediane_confine": 0.01712397736033699,
+   "mediane_fuite": 0.028485514848151823,
+   "mediane_critique": 0.02378730845093362,
+   "n_valide": 123
+  },
+  "MultifractalDeltaAlpha": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.5089209855564996,
+   "auc_chaotique_vs_stable": 0.8159722222222222,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.4201388888888889,
+   "spearman_lyapunov": 0.4551590116077672,
+   "spearman_log_ratio": 0.1757782231218619,
+   "spearman_abs_d_moins4_vs_dist_crit": -0.21043286560399735,
+   "mediane_confine": 0.2559698028837414,
+   "mediane_fuite": 0.18217823802240551,
+   "mediane_critique": 0.15011664068578867,
+   "n_valide": 135
+  },
+  "SingularityFmax": {
+   "classe": "C4",
+   "auc_confine_vs_fuite": 0.3470688190314358,
+   "auc_chaotique_vs_stable": 0.3324652777777778,
+   "auc_critique_vs_noncrit_moins_abs_d_moins4": 0.6134259259259259,
+   "spearman_lyapunov": -0.1962246407801587,
+   "spearman_log_ratio": -0.039753569693139326,
+   "spearman_abs_d_moins4_vs_dist_crit": 0.20236271952801194,
+   "mediane_confine": 0.9892865030542934,
+   "mediane_fuite": 0.9992046477820296,
+   "mediane_critique": 0.9998659105427216,
+   "n_valide": 135
+  }
+ },
+ "classes_roles": {
+  "C1": {
+   "d_mediane_global": 1.238254439700998,
+   "d_mediane_confine": 1.2413949137577958,
+   "d_mediane_fuite": 1.2245170737559845,
+   "d_mediane_chaotique": 1.1288120508524764,
+   "d_mediane_stable": 1.4652917469963218,
+   "d_mediane_critique": 1.3323434842483632,
+   "d_mediane_noncritique": 1.2569677872422225,
+   "frac_d_moins_4_confine": 1.0,
+   "frac_d_1_2_confine": 1.0,
+   "auc_confine_vs_fuite": 0.5896694214876033,
+   "auc_chaotique_vs_stable": 0.12152777777777778,
+   "auc_crit_moins_abs_d_moins4": 0.579520697167756,
+   "spearman_abs_d_moins4_vs_dist": 0.2068535906861664,
+   "spearman_d_vs_lyapunov": -0.5675908654012659,
+   "spearman_d_vs_log_ratio": -0.30369012662530953
+  },
+  "C2": {
+   "d_mediane_global": 1.6444647692677647,
+   "d_mediane_confine": 1.6876904954105942,
+   "d_mediane_fuite": 1.3295032235168505,
+   "d_mediane_chaotique": 1.7209086679464967,
+   "d_mediane_stable": 1.1751933583306535,
+   "d_mediane_critique": 1.7893909579673262,
+   "d_mediane_noncritique": 1.6006129775067302,
+   "frac_d_moins_4_confine": 1.0,
+   "frac_d_1_2_confine": 0.6727272727272727,
+   "auc_confine_vs_fuite": 0.6702479338842975,
+   "auc_chaotique_vs_stable": 0.7000868055555556,
+   "auc_crit_moins_abs_d_moins4": 0.6034858387799564,
+   "spearman_abs_d_moins4_vs_dist": -0.009617735720823212,
+   "spearman_d_vs_lyapunov": 0.43400955915558204,
+   "spearman_d_vs_log_ratio": 0.1034978419915851
+  },
+  "C3": {
+   "d_mediane_global": 2.0,
+   "d_mediane_confine": 2.02834188904055,
+   "d_mediane_fuite": 1.2420406820364336,
+   "d_mediane_chaotique": 3.0,
+   "d_mediane_stable": 1.1404660142857685,
+   "d_mediane_critique": 2.0,
+   "d_mediane_noncritique": 3.0,
+   "frac_d_moins_4_confine": 0.7454545454545455,
+   "frac_d_1_2_confine": 0.5,
+   "auc_confine_vs_fuite": 0.7045454545454546,
+   "auc_chaotique_vs_stable": 0.7960069444444444,
+   "auc_crit_moins_abs_d_moins4": 0.5364923747276689,
+   "spearman_abs_d_moins4_vs_dist": -0.09131415252034204,
+   "spearman_d_vs_lyapunov": 0.4405986075619169,
+   "spearman_d_vs_log_ratio": -0.03029472611887343
+  },
+  "C4": {
+   "d_mediane_global": 1.5522233435458703,
+   "d_mediane_confine": 1.2123218758677403,
+   "d_mediane_fuite": 2.347731589246104,
+   "d_mediane_chaotique": 1.5923571870916393,
+   "d_mediane_stable": 1.5988492877348104,
+   "d_mediane_critique": 1.599998377575,
+   "d_mediane_noncritique": 1.6716836839140083,
+   "frac_d_moins_4_confine": 1.0,
+   "frac_d_1_2_confine": 0.18181818181818182,
+   "auc_confine_vs_fuite": 0.2830578512396694,
+   "auc_chaotique_vs_stable": 0.4865451388888889,
+   "auc_crit_moins_abs_d_moins4": 0.5588235294117647,
+   "spearman_abs_d_moins4_vs_dist": -0.024003456620518254,
+   "spearman_d_vs_lyapunov": -0.07028851617789529,
+   "spearman_d_vs_log_ratio": 0.0751130245128367
+  }
+ },
+ "sous_familles": {
+  "courbes_fractales": {
+   "auc_confine_vs_fuite": 0.6231404958677685,
+   "auc_chaotique_vs_stable": 0.28125,
+   "spearman_abs_d_moins4_vs_dist": -0.08869730025822
+  },
+  "entropies": {
+   "auc_confine_vs_fuite": 0.5057851239669422,
+   "auc_chaotique_vs_stable": 0.6167534722222222,
+   "spearman_abs_d_moins4_vs_dist": -0.13296049028576526
+  },
+  "spectral": {
+   "auc_confine_vs_fuite": 0.5669421487603306,
+   "auc_chaotique_vs_stable": 0.3394097222222222,
+   "spearman_abs_d_moins4_vs_dist": 0.28428751419848963
+  },
+  "echelle_hurst": {
+   "auc_confine_vs_fuite": 0.278099173553719,
+   "auc_chaotique_vs_stable": 0.8207465277777778,
+   "spearman_abs_d_moins4_vs_dist": -0.04504881465038513
+  },
+  "dim_intrinseque": {
+   "auc_confine_vs_fuite": 0.6700413223140496,
+   "auc_chaotique_vs_stable": 0.65234375,
+   "spearman_abs_d_moins4_vs_dist": -0.02537224793866121
+  },
+  "information": {
+   "auc_confine_vs_fuite": 0.6615702479338843,
+   "auc_chaotique_vs_stable": 0.3016493055555556,
+   "spearman_abs_d_moins4_vs_dist": 0.07902650390416616
+  },
+  "dynamique": {
+   "auc_confine_vs_fuite": 0.4264232008592911,
+   "auc_chaotique_vs_stable": 0.7916666666666666,
+   "spearman_abs_d_moins4_vs_dist": -0.2701092568557406
+  }
+ },
+ "c4_independance": {
+  "SpectralBeta": {
+   "spearman_vs_C1": -0.3665493468316573,
+   "spearman_vs_C2": 0.1502443033932406,
+   "spearman_vs_C3": -0.21633171502603776,
+   "spearman_vs_lyapunov_complexite": 0.07028851617789529
+  },
+  "SpectralR2": {
+   "spearman_vs_C1": -0.16507278358810987,
+   "spearman_vs_C2": -0.042116078359852226,
+   "spearman_vs_C3": -0.3474530656039659,
+   "spearman_vs_lyapunov_complexite": -0.15772978253887715
+  },
+  "SpectralDimension": {
+   "spearman_vs_C1": -0.3756033709545006,
+   "spearman_vs_C2": -0.11929824561403508,
+   "spearman_vs_C3": -0.036513533911248015,
+   "spearman_vs_lyapunov_complexite": -0.05664411840370207
+  },
+  "SpectralDimensionBruteInfo": {
+   "spearman_vs_C1": 0.3665493468316573,
+   "spearman_vs_C2": -0.1502443033932406,
+   "spearman_vs_C3": 0.21633171502603776,
+   "spearman_vs_lyapunov_complexite": -0.07028851617789529
+  },
+  "SpectralRegime": {
+   "spearman_vs_C1": null,
+   "spearman_vs_C2": null,
+   "spearman_vs_C3": null,
+   "spearman_vs_lyapunov_complexite": null
+  },
+  "Hurst": {
+   "spearman_vs_C1": -0.6741728230914199,
+   "spearman_vs_C2": 0.33610106090238234,
+   "spearman_vs_C3": 0.455596622302663,
+   "spearman_vs_lyapunov_complexite": 0.570969102345361
+  },
+  "HurstRS_Raw": {
+   "spearman_vs_C1": -0.7446329819479794,
+   "spearman_vs_C2": 0.38541720016406067,
+   "spearman_vs_C3": 0.26730805920209433,
+   "spearman_vs_lyapunov_complexite": 0.6092228510534811
+  },
+  "SampleEn": {
+   "spearman_vs_C1": 0.03683878208689049,
+   "spearman_vs_C2": 0.3391544371733293,
+   "spearman_vs_C3": 0.718365919144495,
+   "spearman_vs_lyapunov_complexite": 0.2729207415635196
+  },
+  "MaxLyapunov": {
+   "spearman_vs_C1": 0.15588360484788058,
+   "spearman_vs_C2": -0.07908602531939456,
+   "spearman_vs_C3": 0.17917543105426376,
+   "spearman_vs_lyapunov_complexite": 0.3659436985825906
+  },
+  "MultifractalDeltaAlpha": {
+   "spearman_vs_C1": -0.7052145346609854,
+   "spearman_vs_C2": 0.20591395030507478,
+   "spearman_vs_C3": 0.30323006788211115,
+   "spearman_vs_lyapunov_complexite": 0.4551590116077672
+  },
+  "SingularityFmax": {
+   "spearman_vs_C1": 0.5780790613259632,
+   "spearman_vs_C2": -0.25382718700899726,
+   "spearman_vs_C3": -0.3121939790600005,
+   "spearman_vs_lyapunov_complexite": -0.1962246407801587
+  }
+ },
+ "matrice_2x2x2": {
+  "Sat+Div-Crit-": [
+   "branchement_m0.8",
+   "cercle_K0.3",
+   "cercle_trans_K0.0",
+   "cercle_trans_K1.5",
+   "ising_eq_T2.0",
+   "ising_eq_T2.6",
+   "kuramoto_K0.5",
+   "kuramoto_trans_K0.8",
+   "kuramoto_trans_K1.2",
+   "kuramoto_trans_K2.2",
+   "kuramoto_trans_K3.0",
+   "logistique_trans_r3.2",
+   "logistique_trans_r3.45",
+   "logistique_trans_r3.83",
+   "tore_irrationnel",
+   "chua_alpha10",
+   "duffing_gamma0.2",
+   "mackeyglass_tau10",
+   "mackeyglass_tau17"
+  ],
+  "Sat+Div+Crit+": [
+   "branchement_m1.0",
+   "ising_eq_Tc"
+  ],
+  "Sat-Div+Crit-": [
+   "branchement_m1.2",
+   "cercle_trans_K0.5",
+   "fuite_exp",
+   "instable_lineaire",
+   "marche_aleatoire",
+   "multi_echelle",
+   "standard_K5_theta"
+  ],
+  "Sat-Div+Crit+": [
+   "cercle_trans_K1.0"
+  ],
+  "Sat+Div+Crit-": [
+   "cercle_trans_K2.0",
+   "cercle_trans_K3.0",
+   "henon_x",
+   "logistique_r4",
+   "logistique_trans_r4.0",
+   "lorenz_sync_c0.0",
+   "lorenz_sync_c0.5",
+   "lorenz_sync_c2.0",
+   "lorenz_x",
+   "rossler_x",
+   "standard_K5_sin",
+   "chua_alpha15.6",
+   "duffing_gamma0.5"
+  ],
+  "Sat-Div-Crit-": [
+   "kuramoto_trans_K0.0"
+  ],
+  "Sat+Div-Crit+": [
+   "kuramoto_trans_K1.6",
+   "logistique_trans_r3.55",
+   "logistique_trans_r3.5699"
+  ]
+ },
+ "reserves": [
+  {
+   "system": "chua_alpha10",
+   "regime": "periodique",
+   "seed": 0,
+   "lyapunov": -0.008993504565271473,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.3472404834265177,
+    "C2": 1.7415633830466093,
+    "C3": 2.0,
+    "C4": 1.7420655572508528
+   },
+   "criticite": {
+    "crit_variance": 0.00017664828267886478,
+    "crit_lag1": 0.8974631409651828,
+    "crit_tau_int": 2.2068060541506664
+   }
+  },
+  {
+   "system": "chua_alpha10",
+   "regime": "periodique",
+   "seed": 1,
+   "lyapunov": -0.008993504565271473,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.3468561256936806,
+    "C2": 1.7469644380418916,
+    "C3": 2.0,
+    "C4": 1.6875621816578548
+   },
+   "criticite": {
+    "crit_variance": 0.00019322723111116558,
+    "crit_lag1": 0.8974583731784539,
+    "crit_tau_int": 2.207505559357695
+   }
+  },
+  {
+   "system": "chua_alpha10",
+   "regime": "periodique",
+   "seed": 2,
+   "lyapunov": -0.008993504565271473,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.3466703921739827,
+    "C2": 1.650143969992004,
+    "C3": 2.0,
+    "C4": 1.7817247346689782
+   },
+   "criticite": {
+    "crit_variance": 0.00017435774393763454,
+    "crit_lag1": 0.8974784600087405,
+    "crit_tau_int": 2.20636925550859
+   }
+  },
+  {
+   "system": "chua_alpha15.6",
+   "regime": "chaotique_confine",
+   "seed": 0,
+   "lyapunov": 0.4162649154895377,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.2398554797317016,
+    "C2": 1.8331896218730708,
+    "C3": 3.0,
+    "C4": 1.280762812810748
+   },
+   "criticite": {
+    "crit_variance": 2.0089079063302577,
+    "crit_lag1": 0.9873690677223764,
+    "crit_tau_int": 13.07715240356957
+   }
+  },
+  {
+   "system": "chua_alpha15.6",
+   "regime": "chaotique_confine",
+   "seed": 1,
+   "lyapunov": 0.4162649154895377,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.2370660091643213,
+    "C2": 1.8023855452536404,
+    "C3": 2.193971740495046,
+    "C4": 1.264308583799496
+   },
+   "criticite": {
+    "crit_variance": 2.0106058863229177,
+    "crit_lag1": 0.9870836948301729,
+    "crit_tau_int": 13.271150697385021
+   }
+  },
+  {
+   "system": "chua_alpha15.6",
+   "regime": "chaotique_confine",
+   "seed": 2,
+   "lyapunov": 0.4162649154895377,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.232049538321521,
+    "C2": 1.8611107335741446,
+    "C3": 3.0,
+    "C4": 1.3168111099144222
+   },
+   "criticite": {
+    "crit_variance": 2.0225836910750603,
+    "crit_lag1": 0.9874647694204632,
+    "crit_tau_int": 13.29921384553781
+   }
+  },
+  {
+   "system": "duffing_gamma0.2",
+   "regime": "periodique",
+   "seed": 0,
+   "lyapunov": -0.09949197017589338,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.0315609935139087,
+    "C2": 0.9841704378372474,
+    "C3": 1.0,
+    "C4": -0.6448235685460344
+   },
+   "criticite": {
+    "crit_variance": 0.12942028516572548,
+    "crit_lag1": 0.9924092523804493,
+    "crit_tau_int": 8.173487038007533
+   }
+  },
+  {
+   "system": "duffing_gamma0.2",
+   "regime": "periodique",
+   "seed": 1,
+   "lyapunov": -0.09949197017589338,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.0315609935139087,
+    "C2": 0.9841704378372474,
+    "C3": 1.0,
+    "C4": -0.6448235685460344
+   },
+   "criticite": {
+    "crit_variance": 0.12942028516572548,
+    "crit_lag1": 0.9924092523804493,
+    "crit_tau_int": 8.173487038007533
+   }
+  },
+  {
+   "system": "duffing_gamma0.2",
+   "regime": "periodique",
+   "seed": 2,
+   "lyapunov": -0.09949197017589338,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.0315609935139087,
+    "C2": 0.984170437838524,
+    "C3": 1.0,
+    "C4": -0.6448235685663066
+   },
+   "criticite": {
+    "crit_variance": 0.12942028516572535,
+    "crit_lag1": 0.9924092523804484,
+    "crit_tau_int": 8.173487038007536
+   }
+  },
+  {
+   "system": "duffing_gamma0.5",
+   "regime": "chaotique_confine",
+   "seed": 0,
+   "lyapunov": 0.06412580286060614,
+   "ratio": 1.0007699585405136,
+   "d_classes": {
+    "C1": 1.009052807384045,
+    "C2": 1.190755376482938,
+    "C3": 2.0,
+    "C4": -1.9159878654550777
+   },
+   "criticite": {
+    "crit_variance": 0.766596502133609,
+    "crit_lag1": 0.9991405226642517,
+    "crit_tau_int": 24.693701246923588
+   }
+  },
+  {
+   "system": "duffing_gamma0.5",
+   "regime": "chaotique_confine",
+   "seed": 1,
+   "lyapunov": 0.06412580286060614,
+   "ratio": 1.000013840207082,
+   "d_classes": {
+    "C1": 1.0085731791432322,
+    "C2": 1.4582838360503931,
+    "C3": 2.0,
+    "C4": -1.760059773178888
+   },
+   "criticite": {
+    "crit_variance": 0.7691814934511001,
+    "crit_lag1": 0.9991433441836102,
+    "crit_tau_int": 24.815472086086366
+   }
+  },
+  {
+   "system": "duffing_gamma0.5",
+   "regime": "chaotique_confine",
+   "seed": 2,
+   "lyapunov": 0.06412580286060614,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.0091042679149393,
+    "C2": 1.4005697945110183,
+    "C3": 2.0,
+    "C4": -1.9420314527005518
+   },
+   "criticite": {
+    "crit_variance": 0.7672404935543559,
+    "crit_lag1": 0.9991409591024238,
+    "crit_tau_int": 24.691929361326277
+   }
+  },
+  {
+   "system": "mackeyglass_tau10",
+   "regime": "periodique",
+   "seed": 0,
+   "lyapunov": null,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.2459571793300943,
+    "C2": 3.4756511140561375,
+    "C3": 6.2593552964596455,
+    "C4": 2.380824608648352
+   },
+   "criticite": {
+    "crit_variance": 0.10172429333101957,
+    "crit_lag1": 0.6917144747804267,
+    "crit_tau_int": 1.8166429291671358
+   }
+  },
+  {
+   "system": "mackeyglass_tau10",
+   "regime": "periodique",
+   "seed": 1,
+   "lyapunov": null,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.217313222936343,
+    "C2": 1.7380431324342045,
+    "C3": 6.350885683417445,
+    "C4": 2.288925672972276
+   },
+   "criticite": {
+    "crit_variance": 0.10257266094518885,
+    "crit_lag1": 0.7134740328742244,
+    "crit_tau_int": 1.8888567165345205
+   }
+  },
+  {
+   "system": "mackeyglass_tau10",
+   "regime": "periodique",
+   "seed": 2,
+   "lyapunov": null,
+   "ratio": 1.0141433471907182,
+   "d_classes": {
+    "C1": 1.2394428702376747,
+    "C2": 2.138524699484645,
+    "C3": 6.046761144394174,
+    "C4": 2.3319051133288293
+   },
+   "criticite": {
+    "crit_variance": 0.09036818270800583,
+    "crit_lag1": 0.6923334313297715,
+    "crit_tau_int": 1.795274215090797
+   }
+  },
+  {
+   "system": "mackeyglass_tau17",
+   "regime": "chaotique_confine",
+   "seed": 0,
+   "lyapunov": null,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.1972608020540014,
+    "C2": 1.8646656903070364,
+    "C3": 6.37642225474533,
+    "C4": 2.3123510355273273
+   },
+   "criticite": {
+    "crit_variance": 0.0982240757466277,
+    "crit_lag1": 0.6921751313115627,
+    "crit_tau_int": 2.03867935403519
+   }
+  },
+  {
+   "system": "mackeyglass_tau17",
+   "regime": "chaotique_confine",
+   "seed": 1,
+   "lyapunov": null,
+   "ratio": 1.0,
+   "d_classes": {
+    "C1": 1.1902695167609862,
+    "C2": 2.1975578776622644,
+    "C3": 6.592139337826908,
+    "C4": 2.2672600812880175
+   },
+   "criticite": {
+    "crit_variance": 0.10681704430490513,
+    "crit_lag1": 0.7267241143947349,
+    "crit_tau_int": 2.2454243562447695
+   }
+  },
+  {
+   "system": "mackeyglass_tau17",
+   "regime": "chaotique_confine",
+   "seed": 2,
+   "lyapunov": null,
+   "ratio": 1.0083483261312305,
+   "d_classes": {
+    "C1": 1.2429343477838901,
+    "C2": 3.8007615239035486,
+    "C3": 6.913050319677262,
+    "C4": 2.366605573886979
+   },
+   "criticite": {
+    "crit_variance": 0.08774115083893895,
+    "crit_lag1": 0.6804454577236294,
+    "crit_tau_int": 1.86111999817728
+   }
+  }
+ ],
+ "ref4_validation": {
+  "chua_alpha10": {
+   "dim_vraie_approx": null,
+   "variantes": {
+    "n500": {
+     "d_classes": {
+      "C1": 1.2123042535757738,
+      "C2": 1.6428239387164951,
+      "C3": 2.0,
+      "C4": 1.598346022492064
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -17.32443656166509,
+      "C2": -14.648925439859394,
+      "C3": -12.429216196844383,
+      "C4": -14.925338258228686
+     },
+     "champs": {
+      "Higuchi": 2.154546985099926,
+      "Katz": 1.0149960788105836,
+      "Petrosian": 1.0090933225715493,
+      "Sevcik": 1.599808500630911,
+      "BoxCounting": 1.005262504769617,
+      "DFA_Dim": 1.4096124283409641,
+      "PermutationEntropy": 0.6733204956168936,
+      "CorrelationD2": 1.0871229265312965,
+      "InformationD1": 1.4529846200805914,
+      "TwoNN": 8.408982577476571,
+      "VisibilityGraph": 1.8326632573523987,
+      "FisherInfo": 0.07952017722339164,
+      "LevinaBickel": 2.66482671428511,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.9885132043794325,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.16138411712391756,
+      "SpectralBeta": 1.803307955015872,
+      "SpectralR2": 0.07814003434559535,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.598346022492064,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.5903875716590359,
+      "HurstRS_Raw": 0.19101737423041432,
+      "SampleEn": 0.34348086677568995,
+      "MaxLyapunov": -0.0006227033006185284,
+      "MultifractalDeltaAlpha": 0.18249966139223395,
+      "SingularityFmax": 0.9857783043778983
+     }
+    },
+    "n2000": {
+     "d_classes": {
+      "C1": 1.3472404834265177,
+      "C2": 1.7415633830466093,
+      "C3": 2.0,
+      "C4": 1.7420655572508528
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.163366334097045,
+      "C2": -17.166156436520925,
+      "C3": -15.201804919084164,
+      "C4": -17.162339459376774
+     },
+     "champs": {
+      "Higuchi": 2.1545674613509354,
+      "Katz": 1.0119015837420524,
+      "Petrosian": 1.0074730158509333,
+      "Sevcik": 1.6178139224202521,
+      "BoxCounting": 1.076667044432783,
+      "DFA_Dim": 1.6499803734053913,
+      "PermutationEntropy": 0.6741641438949603,
+      "CorrelationD2": 1.7587734833172486,
+      "InformationD1": 1.7243532827759698,
+      "TwoNN": 23.98015320449561,
+      "VisibilityGraph": 1.5574285387413067,
+      "FisherInfo": 0.10119699467158777,
+      "LevinaBickel": 2.9587048780302525,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 1.2167661575974253,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 1.5158688854982947,
+      "SpectralR2": 0.05778114886949093,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.7420655572508528,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.35001962659460883,
+      "HurstRS_Raw": 0.17956832281875823,
+      "SampleEn": 0.34348086677568995,
+      "MaxLyapunov": -0.0006227033006185914,
+      "MultifractalDeltaAlpha": 0.11474539138612438,
+      "SingularityFmax": 0.9906903305406087
+     }
+    },
+    "n8000": {
+     "d_classes": {
+      "C1": 1.3561186856821033,
+      "C2": 1.6234765460446217,
+      "C3": 2.0,
+      "C4": 2.2153259652369934
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -23.7610817422454,
+      "C2": -21.35828402961639,
+      "C3": -17.974393641323946,
+      "C4": -16.03921681114007
+     },
+     "champs": {
+      "Higuchi": 2.155320602541441,
+      "Katz": 1.0088163070074339,
+      "Petrosian": 1.0063183349439953,
+      "Sevcik": 1.5641793988214916,
+      "BoxCounting": 1.148057972542715,
+      "DFA_Dim": 1.7614799663884741,
+      "PermutationEntropy": 0.6741911421015787,
+      "CorrelationD2": 1.8744125197337032,
+      "InformationD1": 1.3725405723555404,
+      "TwoNN": 24.200345495735395,
+      "VisibilityGraph": 1.0659144424977238,
+      "FisherInfo": 0.997833528469794,
+      "LevinaBickel": 2.969352860646333,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.2893685471336739,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.01944867642699313,
+      "SpectralBeta": 0.5693480695260128,
+      "SpectralR2": 0.008807279261197176,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.2153259652369934,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.23852003361152582,
+      "HurstRS_Raw": 0.1478999961966083,
+      "SampleEn": 0.34348086677568995,
+      "MaxLyapunov": -0.0006227033006185662,
+      "MultifractalDeltaAlpha": 0.17738983117413787,
+      "SingularityFmax": 0.986758691255761
+     }
+    },
+    "fenetre2_n2000": {
+     "d_classes": {
+      "C1": 1.3473638893716953,
+      "C2": 1.7457976135942839,
+      "C3": 2.0,
+      "C4": 1.5347323519836444
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.162428337544824,
+      "C2": -17.13397246313684,
+      "C3": -15.201804919084164,
+      "C4": -18.73825892923704
+     },
+     "champs": {
+      "Higuchi": 2.1543658002048347,
+      "Katz": 1.011853396046822,
+      "Petrosian": 1.0074730158509333,
+      "Sevcik": 1.6176434522100087,
+      "BoxCounting": 1.0770843265333818,
+      "DFA_Dim": 1.648287979424214,
+      "PermutationEntropy": 0.6741657793485774,
+      "CorrelationD2": 1.7661998990618197,
+      "InformationD1": 1.725395328126748,
+      "TwoNN": 23.986126106550586,
+      "VisibilityGraph": 1.504776336541117,
+      "FisherInfo": 0.09835707566174517,
+      "LevinaBickel": 2.9587652578346764,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 1.2946297083544818,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.04934602928097939,
+      "SpectralBeta": 1.9305352960327113,
+      "SpectralR2": 0.09361953276805768,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.5347323519836444,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.3517120205757861,
+      "HurstRS_Raw": 0.1750700915399485,
+      "SampleEn": 0.3411533186346413,
+      "MaxLyapunov": -0.0006080775445790857,
+      "MultifractalDeltaAlpha": 0.11486805102569009,
+      "SingularityFmax": 0.9913481866641192
+     }
+    },
+    "cadence_x2_n2000": {
+     "d_classes": {
+      "C1": 1.3859391181040417,
+      "C2": 1.7392152734095419,
+      "C3": 2.0,
+      "C4": 2.518365005204698
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -19.869221786595734,
+      "C2": -17.18400418883659,
+      "C3": -15.201804919084164,
+      "C4": -11.26176307608323
+     },
+     "champs": {
+      "Higuchi": 2.1445605490932307,
+      "Katz": 1.0331078437350931,
+      "Petrosian": 1.014650733276287,
+      "Sevcik": 1.6473024607978721,
+      "BoxCounting": 1.124575775410211,
+      "DFA_Dim": 1.8789844925228993,
+      "PermutationEntropy": 0.8353603775412606,
+      "CorrelationD2": 1.7881744976512879,
+      "InformationD1": 1.6902560491677958,
+      "TwoNN": 9.992496647719612,
+      "VisibilityGraph": 1.1536148981264982,
+      "FisherInfo": 0.18928821804310908,
+      "LevinaBickel": 2.726300293123119,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.983616878317267,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.06031181356564148,
+      "SpectralBeta": -0.03673001040939594,
+      "SpectralR2": 3.62846028938435e-05,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.518365005204698,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.12101550747710062,
+      "HurstRS_Raw": 0.06583105741590188,
+      "SampleEn": 0.3471779349772018,
+      "MaxLyapunov": -0.001233832517328255,
+      "MultifractalDeltaAlpha": 0.04389795828132281,
+      "SingularityFmax": 0.9957240286924756
+     }
+    },
+    "cadence_x4_n2000": {
+     "d_classes": {
+      "C1": 1.406753087024324,
+      "C2": 1.5261951233410231,
+      "C3": 2.0,
+      "C4": 1.7844650745677408
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -19.711016839036727,
+      "C2": -18.803149571424413,
+      "C3": -15.201804919084164,
+      "C4": -16.84006486391944
+     },
+     "champs": {
+      "Higuchi": 2.0860940881064027,
+      "Katz": 1.0607320594356506,
+      "Petrosian": 1.0282465272015846,
+      "Sevcik": 1.6447557927883005,
+      "BoxCounting": 1.168750381260347,
+      "DFA_Dim": 1.9811810763829307,
+      "PermutationEntropy": 0.9911220451002672,
+      "CorrelationD2": 1.8786529421865206,
+      "InformationD1": 1.1737373044955255,
+      "TwoNN": 10.007506135754289,
+      "VisibilityGraph": 1.0000558563133755,
+      "FisherInfo": 1.2688856776679938,
+      "LevinaBickel": 2.918965843310236,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.2871638696784213,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.06031181356564148,
+      "SpectralBeta": 1.431069850864518,
+      "SpectralR2": 0.6351188254067578,
+      "SpectralDimension": 1.7844650745677408,
+      "SpectralDimensionBruteInfo": 1.7844650745677408,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.01881892361706933,
+      "HurstRS_Raw": 0.08788235095023339,
+      "SampleEn": 0.16597134522688317,
+      "MaxLyapunov": -0.002464025564302047,
+      "MultifractalDeltaAlpha": 0.11519751332986838,
+      "SingularityFmax": 0.9892975856038603
+     }
+    },
+    "echelle_x10": {
+     "d_classes": {
+      "C1": 1.3472404834265175,
+      "C2": 1.741563383046599,
+      "C3": 2.0,
+      "C4": 1.7420655572696204
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.163366334097045,
+      "C2": -17.166156436521003,
+      "C3": -15.201804919084164,
+      "C4": -17.162339459234122
+     },
+     "champs": {
+      "Higuchi": 2.1545674613509354,
+      "Katz": 1.0119015837420524,
+      "Petrosian": 1.0074730158509333,
+      "Sevcik": 1.617813922420252,
+      "BoxCounting": 1.076667044432783,
+      "DFA_Dim": 1.649980373405391,
+      "PermutationEntropy": 0.6741641438949603,
+      "CorrelationD2": 1.7587734833172286,
+      "InformationD1": 1.7243532827759698,
+      "TwoNN": 23.980153204495785,
+      "VisibilityGraph": 1.5574285387413067,
+      "FisherInfo": 0.10119699467158746,
+      "LevinaBickel": 2.9587048780297422,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 1.2167661575974253,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 1.5158688854607594,
+      "SpectralR2": 0.05778114886740482,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.7420655572696204,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.350019626594609,
+      "HurstRS_Raw": 0.17956832281875743,
+      "SampleEn": 0.34348086677568995,
+      "MaxLyapunov": -0.0006227033006186419,
+      "MultifractalDeltaAlpha": 0.11474539138612361,
+      "SingularityFmax": 0.990690330540609
+     }
+    },
+    "decalage_plus5": {
+     "d_classes": {
+      "C1": 1.3472404834265173,
+      "C2": 1.7415633830465533,
+      "C3": 2.0,
+      "C4": 1.7420655573011137
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.16336633409705,
+      "C2": -17.16615643652135,
+      "C3": -15.201804919084164,
+      "C4": -17.162339458994744
+     },
+     "champs": {
+      "Higuchi": 2.1545674613509354,
+      "Katz": 1.0119015837420524,
+      "Petrosian": 1.0074730158509333,
+      "Sevcik": 1.6178139224202512,
+      "BoxCounting": 1.076667044432783,
+      "DFA_Dim": 1.649980373405391,
+      "PermutationEntropy": 0.6741641438949603,
+      "CorrelationD2": 1.758773483317137,
+      "InformationD1": 1.7243532827759698,
+      "TwoNN": 23.98015320449636,
+      "VisibilityGraph": 1.5574285387413067,
+      "FisherInfo": 0.10119699467158771,
+      "LevinaBickel": 2.958704878027665,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 1.2167661575974253,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 1.5158688853977726,
+      "SpectralR2": 0.057781148864402554,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.7420655573011137,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.35001962659460895,
+      "HurstRS_Raw": 0.17956832281875712,
+      "SampleEn": 0.34348086677568995,
+      "MaxLyapunov": -0.0006227033006187049,
+      "MultifractalDeltaAlpha": 0.1147453913861225,
+      "SingularityFmax": 0.9906903305406087
+     }
+    },
+    "bruit_0.1std": {
+     "d_classes": {
+      "C1": 1.3422513470585242,
+      "C2": 1.9423009086650531,
+      "C3": 2.0,
+      "C4": 2.460977275957408
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.20128827298752,
+      "C2": -15.640370084325307,
+      "C3": -15.201804919084164,
+      "C4": -11.697961608466494
+     },
+     "champs": {
+      "Higuchi": 2.1200970891229596,
+      "Katz": 1.0127203802879894,
+      "Petrosian": 1.0089312664076175,
+      "Sevcik": 1.6173935277976104,
+      "BoxCounting": 1.067109166319438,
+      "DFA_Dim": 1.6452657514100866,
+      "PermutationEntropy": 0.7120964243222949,
+      "CorrelationD2": 1.9005440741712958,
+      "InformationD1": 1.9840577431588104,
+      "TwoNN": 5.080394448916031,
+      "VisibilityGraph": 1.8240982955705511,
+      "FisherInfo": 0.10229317710915234,
+      "LevinaBickel": 5.126954512859973,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 6.0,
+      "GraphDimension": 1.395820885718693,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.14255519570060712,
+      "SpectralBeta": 0.07804544808518442,
+      "SpectralR2": 0.0021665746985122247,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.460977275957408,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.35473424858991337,
+      "HurstRS_Raw": 0.2138850092623234,
+      "SampleEn": 0.4684659686664825,
+      "MaxLyapunov": 0.00585624981834318,
+      "MultifractalDeltaAlpha": 0.14933353730154098,
+      "SingularityFmax": 0.9882231754290408
+     }
+    }
+   },
+   "pente_d_vs_lnn": {
+    "C1": 0.051870092002015915,
+    "C2": -0.006978096865460845,
+    "C3": 1.668213119814255e-17,
+    "C4": 0.22252847593151656
+   }
+  },
+  "chua_alpha15.6": {
+   "dim_vraie_approx": 2.1,
+   "variantes": {
+    "n500": {
+     "d_classes": {
+      "C1": 1.2275971904722671,
+      "C2": 1.7767914454908826,
+      "C3": 3.0,
+      "C4": 1.1695035007429233
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -17.229396952179485,
+      "C2": -13.816369887333854,
+      "C3": -6.214608098422191,
+      "C4": -17.59042646683869
+     },
+     "champs": {
+      "Higuchi": 1.499273283264764,
+      "Katz": 1.0022252618542324,
+      "Petrosian": 1.0078507261163454,
+      "Sevcik": 1.4473436548281886,
+      "BoxCounting": 0.9927008266059589,
+      "DFA_Dim": 1.561349876070467,
+      "PermutationEntropy": 0.6444855197515547,
+      "CorrelationD2": 1.9219034463288922,
+      "InformationD1": 1.600557085589166,
+      "TwoNN": 3.8975816875291796,
+      "VisibilityGraph": 1.6316794446528733,
+      "FisherInfo": 0.17362981060722688,
+      "LevinaBickel": 2.2663661284671397,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 3.0,
+      "GraphDimension": 1.1595199744775413,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.2151788228318901,
+      "SpectralBeta": 2.6609929985141534,
+      "SpectralR2": 0.6349462282163878,
+      "SpectralDimension": 1.1695035007429233,
+      "SpectralDimensionBruteInfo": 1.1695035007429233,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.43865012392953306,
+      "HurstRS_Raw": 0.9534693708247084,
+      "SampleEn": 0.46726678874352123,
+      "MaxLyapunov": 0.04437231706008838,
+      "MultifractalDeltaAlpha": 0.39797351113327917,
+      "SingularityFmax": 0.9655644750501888
+     }
+    },
+    "n2000": {
+     "d_classes": {
+      "C1": 1.2398554797317016,
+      "C2": 1.8331896218730708,
+      "C3": 3.0,
+      "C4": 1.280762812810748
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.979589272798908,
+      "C2": -16.469714332466285,
+      "C3": -7.600902459542082,
+      "C4": -20.66865662418508
+     },
+     "champs": {
+      "Higuchi": 1.4729714785912484,
+      "Katz": 1.0016963807578332,
+      "Petrosian": 1.0067394808721548,
+      "Sevcik": 1.5336023888662123,
+      "BoxCounting": 0.9992563537065724,
+      "DFA_Dim": 1.8255970512149058,
+      "PermutationEntropy": 0.6527100252331653,
+      "CorrelationD2": 1.835560304144416,
+      "InformationD1": 1.8308189396017258,
+      "TwoNN": 2.3874309410991628,
+      "VisibilityGraph": 1.7610016988091568,
+      "FisherInfo": 0.2071942959213042,
+      "LevinaBickel": 2.278583547039916,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 3.0,
+      "GraphDimension": 0.8675968203863872,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.1644867642699313,
+      "SpectralBeta": 2.438474374378504,
+      "SpectralR2": 0.6594372062713063,
+      "SpectralDimension": 1.280762812810748,
+      "SpectralDimensionBruteInfo": 1.280762812810748,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.17440294878509421,
+      "HurstRS_Raw": 0.7783274723731227,
+      "SampleEn": 0.46726678874352123,
+      "MaxLyapunov": 0.044372317060088394,
+      "MultifractalDeltaAlpha": 0.5477314324959695,
+      "SingularityFmax": 0.9602708387624965
+     }
+    },
+    "n8000": {
+     "d_classes": {
+      "C1": 1.0430586650991467,
+      "C2": 1.902887102217265,
+      "C3": 2.211216936724324,
+      "C4": 1.351487969255666
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -26.57461376390492,
+      "C2": -18.847166367522213,
+      "C3": -16.07614545912514,
+      "C4": -23.802698902190464
+     },
+     "champs": {
+      "Higuchi": 1.4494057657315542,
+      "Katz": 1.0013784118794542,
+      "Petrosian": 1.0054745543599732,
+      "Sevcik": 1.599096286755588,
+      "BoxCounting": 1.0005464587501973,
+      "DFA_Dim": 1.0806427758383204,
+      "PermutationEntropy": 0.6459738247860524,
+      "CorrelationD2": 1.8424243776023017,
+      "InformationD1": 1.9633498268322285,
+      "TwoNN": 2.335574555431936,
+      "VisibilityGraph": 1.7007952808582725,
+      "FisherInfo": 0.18577988487970257,
+      "LevinaBickel": 2.211216936724324,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 1.1902371777474352,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.13938218106011743,
+      "SpectralBeta": 2.297024061488668,
+      "SpectralR2": 0.5843526137180639,
+      "SpectralDimension": 1.351487969255666,
+      "SpectralDimensionBruteInfo": 1.351487969255666,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.9193572241616798,
+      "HurstRS_Raw": 0.6574602826066873,
+      "SampleEn": 0.46726678874352123,
+      "MaxLyapunov": 0.04437231706008843,
+      "MultifractalDeltaAlpha": 0.4048827860648072,
+      "SingularityFmax": 0.9699933875741669
+     }
+    },
+    "fenetre2_n2000": {
+     "d_classes": {
+      "C1": 1.216451336649138,
+      "C2": 1.9151243776949232,
+      "C3": 2.0,
+      "C4": 1.253490907078739
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.157481881518642,
+      "C2": -15.84693624541799,
+      "C3": -15.201804919084164,
+      "C4": -20.875947719539905
+     },
+     "champs": {
+      "Higuchi": 1.426747077910331,
+      "Katz": 1.001560890925185,
+      "Petrosian": 1.0061555953879449,
+      "Sevcik": 1.5303228006832228,
+      "BoxCounting": 1.0006916155002095,
+      "DFA_Dim": 1.8397579966832251,
+      "PermutationEntropy": 0.6364012254563239,
+      "CorrelationD2": 1.7680612320097984,
+      "InformationD1": 1.7556462704607636,
+      "TwoNN": 2.062187523380048,
+      "VisibilityGraph": 2.3674201901871803,
+      "FisherInfo": 0.1931687924560339,
+      "LevinaBickel": 1.8510272024866117,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.8239265891916371,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.1535209799852692,
+      "SpectralBeta": 2.493018185842522,
+      "SpectralR2": 0.6190397817005148,
+      "SpectralDimension": 1.253490907078739,
+      "SpectralDimensionBruteInfo": 1.253490907078739,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.16024200331677485,
+      "HurstRS_Raw": 0.7466991847371869,
+      "SampleEn": 0.44696483901491707,
+      "MaxLyapunov": 0.04732058371217794,
+      "MultifractalDeltaAlpha": 0.4701587504879199,
+      "SingularityFmax": 0.9585520238373799
+     }
+    },
+    "cadence_x2_n2000": {
+     "d_classes": {
+      "C1": 1.055483411554429,
+      "C2": 2.0019177619570363,
+      "C3": 3.0,
+      "C4": 1.4746662350122814
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.3809833792784,
+      "C2": -15.18722819750811,
+      "C3": -7.600902459542082,
+      "C4": -19.194815625459814
+     },
+     "champs": {
+      "Higuchi": 1.5157902621814334,
+      "Katz": 1.005971566866387,
+      "Petrosian": 1.0125758546572494,
+      "Sevcik": 1.6134255149749706,
+      "BoxCounting": 1.005058580296249,
+      "DFA_Dim": 1.0983909684516087,
+      "PermutationEntropy": 0.795060684483067,
+      "CorrelationD2": 1.878795725407283,
+      "InformationD1": 1.8114954016419544,
+      "TwoNN": 2.1250397985067897,
+      "VisibilityGraph": 2.349568061665482,
+      "FisherInfo": 0.20693670345369342,
+      "LevinaBickel": 2.1312090586776247,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 3.0,
+      "GraphDimension": 0.7826153172945907,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.23576436212023485,
+      "SpectralBeta": 2.050667529975437,
+      "SpectralR2": 0.44797094940145976,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.4746662350122814,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.9016090315483913,
+      "HurstRS_Raw": 0.6547185489437201,
+      "SampleEn": 0.4915304112334725,
+      "MaxLyapunov": 0.08162480630517303,
+      "MultifractalDeltaAlpha": 0.5269093149587378,
+      "SingularityFmax": 0.9580104897532697
+     }
+    },
+    "cadence_x4_n2000": {
+     "d_classes": {
+      "C1": 1.1694775271640447,
+      "C2": 1.8441330269374028,
+      "C3": 3.0,
+      "C4": 2.103157694356077
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.51452522556795,
+      "C2": -16.38653457799704,
+      "C3": -7.600902459542082,
+      "C4": -14.417713346332368
+     },
+     "champs": {
+      "Higuchi": 1.55340087527018,
+      "Katz": 1.0182210722975027,
+      "Petrosian": 1.0233987454757658,
+      "Sevcik": 1.6887404939579485,
+      "BoxCounting": 1.0082019776165454,
+      "DFA_Dim": 1.3155563088523237,
+      "PermutationEntropy": 0.9559616943669262,
+      "CorrelationD2": 1.8720010964762999,
+      "InformationD1": 1.8005943553384491,
+      "TwoNN": 2.3449485718131147,
+      "VisibilityGraph": 1.8162649573985057,
+      "FisherInfo": 0.2127990693037141,
+      "LevinaBickel": 2.171584638391223,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 3.0,
+      "GraphDimension": 0.8408608329251459,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.33445642068219367,
+      "SpectralBeta": 0.7936846112878463,
+      "SpectralR2": 0.18316792813874183,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.103157694356077,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.6844436911476763,
+      "HurstRS_Raw": 0.5622181671472407,
+      "SampleEn": 0.6105534222992762,
+      "MaxLyapunov": 0.1582698878796344,
+      "MultifractalDeltaAlpha": 0.4708860811017539,
+      "SingularityFmax": 0.9673267876229552
+     }
+    },
+    "echelle_x10": {
+     "d_classes": {
+      "C1": 1.2398554797317016,
+      "C2": 1.8331896218730712,
+      "C3": 3.0,
+      "C4": 1.2807628128107478
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.979589272798908,
+      "C2": -16.469714332466282,
+      "C3": -7.600902459542082,
+      "C4": -20.66865662418508
+     },
+     "champs": {
+      "Higuchi": 1.4729714785912484,
+      "Katz": 1.0016963807578332,
+      "Petrosian": 1.0067394808721548,
+      "Sevcik": 1.5336023888662123,
+      "BoxCounting": 0.9992563537065724,
+      "DFA_Dim": 1.8255970512149053,
+      "PermutationEntropy": 0.6527100252331653,
+      "CorrelationD2": 1.8355603041444164,
+      "InformationD1": 1.8308189396017258,
+      "TwoNN": 2.387430941099162,
+      "VisibilityGraph": 1.7610016988091568,
+      "FisherInfo": 0.2071942959213042,
+      "LevinaBickel": 2.278583547039914,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 3.0,
+      "GraphDimension": 0.8675968203863872,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.1644867642699313,
+      "SpectralBeta": 2.4384743743785045,
+      "SpectralR2": 0.6594372062713063,
+      "SpectralDimension": 1.2807628128107478,
+      "SpectralDimensionBruteInfo": 1.2807628128107478,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.17440294878509466,
+      "HurstRS_Raw": 0.7783274723731226,
+      "SampleEn": 0.46726678874352123,
+      "MaxLyapunov": 0.044372317060088415,
+      "MultifractalDeltaAlpha": 0.5477314324959695,
+      "SingularityFmax": 0.9602708387624965
+     }
+    },
+    "decalage_plus5": {
+     "d_classes": {
+      "C1": 1.2398554797317016,
+      "C2": 1.83318962187307,
+      "C3": 3.0,
+      "C4": 1.2807628128107482
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.979589272798908,
+      "C2": -16.46971433246629,
+      "C3": -7.600902459542082,
+      "C4": -20.668656624185076
+     },
+     "champs": {
+      "Higuchi": 1.4729714785912484,
+      "Katz": 1.0016963807578332,
+      "Petrosian": 1.0067394808721548,
+      "Sevcik": 1.5336023888662123,
+      "BoxCounting": 0.9992563537065724,
+      "DFA_Dim": 1.8255970512149053,
+      "PermutationEntropy": 0.6527100252331653,
+      "CorrelationD2": 1.8355603041444144,
+      "InformationD1": 1.8308189396017258,
+      "TwoNN": 2.38743094109916,
+      "VisibilityGraph": 1.7610016988091568,
+      "FisherInfo": 0.2071942959213042,
+      "LevinaBickel": 2.2785835470399167,
+      "PCAIntrinsic95": 5.0,
+      "LocalPCA": 3.0,
+      "GraphDimension": 0.8675968203863872,
+      "MFA_Dim": 4.0,
+      "LZ76_Witness": 0.1644867642699313,
+      "SpectralBeta": 2.4384743743785036,
+      "SpectralR2": 0.6594372062713064,
+      "SpectralDimension": 1.2807628128107482,
+      "SpectralDimensionBruteInfo": 1.2807628128107482,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.17440294878509466,
+      "HurstRS_Raw": 0.7783274723731226,
+      "SampleEn": 0.46726678874352123,
+      "MaxLyapunov": 0.044372317060088415,
+      "MultifractalDeltaAlpha": 0.5477314324959695,
+      "SingularityFmax": 0.9602708387624961
+     }
+    },
+    "bruit_0.1std": {
+     "d_classes": {
+      "C1": 1.2737814601537618,
+      "C2": 2.158907692267001,
+      "C3": 5.0,
+      "C4": 1.2986654521571859
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.721721204766496,
+      "C2": -13.99396305009176,
+      "C3": 7.600902459542082,
+      "C4": -20.532580408744444
+     },
+     "champs": {
+      "Higuchi": 1.5288071950189839,
+      "Katz": 1.0028588533995098,
+      "Petrosian": 1.0187557252885397,
+      "Sevcik": 1.5529673669111412,
+      "BoxCounting": 0.9994811886415809,
+      "DFA_Dim": 1.8424147806727413,
+      "PermutationEntropy": 0.9010218189715942,
+      "CorrelationD2": 2.219674114113041,
+      "InformationD1": 2.0981412704209617,
+      "TwoNN": 5.121601579321778,
+      "VisibilityGraph": 1.6915818820751332,
+      "FisherInfo": 0.22598122828135875,
+      "LevinaBickel": 4.713914286768976,
+      "PCAIntrinsic95": 6.0,
+      "LocalPCA": 6.0,
+      "GraphDimension": 0.831646975781303,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.1644867642699313,
+      "SpectralBeta": 2.4026690956856283,
+      "SpectralR2": 0.6626263107716366,
+      "SpectralDimension": 1.2986654521571859,
+      "SpectralDimensionBruteInfo": 1.2986654521571859,
+      "SpectralRegime": "powerlaw_fbm",
+      "Hurst": 0.15758521932725866,
+      "HurstRS_Raw": 0.7833952987445326,
+      "SampleEn": 0.6698903183956781,
+      "MaxLyapunov": 0.03376394175763591,
+      "MultifractalDeltaAlpha": 0.46012487198389573,
+      "SingularityFmax": 0.9594175006310288
+     }
+    }
+   },
+   "pente_d_vs_lnn": {
+    "C1": -0.0665582038521908,
+    "C2": 0.045479394659196995,
+    "C3": -0.28449335343125604,
+    "C4": 0.06563702256053676
+   }
+  },
+  "duffing_gamma0.2": {
+   "dim_vraie_approx": null,
+   "variantes": {
+    "n500": {
+     "d_classes": {
+      "C1": 1.0312389070206711,
+      "C2": 0.9788006630354041,
+      "C3": 1.2634164405606652,
+      "C4": -0.9089250443432184
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -18.449686730710052,
+      "C2": -18.775569866447935,
+      "C3": -17.006794350500716,
+      "C4": -30.507045335122882
+     },
+     "champs": {
+      "Higuchi": 1.0600444592929836,
+      "Katz": 1.0012057024029593,
+      "Petrosian": 1.0024333547483586,
+      "Sevcik": 1.427998813448375,
+      "BoxCounting": 0.9758634314106985,
+      "DFA_Dim": 1.4854799910584873,
+      "PermutationEntropy": 0.4916949620599476,
+      "CorrelationD2": 1.0207251677154918,
+      "InformationD1": 0.9368761583553165,
+      "TwoNN": 1.5722236722728453,
+      "VisibilityGraph": 0.5,
+      "FisherInfo": 0.15548564952228394,
+      "LevinaBickel": 1.2634164405606652,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": -7.134305875937049e-16,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.14345254855459338,
+      "SpectralBeta": 6.817850088686437,
+      "SpectralR2": 0.6235782269495029,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -0.9089250443432184,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.5145200089415127,
+      "HurstRS_Raw": 0.6737502866575319,
+      "SampleEn": 0.24123602952099396,
+      "MaxLyapunov": -8.17522188412275e-05,
+      "MultifractalDeltaAlpha": 0.8953259304355004,
+      "SingularityFmax": 0.9745005769296082
+     }
+    },
+    "n2000": {
+     "d_classes": {
+      "C1": 1.0315609935139087,
+      "C2": 0.9841704378372474,
+      "C3": 1.0,
+      "C4": -0.6448235685460344
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.562815345400786,
+      "C2": -22.923026336602586,
+      "C3": -22.802707378626245,
+      "C4": -35.30485088630058
+     },
+     "champs": {
+      "Higuchi": 1.0611333234769071,
+      "Katz": 1.000990181650551,
+      "Petrosian": 1.0019886635509103,
+      "Sevcik": 1.5227202403635842,
+      "BoxCounting": 0.9989434128984117,
+      "DFA_Dim": 1.99,
+      "PermutationEntropy": 0.4917045864026267,
+      "CorrelationD2": 1.0319805233475843,
+      "InformationD1": 0.9363603523269106,
+      "TwoNN": 0.4320381530427907,
+      "VisibilityGraph": 2.4272109058748597,
+      "FisherInfo": 0.17063224875472097,
+      "LevinaBickel": 0.9540441954313874,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": -7.134305875937049e-16,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 6.289647137092069,
+      "SpectralR2": 0.49773247918519803,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -0.6448235685460344,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.01,
+      "HurstRS_Raw": 0.4289871828017483,
+      "SampleEn": 0.24123602952099396,
+      "MaxLyapunov": -8.175221884105094e-05,
+      "MultifractalDeltaAlpha": 0.5348918318235902,
+      "SingularityFmax": 0.9849762731407314
+     }
+    },
+    "n8000": {
+     "d_classes": {
+      "C1": 1.031356014794794,
+      "C2": 1.6667378474164212,
+      "C3": 1.0,
+      "C4": 1.7572039420547623
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -26.67978778551352,
+      "C2": -20.969486199470055,
+      "C3": -26.96159046198592,
+      "C4": -20.15644960135865
+     },
+     "champs": {
+      "Higuchi": 1.061025138917504,
+      "Katz": 1.0008371276424486,
+      "Petrosian": 1.0016868906720842,
+      "Sevcik": 1.5911390056991488,
+      "BoxCounting": 1.0008142029513614,
+      "DFA_Dim": 1.2958343027012647,
+      "PermutationEntropy": 0.49190085165583186,
+      "CorrelationD2": 1.0393851897131001,
+      "InformationD1": 0.9246100934082421,
+      "TwoNN": 2.294090505119742,
+      "VisibilityGraph": 2.326945022699823,
+      "FisherInfo": 0.17032295419560817,
+      "LevinaBickel": 0.8938535564231065,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": 0.805984617343657,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.01620723035582761,
+      "SpectralBeta": 1.4855921158904752,
+      "SpectralR2": 0.05786145182282354,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.7572039420547623,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.7041656972987353,
+      "HurstRS_Raw": 0.31349763402244213,
+      "SampleEn": 0.24123602952099396,
+      "MaxLyapunov": -8.175221884112662e-05,
+      "MultifractalDeltaAlpha": 0.3936574842528553,
+      "SingularityFmax": 0.9882127615574022
+     }
+    },
+    "fenetre2_n2000": {
+     "d_classes": {
+      "C1": 1.0320273174534391,
+      "C2": 1.0441252267346879,
+      "C3": 1.07144404337317,
+      "C4": -0.5579110951370545
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.55927086262187,
+      "C2": -22.467315834210705,
+      "C3": -22.25966817363149,
+      "C4": -34.64423765340138
+     },
+     "champs": {
+      "Higuchi": 1.062065971355968,
+      "Katz": 1.0009909341797654,
+      "Petrosian": 1.0019886635509103,
+      "Sevcik": 1.5229240440009302,
+      "BoxCounting": 0.999154330276771,
+      "DFA_Dim": 1.99,
+      "PermutationEntropy": 0.4917340036399316,
+      "CorrelationD2": 1.0917094385206463,
+      "InformationD1": 0.9965410149487296,
+      "TwoNN": 0.4286764386092738,
+      "VisibilityGraph": 1.6989666418801976,
+      "FisherInfo": 0.17294494746442984,
+      "LevinaBickel": 1.07144404337317,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": 0.91166730050681,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.04934602928097939,
+      "SpectralBeta": 6.115822190274109,
+      "SpectralR2": 0.5012329274546876,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -0.5579110951370545,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.01,
+      "HurstRS_Raw": 0.443720366424321,
+      "SampleEn": 0.23727367496884283,
+      "MaxLyapunov": 0.00014509230637552845,
+      "MultifractalDeltaAlpha": 0.5786520782752249,
+      "SingularityFmax": 0.9810024034304066
+     }
+    },
+    "cadence_x2_n2000": {
+     "d_classes": {
+      "C1": 1.1286712568309654,
+      "C2": 1.014980224616433,
+      "C3": 1.0,
+      "C4": 1.1525696998175212
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.824689706107392,
+      "C2": -22.68884415249471,
+      "C3": -22.802707378626245,
+      "C4": -21.643039972031655
+     },
+     "champs": {
+      "Higuchi": 1.2503755556326759,
+      "Katz": 1.0038489343153965,
+      "Petrosian": 1.0039555214437674,
+      "Sevcik": 1.6061603507396685,
+      "BoxCounting": 1.0069669580292548,
+      "DFA_Dim": 1.3597708821655696,
+      "PermutationEntropy": 0.5663852044496545,
+      "CorrelationD2": 1.0253063246651821,
+      "InformationD1": 1.0046541245676839,
+      "TwoNN": 0.6138366121397716,
+      "VisibilityGraph": 1.5404587183617067,
+      "FisherInfo": 0.17006419687619462,
+      "LevinaBickel": 0.973055910195815,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": 0.7418115694525582,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 2.6948606003649576,
+      "SpectralR2": 0.14435841706226116,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 1.1525696998175212,
+      "SpectralRegime": "non_powerlaw_r2_faible",
+      "Hurst": 0.6402291178344303,
+      "HurstRS_Raw": 0.258822290497852,
+      "SampleEn": 0.2441847816533228,
+      "MaxLyapunov": -9.93796626441965e-05,
+      "MultifractalDeltaAlpha": 0.3345500494141538,
+      "SingularityFmax": 0.9852338785485498
+     }
+    },
+    "cadence_x4_n2000": {
+     "d_classes": {
+      "C1": 1.3448447354930781,
+      "C2": 1.124108881540654,
+      "C3": 1.1988981305871336,
+      "C4": 2.554305045653371
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.18157618045677,
+      "C2": -21.859367875672874,
+      "C3": -21.290902088648178,
+      "C4": -10.98858633424087
+     },
+     "champs": {
+      "Higuchi": 2.1896324184691576,
+      "Katz": 1.0138563954800635,
+      "Petrosian": 1.0078512713890107,
+      "Sevcik": 1.6886648740110046,
+      "BoxCounting": 1.0096373756369883,
+      "DFA_Dim": 1.675833075506093,
+      "PermutationEntropy": 0.6842718097835674,
+      "CorrelationD2": 1.0475218093878969,
+      "InformationD1": 0.9262278298668343,
+      "TwoNN": 1.2006959536934112,
+      "VisibilityGraph": 2.401363532258347,
+      "FisherInfo": 0.16758632447038507,
+      "LevinaBickel": 1.1988981305871336,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": 0.11647793085223397,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": -0.10861009130674265,
+      "SpectralR2": 0.00031064442712192,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.554305045653371,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.32416692449390694,
+      "HurstRS_Raw": 0.13374467509314233,
+      "SampleEn": 0.24838818031181295,
+      "MaxLyapunov": -2.1163303415146185e-06,
+      "MultifractalDeltaAlpha": 0.12299759343425942,
+      "SingularityFmax": 0.9922564651293851
+     }
+    },
+    "echelle_x10": {
+     "d_classes": {
+      "C1": 1.0315609935139092,
+      "C2": 0.9841704378372732,
+      "C3": 1.0,
+      "C4": -0.6448235685545209
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.562815345400782,
+      "C2": -22.92302633660239,
+      "C3": -22.802707378626245,
+      "C4": -35.304850886365095
+     },
+     "champs": {
+      "Higuchi": 1.0611333234769078,
+      "Katz": 1.000990181650551,
+      "Petrosian": 1.0019886635509103,
+      "Sevcik": 1.5227202403635842,
+      "BoxCounting": 0.9989434128984117,
+      "DFA_Dim": 1.99,
+      "PermutationEntropy": 0.4917045864026267,
+      "CorrelationD2": 1.0319805233476358,
+      "InformationD1": 0.9363603523269106,
+      "TwoNN": 0.43203815304280035,
+      "VisibilityGraph": 2.4272109058748597,
+      "FisherInfo": 0.17063224875472047,
+      "LevinaBickel": 0.9540441954313963,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": -7.134305875937049e-16,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 6.289647137109042,
+      "SpectralR2": 0.49773247918592256,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -0.6448235685545209,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.01,
+      "HurstRS_Raw": 0.4289871828017477,
+      "SampleEn": 0.24123602952099396,
+      "MaxLyapunov": -8.175221884125272e-05,
+      "MultifractalDeltaAlpha": 0.5348918318235911,
+      "SingularityFmax": 0.9849762731407316
+     }
+    },
+    "decalage_plus5": {
+     "d_classes": {
+      "C1": 1.0315609935139087,
+      "C2": 0.9841704378373565,
+      "C3": 1.0,
+      "C4": -0.644823568568166
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.562815345400786,
+      "C2": -22.923026336601758,
+      "C3": -22.802707378626245,
+      "C4": -35.3048508864688
+     },
+     "champs": {
+      "Higuchi": 1.0611333234769071,
+      "Katz": 1.000990181650551,
+      "Petrosian": 1.0019886635509103,
+      "Sevcik": 1.5227202403635842,
+      "BoxCounting": 0.9989434128984117,
+      "DFA_Dim": 1.99,
+      "PermutationEntropy": 0.4917045864026267,
+      "CorrelationD2": 1.0319805233478023,
+      "InformationD1": 0.9363603523269106,
+      "TwoNN": 0.43203815304283155,
+      "VisibilityGraph": 2.4272109058748597,
+      "FisherInfo": 0.17063224875472105,
+      "LevinaBickel": 0.9540441954314418,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": -7.134305875937049e-16,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 6.289647137136332,
+      "SpectralR2": 0.49773247918685326,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -0.644823568568166,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.01,
+      "HurstRS_Raw": 0.4289871828017477,
+      "SampleEn": 0.24123602952099396,
+      "MaxLyapunov": -8.175221884120228e-05,
+      "MultifractalDeltaAlpha": 0.5348918318235916,
+      "SingularityFmax": 0.9849762731407321
+     }
+    },
+    "bruit_0.1std": {
+     "d_classes": {
+      "C1": 1.0166928041190513,
+      "C2": 2.1291685109562257,
+      "C3": 2.0,
+      "C4": 2.3605623794161437
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.675827002741094,
+      "C2": -14.2200076664616,
+      "C3": -15.201804919084164,
+      "C4": -12.461205442561653
+     },
+     "champs": {
+      "Higuchi": 1.1430507087629136,
+      "Katz": 1.0021639563743183,
+      "Petrosian": 1.0204339017363255,
+      "Sevcik": 1.541774619843134,
+      "BoxCounting": 1.0021754609626135,
+      "DFA_Dim": 1.0129517065017772,
+      "PermutationEntropy": 0.9238785570002651,
+      "CorrelationD2": 1.07529047054896,
+      "InformationD1": 1.9249355989042658,
+      "TwoNN": 5.7271381296746595,
+      "VisibilityGraph": 2.333401423008185,
+      "FisherInfo": 0.28860948901231714,
+      "LevinaBickel": 6.487987123464263,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 0.9487973091720416,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.14255519570060712,
+      "SpectralBeta": 0.2788752411677125,
+      "SpectralR2": 0.02454864651571087,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3605623794161437,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.9870482934982228,
+      "HurstRS_Raw": 0.4378463938681205,
+      "SampleEn": 0.5269015687357063,
+      "MaxLyapunov": -0.009522108404614602,
+      "MultifractalDeltaAlpha": 0.3836637904163931,
+      "SingularityFmax": 0.9813421166753138
+     }
+    }
+   },
+   "pente_d_vs_lnn": {
+    "C1": 4.223770124409991e-05,
+    "C2": 0.24812089108740223,
+    "C3": -0.09500739812137352,
+    "C4": 0.9616027667616712
+   }
+  },
+  "duffing_gamma0.5": {
+   "dim_vraie_approx": 2.3,
+   "variantes": {
+    "n500": {
+     "d_classes": {
+      "C1": 1.0071479484759487,
+      "C2": 1.0608100881498155,
+      "C3": 1.1943543627460402,
+      "C4": -1.8353915107630856
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -18.599402596780838,
+      "C2": -18.265913428984963,
+      "C3": -17.43598809858135,
+      "C4": -36.26467134025238
+     },
+     "champs": {
+      "Higuchi": 1.0133964997929208,
+      "Katz": 1.0001335070016064,
+      "Petrosian": 1.0008993971589766,
+      "Sevcik": 1.268274448992152,
+      "BoxCounting": 0.97780063044267,
+      "DFA_Dim": 1.0495029026205562,
+      "PermutationEntropy": 0.43326434547231285,
+      "CorrelationD2": 1.0372448650592028,
+      "InformationD1": 1.084375311240428,
+      "TwoNN": 1.8782661887729748,
+      "VisibilityGraph": 0.7290709681790872,
+      "FisherInfo": 0.06607605903847183,
+      "LevinaBickel": 1.1943543627460402,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 1.0,
+      "GraphDimension": 0.9157098516703286,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.10758941141594505,
+      "SpectralBeta": 8.670783021526171,
+      "SpectralR2": 0.8600757510616542,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -1.8353915107630856,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.9504970973794438,
+      "HurstRS_Raw": 0.9660716870776019,
+      "SampleEn": 0.11204356977724965,
+      "MaxLyapunov": 0.01686337529341036,
+      "MultifractalDeltaAlpha": 0.5313881075773428,
+      "SingularityFmax": 0.9845980265356682
+     }
+    },
+    "n2000": {
+     "d_classes": {
+      "C1": 1.009052807384045,
+      "C2": 1.190755376482938,
+      "C3": 2.0,
+      "C4": -1.9159878654550777
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.733897872715097,
+      "C2": -21.352794368346206,
+      "C3": -15.201804919084164,
+      "C4": -44.96684671715861
+     },
+     "champs": {
+      "Higuchi": 1.0133822209770662,
+      "Katz": 1.0001124676825348,
+      "Petrosian": 1.0006828226243778,
+      "Sevcik": 1.3883502283914244,
+      "BoxCounting": 1.0047233937910236,
+      "DFA_Dim": 1.4271753967126637,
+      "PermutationEntropy": 0.4304368109351373,
+      "CorrelationD2": 1.066305017649293,
+      "InformationD1": 1.3152057353165831,
+      "TwoNN": 2.51554557077177,
+      "VisibilityGraph": 1.0619842311359147,
+      "FisherInfo": 0.031119443846070075,
+      "LevinaBickel": 2.129296752742446,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.8808284178604899,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 8.831975730910155,
+      "SpectralR2": 0.7342218542197845,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -1.9159878654550777,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.5728246032873363,
+      "HurstRS_Raw": 0.7500383189059715,
+      "SampleEn": 0.11204356977724965,
+      "MaxLyapunov": 0.016863375293410334,
+      "MultifractalDeltaAlpha": 0.4938295219761146,
+      "SingularityFmax": 0.9816304523655426
+     }
+    },
+    "n8000": {
+     "d_classes": {
+      "C1": 1.0069799976681362,
+      "C2": 1.7558070415965243,
+      "C3": 2.0,
+      "C4": -0.8332534084022352
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -26.89885984913462,
+      "C2": -20.169003820715705,
+      "C3": -17.974393641323946,
+      "C4": -43.437399665446215
+     },
+     "champs": {
+      "Higuchi": 1.0131336368871176,
+      "Katz": 1.0000955361767287,
+      "Petrosian": 1.0005663523573236,
+      "Sevcik": 1.4756893404918119,
+      "BoxCounting": 1.0008263584491548,
+      "DFA_Dim": 1.8266919696675674,
+      "PermutationEntropy": 0.42979082526795287,
+      "CorrelationD2": 1.0963973957484765,
+      "InformationD1": 1.3260447773157054,
+      "TwoNN": 2.1855693058773435,
+      "VisibilityGraph": 2.659368703242583,
+      "FisherInfo": 0.025339839181124695,
+      "LevinaBickel": 2.1753133941004807,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.7678545635268361,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.034035183747237976,
+      "SpectralBeta": 6.66650681680447,
+      "SpectralR2": 0.6275641014429121,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -0.8332534084022352,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.17330803033243258,
+      "HurstRS_Raw": 0.5580592683703808,
+      "SampleEn": 0.11204356977724965,
+      "MaxLyapunov": 0.01686337529341041,
+      "MultifractalDeltaAlpha": 0.3643260502842618,
+      "SingularityFmax": 0.9860496019540057
+     }
+    },
+    "fenetre2_n2000": {
+     "d_classes": {
+      "C1": 1.0092546270068694,
+      "C2": 1.2733871219946375,
+      "C3": 2.0,
+      "C4": -1.9576826054812333
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.73236386144759,
+      "C2": -20.724718530650076,
+      "C3": -15.201804919084164,
+      "C4": -45.28376436917339
+     },
+     "champs": {
+      "Higuchi": 1.0133503863997007,
+      "Katz": 1.0001134902779816,
+      "Petrosian": 1.0006566083960735,
+      "Sevcik": 1.3881507861627305,
+      "BoxCounting": 1.005158867614038,
+      "DFA_Dim": 1.4300587112401146,
+      "PermutationEntropy": 0.42865425006928476,
+      "CorrelationD2": 1.0743511405105797,
+      "InformationD1": 1.3031543585784626,
+      "TwoNN": 2.8689181629794986,
+      "VisibilityGraph": 1.2436198854108127,
+      "FisherInfo": 0.024544243557526785,
+      "LevinaBickel": 2.1682816605761355,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.8367410831544735,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 8.915365210962467,
+      "SpectralR2": 0.7246056481522374,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -1.9576826054812333,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.5699412887598854,
+      "HurstRS_Raw": 0.7458784753771909,
+      "SampleEn": 0.12125424151293551,
+      "MaxLyapunov": 0.025452928910535022,
+      "MultifractalDeltaAlpha": 0.45773357983568363,
+      "SingularityFmax": 0.9843391775248607
+     }
+    },
+    "cadence_x2_n2000": {
+     "d_classes": {
+      "C1": 1.024783802732641,
+      "C2": 1.4310286811109054,
+      "C3": 2.0,
+      "C4": 0.06398358876101762
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.61432811147891,
+      "C2": -19.526500416237187,
+      "C3": -15.201804919084164,
+      "C4": -29.91727682098438
+     },
+     "champs": {
+      "Higuchi": 1.0430795892955556,
+      "Katz": 1.000450245036312,
+      "Petrosian": 1.0013369331795015,
+      "Sevcik": 1.4716918070075928,
+      "BoxCounting": 1.0064880161697263,
+      "DFA_Dim": 1.7737038353732513,
+      "PermutationEntropy": 0.4626469474416875,
+      "CorrelationD2": 1.0672435845213795,
+      "InformationD1": 1.1751855193774245,
+      "TwoNN": 1.686871842844386,
+      "VisibilityGraph": 2.6143914717932697,
+      "FisherInfo": 0.027504804899203185,
+      "LevinaBickel": 2.037941524964753,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.8232550263462761,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.06031181356564148,
+      "SpectralBeta": 4.872032822477965,
+      "SpectralR2": 0.5890879833337559,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 0.06398358876101762,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.22629616462674873,
+      "HurstRS_Raw": 0.5844444421030207,
+      "SampleEn": 0.2593421721283232,
+      "MaxLyapunov": 0.021686634264123664,
+      "MultifractalDeltaAlpha": 0.3680494841622002,
+      "SingularityFmax": 0.9803976813773376
+     }
+    },
+    "cadence_x4_n2000": {
+     "d_classes": {
+      "C1": 1.0668483646648412,
+      "C2": 1.5480857130145869,
+      "C3": 2.0,
+      "C4": 2.0002129156133486
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.29459947922889,
+      "C2": -18.636761334533798,
+      "C3": -15.201804919084164,
+      "C4": -15.200186568274988
+     },
+     "champs": {
+      "Higuchi": 1.123639666450166,
+      "Katz": 1.0017752626466778,
+      "Petrosian": 1.0026639606677237,
+      "Sevcik": 1.5549252079725289,
+      "BoxCounting": 1.0100570628795165,
+      "DFA_Dim": 1.1446882369282,
+      "PermutationEntropy": 0.5190841704807891,
+      "CorrelationD2": 1.0665940567765162,
+      "InformationD1": 1.2402594121870547,
+      "TwoNN": 1.855912013842119,
+      "VisibilityGraph": 2.862475428812461,
+      "FisherInfo": 0.028923630254671866,
+      "LevinaBickel": 2.188761875814936,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.7761069027343493,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.06579470570797252,
+      "SpectralBeta": 0.999574168773303,
+      "SpectralR2": 0.14552847720169482,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.0002129156133486,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.8553117630717998,
+      "HurstRS_Raw": 0.36695684784089433,
+      "SampleEn": 0.2412754515725022,
+      "MaxLyapunov": 0.03175068465429468,
+      "MultifractalDeltaAlpha": 0.28504168417709197,
+      "SingularityFmax": 0.9819734243193639
+     }
+    },
+    "echelle_x10": {
+     "d_classes": {
+      "C1": 1.009052807384045,
+      "C2": 1.190755376482939,
+      "C3": 2.0,
+      "C4": -1.9159878654688036
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.733897872715097,
+      "C2": -21.3527943683462,
+      "C3": -15.201804919084164,
+      "C4": -44.96684671726294
+     },
+     "champs": {
+      "Higuchi": 1.0133822209770662,
+      "Katz": 1.0001124676825348,
+      "Petrosian": 1.0006828226243778,
+      "Sevcik": 1.3883502283914244,
+      "BoxCounting": 1.0047233937910236,
+      "DFA_Dim": 1.4271753967126637,
+      "PermutationEntropy": 0.4304368109351373,
+      "CorrelationD2": 1.066305017649295,
+      "InformationD1": 1.3152057353165831,
+      "TwoNN": 2.5155455707717795,
+      "VisibilityGraph": 1.0619842311359147,
+      "FisherInfo": 0.03111944384607012,
+      "LevinaBickel": 2.1292967527424485,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.8808284178604899,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 8.831975730937607,
+      "SpectralR2": 0.7342218542183454,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -1.9159878654688036,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.5728246032873363,
+      "HurstRS_Raw": 0.7500383189059716,
+      "SampleEn": 0.11204356977724965,
+      "MaxLyapunov": 0.016863375293410157,
+      "MultifractalDeltaAlpha": 0.4938295219761142,
+      "SingularityFmax": 0.9816304523655428
+     }
+    },
+    "decalage_plus5": {
+     "d_classes": {
+      "C1": 1.009052807384045,
+      "C2": 1.1907553764829388,
+      "C3": 2.0,
+      "C4": -1.9159878654808669
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -22.733897872715097,
+      "C2": -21.352794368346203,
+      "C3": -15.201804919084164,
+      "C4": -44.966846717354635
+     },
+     "champs": {
+      "Higuchi": 1.0133822209770664,
+      "Katz": 1.0001124676825348,
+      "Petrosian": 1.0006828226243778,
+      "Sevcik": 1.3883502283914244,
+      "BoxCounting": 1.0047233937910236,
+      "DFA_Dim": 1.4271753967126637,
+      "PermutationEntropy": 0.4304368109351373,
+      "CorrelationD2": 1.0663050176492948,
+      "InformationD1": 1.3152057353165831,
+      "TwoNN": 2.5155455707717937,
+      "VisibilityGraph": 1.0619842311359147,
+      "FisherInfo": 0.031119443846070037,
+      "LevinaBickel": 2.129296752742454,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 2.0,
+      "GraphDimension": 0.8808284178604899,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.05482892142331043,
+      "SpectralBeta": 8.831975730961734,
+      "SpectralR2": 0.7342218542175201,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": -1.9159878654808669,
+      "SpectralRegime": "lisse_exponentiel_ou_periodique",
+      "Hurst": 0.5728246032873363,
+      "HurstRS_Raw": 0.7500383189059713,
+      "SampleEn": 0.11204356977724965,
+      "MaxLyapunov": 0.016863375293410133,
+      "MultifractalDeltaAlpha": 0.4938295219761173,
+      "SingularityFmax": 0.9816304523655428
+     }
+    },
+    "bruit_0.1std": {
+     "d_classes": {
+      "C1": 1.185224211452011,
+      "C2": 1.7541857059244048,
+      "C3": 2.0,
+      "C4": 2.145835816355505
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": -1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.394836214233912,
+      "C2": -17.07021539151396,
+      "C3": -15.201804919084164,
+      "C4": -14.09332110385828
+     },
+     "champs": {
+      "Higuchi": 1.340202984676791,
+      "Katz": 1.0013157673997661,
+      "Petrosian": 1.030245438227231,
+      "Sevcik": 1.5093598779162225,
+      "BoxCounting": 0.9879487336869304,
+      "DFA_Dim": 1.536023412420548,
+      "PermutationEntropy": 0.9975430456986806,
+      "CorrelationD2": 1.1274057311272228,
+      "InformationD1": 1.8957068202031122,
+      "TwoNN": 6.1102373097366245,
+      "VisibilityGraph": 1.6126645916456972,
+      "FisherInfo": 0.1368637771370067,
+      "LevinaBickel": 6.590188278436219,
+      "PCAIntrinsic95": 2.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 0.9837426632329955,
+      "MFA_Dim": 2.0,
+      "LZ76_Witness": 0.12062362713128295,
+      "SpectralBeta": 0.70832836728899,
+      "SpectralR2": 0.16088937532575043,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.145835816355505,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.4639765875794519,
+      "HurstRS_Raw": 0.777777284178509,
+      "SampleEn": 0.3576370478132561,
+      "MaxLyapunov": -0.006338970733724692,
+      "MultifractalDeltaAlpha": 0.2976683387347774,
+      "SingularityFmax": 0.9776828748265158
+     }
+    }
+   },
+   "pente_d_vs_lnn": {
+    "C1": -6.057544938617045e-05,
+    "C2": 0.25066716454262605,
+    "C3": 0.2905752413950289,
+    "C4": 0.361444917640469
+   }
+  },
+  "mackeyglass_tau10": {
+   "dim_vraie_approx": null,
+   "variantes": {
+    "n500": {
+     "d_classes": {
+      "C1": 1.1689834665166652,
+      "C2": 1.6203412967443416,
+      "C3": 5.409393809741924,
+      "C4": 2.3618844006442243
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -17.593658275752652,
+      "C2": -14.788646248733464,
+      "C3": 8.758830183888266,
+      "C4": -10.180246469908125
+     },
+     "champs": {
+      "Higuchi": 1.776511929000282,
+      "Katz": 1.0345490872324707,
+      "Petrosian": 1.0285106945265605,
+      "Sevcik": 1.6332508085514614,
+      "BoxCounting": 0.9927764348566879,
+      "DFA_Dim": 1.3034178458008594,
+      "PermutationEntropy": 0.9492400200529496,
+      "CorrelationD2": null,
+      "InformationD1": 0.882942348957765,
+      "TwoNN": 4.997271872237891,
+      "VisibilityGraph": 1.6203412967443416,
+      "FisherInfo": 0.10786199581908502,
+      "LevinaBickel": 5.409393809741924,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.088266841891942,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.8965784284662087,
+      "SpectralBeta": 0.2762311987115511,
+      "SpectralR2": 0.020342093867063316,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3618844006442243,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.6965821541991406,
+      "HurstRS_Raw": 0.5404438251703976,
+      "SampleEn": 1.581758648391468,
+      "MaxLyapunov": 0.016163073521743867,
+      "MultifractalDeltaAlpha": 0.38666371228848373,
+      "SingularityFmax": 0.9648815713727685
+     }
+    },
+    "n2000": {
+     "d_classes": {
+      "C1": 1.2459571793300943,
+      "C2": 3.4756511140561375,
+      "C3": 6.2593552964596455,
+      "C4": 2.380824608648352
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.933210849314097,
+      "C2": -3.9855247368288556,
+      "C3": 17.17313922983955,
+      "C4": -12.307194214554753
+     },
+     "champs": {
+      "Higuchi": 1.7780349569959215,
+      "Katz": 1.0271416578647536,
+      "Petrosian": 1.0232828986752749,
+      "Sevcik": 1.6861532716835448,
+      "BoxCounting": 1.0074536641970537,
+      "DFA_Dim": 1.464772700795435,
+      "PermutationEntropy": 0.9541177798014848,
+      "CorrelationD2": 5.2587064254805815,
+      "InformationD1": 1.5556345180292601,
+      "TwoNN": 5.626119400747854,
+      "VisibilityGraph": 1.6925958026316936,
+      "FisherInfo": 0.10763498041719505,
+      "LevinaBickel": 6.2593552964596455,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.3553136298824389,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.7785706842110082,
+      "SpectralBeta": 0.23835078270329593,
+      "SpectralR2": 0.02264884220201746,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.380824608648352,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.5352272992045651,
+      "HurstRS_Raw": 0.46632779314141476,
+      "SampleEn": 1.581758648391468,
+      "MaxLyapunov": 0.010814743179339925,
+      "MultifractalDeltaAlpha": 0.28920567510273043,
+      "SingularityFmax": 0.9795436975167098
+     }
+    },
+    "n8000": {
+     "d_classes": {
+      "C1": 1.2596848159400766,
+      "C2": 2.2710211694547775,
+      "C3": 6.812536239378826,
+      "C4": 2.300051136950594
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -24.627751909795073,
+      "C2": -15.53867304886788,
+      "C3": 25.276816748541965,
+      "C4": -15.27777501728556
+     },
+     "champs": {
+      "Higuchi": 1.7916740547123187,
+      "Katz": 1.0247088706913288,
+      "Petrosian": 1.0203441824333086,
+      "Sevcik": 1.7326226714953554,
+      "BoxCounting": 1.004333086003357,
+      "DFA_Dim": 1.4946607611888245,
+      "PermutationEntropy": 0.9612472665490779,
+      "CorrelationD2": null,
+      "InformationD1": 2.2710211694547775,
+      "TwoNN": 5.641774985724858,
+      "VisibilityGraph": 1.8554373712522723,
+      "FisherInfo": 0.10187280111407651,
+      "LevinaBickel": 6.812536239378826,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.2554536822571034,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.7406704272613217,
+      "SpectralBeta": 0.39989772609881225,
+      "SpectralR2": 0.05649677213660731,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.300051136950594,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.5053392388111755,
+      "HurstRS_Raw": 0.5115811088052309,
+      "SampleEn": 1.581758648391468,
+      "MaxLyapunov": 0.004993404406619571,
+      "MultifractalDeltaAlpha": 0.11321600777665708,
+      "SingularityFmax": 0.996604809351687
+     }
+    },
+    "fenetre2_n2000": {
+     "d_classes": {
+      "C1": 1.2461177606182061,
+      "C2": 2.1760815745855493,
+      "C3": 6.710765721650532,
+      "C4": 2.3909483782981575
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.931990286606336,
+      "C2": -13.863426045736821,
+      "C3": 20.604265840935895,
+      "C4": -12.23024442892371
+     },
+     "champs": {
+      "Higuchi": 1.8184605719670548,
+      "Katz": 1.0314685637395045,
+      "Petrosian": 1.0247143977506403,
+      "Sevcik": 1.6908850201047299,
+      "BoxCounting": 1.0082185683098284,
+      "DFA_Dim": 1.460766957496908,
+      "PermutationEntropy": 0.9664305580790473,
+      "CorrelationD2": null,
+      "InformationD1": 1.525223031639165,
+      "TwoNN": 5.359540862831028,
+      "VisibilityGraph": 2.1760815745855493,
+      "FisherInfo": 0.10884203132836044,
+      "LevinaBickel": 6.710765721650532,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.3705421816079715,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.8059851449226634,
+      "SpectralBeta": 0.21810324340368473,
+      "SpectralR2": 0.014062152496534641,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3909483782981575,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.5392330425030919,
+      "HurstRS_Raw": 0.46253895116473587,
+      "SampleEn": 1.775298192173983,
+      "MaxLyapunov": 0.011793170066610698,
+      "MultifractalDeltaAlpha": 0.18943693891398294,
+      "SingularityFmax": 0.9854936860001053
+     }
+    },
+    "cadence_x2_n2000": {
+     "d_classes": {
+      "C1": 1.3283266295321818,
+      "C2": 1.654776469436539,
+      "C3": 6.0,
+      "C4": 2.5129371940082863
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.307128692681925,
+      "C2": -17.825815301635778,
+      "C3": 15.201804919084164,
+      "C4": -11.303019339555966
+     },
+     "champs": {
+      "Higuchi": 1.9789759932140707,
+      "Katz": 1.051154657041962,
+      "Petrosian": 1.0287651069558916,
+      "Sevcik": 1.7342109098342937,
+      "BoxCounting": 1.0100773268767766,
+      "DFA_Dim": 1.6054986020224016,
+      "PermutationEntropy": 0.9922827779939214,
+      "CorrelationD2": null,
+      "InformationD1": 1.5582591870698361,
+      "TwoNN": 5.51025995913427,
+      "VisibilityGraph": 1.654776469436539,
+      "FisherInfo": 0.09446743291995599,
+      "LevinaBickel": 6.174559427797017,
+      "PCAIntrinsic95": 7.0,
+      "LocalPCA": 6.0,
+      "GraphDimension": 1.5042285516241392,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.9156429877692842,
+      "SpectralBeta": -0.02587438801657256,
+      "SpectralR2": 0.0002433263641534733,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.5129371940082863,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.3945013979775985,
+      "HurstRS_Raw": 0.4223562027596839,
+      "SampleEn": 2.2726166830652015,
+      "MaxLyapunov": 0.05756142676745056,
+      "MultifractalDeltaAlpha": 0.13576186415792124,
+      "SingularityFmax": 0.9901063198245155
+     }
+    },
+    "cadence_x4_n2000": {
+     "d_classes": {
+      "C1": 1.318458250005167,
+      "C2": 1.7428021803746971,
+      "C3": 6.412405140787047,
+      "C4": 2.6762469448199533
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.382137282900505,
+      "C2": -17.15674045886299,
+      "C3": 18.336456168020227,
+      "C4": -10.061717852944362
+     },
+     "champs": {
+      "Higuchi": 2.017239415974353,
+      "Katz": 1.0650929195882755,
+      "Petrosian": 1.0308700158984918,
+      "Sevcik": 1.7569896904922873,
+      "BoxCounting": 1.0097798200856902,
+      "DFA_Dim": 1.5718235804220582,
+      "PermutationEntropy": 0.9985957560802995,
+      "CorrelationD2": null,
+      "InformationD1": 1.5326570125640933,
+      "TwoNN": 5.433507814711035,
+      "VisibilityGraph": 1.7428021803746971,
+      "FisherInfo": 0.07671809446472264,
+      "LevinaBickel": 6.412405140787047,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.2366189529383018,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.9869205856195878,
+      "SpectralBeta": -0.35249388963990647,
+      "SpectralR2": 0.06326734388740451,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.6762469448199533,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.4281764195779419,
+      "HurstRS_Raw": 0.4726494524247942,
+      "SampleEn": 2.2184053994156665,
+      "MaxLyapunov": 0.053133189351211925,
+      "MultifractalDeltaAlpha": 0.05009416289044444,
+      "SingularityFmax": 0.9957910502254277
+     }
+    },
+    "echelle_x10": {
+     "d_classes": {
+      "C1": 1.2459571793300943,
+      "C2": 3.4756511140561424,
+      "C3": 6.2593552964596455,
+      "C4": 2.3808246086483518
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.933210849314097,
+      "C2": -3.9855247368288182,
+      "C3": 17.17313922983955,
+      "C4": -12.307194214554757
+     },
+     "champs": {
+      "Higuchi": 1.7780349569959215,
+      "Katz": 1.0271416578647536,
+      "Petrosian": 1.0232828986752749,
+      "Sevcik": 1.6861532716835448,
+      "BoxCounting": 1.0074536641970537,
+      "DFA_Dim": 1.464772700795435,
+      "PermutationEntropy": 0.9541177798014848,
+      "CorrelationD2": 5.258706425480591,
+      "InformationD1": 1.5556345180292601,
+      "TwoNN": 5.626119400747852,
+      "VisibilityGraph": 1.6925958026316936,
+      "FisherInfo": 0.10763498041719495,
+      "LevinaBickel": 6.2593552964596455,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.3553136298824389,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.7785706842110082,
+      "SpectralBeta": 0.23835078270329604,
+      "SpectralR2": 0.022648842202017794,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3808246086483518,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.5352272992045651,
+      "HurstRS_Raw": 0.4663277931414147,
+      "SampleEn": 1.581758648391468,
+      "MaxLyapunov": 0.010814743179339918,
+      "MultifractalDeltaAlpha": 0.28920567510273043,
+      "SingularityFmax": 0.9795436975167098
+     }
+    },
+    "decalage_plus5": {
+     "d_classes": {
+      "C1": 1.245957179330094,
+      "C2": 3.4756511140561432,
+      "C3": 6.259355296459635,
+      "C4": 2.3808246086483518
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.9332108493141,
+      "C2": -3.9855247368288116,
+      "C3": 17.173139229839467,
+      "C4": -12.307194214554757
+     },
+     "champs": {
+      "Higuchi": 1.7780349569959215,
+      "Katz": 1.0271416578647536,
+      "Petrosian": 1.0232828986752749,
+      "Sevcik": 1.6861532716835448,
+      "BoxCounting": 1.0074536641970537,
+      "DFA_Dim": 1.4647727007954345,
+      "PermutationEntropy": 0.9541177798014848,
+      "CorrelationD2": 5.258706425480593,
+      "InformationD1": 1.5556345180292601,
+      "TwoNN": 5.626119400747853,
+      "VisibilityGraph": 1.6925958026316936,
+      "FisherInfo": 0.10763498041719538,
+      "LevinaBickel": 6.259355296459635,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.3553136298824389,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.7785706842110082,
+      "SpectralBeta": 0.23835078270329618,
+      "SpectralR2": 0.022648842202017683,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3808246086483518,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.5352272992045654,
+      "HurstRS_Raw": 0.4663277931414141,
+      "SampleEn": 1.581758648391468,
+      "MaxLyapunov": 0.010814743179339925,
+      "MultifractalDeltaAlpha": 0.28920567510273065,
+      "SingularityFmax": 0.97954369751671
+     }
+    },
+    "bruit_0.1std": {
+     "d_classes": {
+      "C1": 1.245923274482032,
+      "C2": 1.6776099477889324,
+      "C3": 6.249719763639123,
+      "C4": 2.398785698954185
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.933468556757127,
+      "C2": -17.65226025986717,
+      "C3": 17.099900484725044,
+      "C4": -12.170673719073092
+     },
+     "champs": {
+      "Higuchi": 1.7839990697419033,
+      "Katz": 1.0278471161120282,
+      "Petrosian": 1.0231901699528811,
+      "Sevcik": 1.6847629193032492,
+      "BoxCounting": 1.0085125134659536,
+      "DFA_Dim": 1.4639994328520363,
+      "PermutationEntropy": 0.9532832671354987,
+      "CorrelationD2": null,
+      "InformationD1": 1.539721538116978,
+      "TwoNN": 5.919627111323897,
+      "VisibilityGraph": 1.6776099477889324,
+      "FisherInfo": 0.1388558858262155,
+      "LevinaBickel": 6.249719763639123,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.3580728838441147,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.7676048999263461,
+      "SpectralBeta": 0.20242860209163027,
+      "SpectralR2": 0.015143555199019332,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.398785698954185,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.5360005671479636,
+      "HurstRS_Raw": 0.46850314794712117,
+      "SampleEn": 1.7507853950177492,
+      "MaxLyapunov": 0.010178008797312177,
+      "MultifractalDeltaAlpha": 0.2846792631304994,
+      "SingularityFmax": 0.979404436771186
+     }
+    }
+   },
+   "pente_d_vs_lnn": {
+    "C1": 0.0327135967537731,
+    "C2": 0.2346831563914012,
+    "C3": 0.5060766562245114,
+    "C4": -0.022301635723195278
+   }
+  },
+  "mackeyglass_tau17": {
+   "dim_vraie_approx": 2.1,
+   "variantes": {
+    "n500": {
+     "d_classes": {
+      "C1": 1.0787255168437169,
+      "C2": 2.0754401865895393,
+      "C3": 6.304120685516594,
+      "C4": 2.423763848623352
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -18.15457606073714,
+      "C2": -11.960385002318551,
+      "C3": 14.319207071953516,
+      "C4": -9.795689951371143
+     },
+     "champs": {
+      "Higuchi": 1.7394347308332356,
+      "Katz": 1.0307691712440115,
+      "Petrosian": 1.0294260431870645,
+      "Sevcik": 1.6162566006144177,
+      "BoxCounting": 0.9922282008247854,
+      "DFA_Dim": 1.1266818624434223,
+      "PermutationEntropy": 0.9608422044925551,
+      "CorrelationD2": null,
+      "InformationD1": 0.8951175690200749,
+      "TwoNN": 5.266070539955436,
+      "VisibilityGraph": 2.0754401865895393,
+      "FisherInfo": 0.10069318501978339,
+      "LevinaBickel": 6.304120685516594,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 6.5,
+      "GraphDimension": 1.1404331119178264,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.8786468598968845,
+      "SpectralBeta": 0.15247230275329576,
+      "SpectralR2": 0.010575499464366978,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.423763848623352,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.8733181375565777,
+      "HurstRS_Raw": 0.606211301725682,
+      "SampleEn": 1.6362361055888246,
+      "MaxLyapunov": 0.014041118629281327,
+      "MultifractalDeltaAlpha": 0.31523369684893465,
+      "SingularityFmax": 0.982655029907925
+     }
+    },
+    "n2000": {
+     "d_classes": {
+      "C1": 1.1972608020540014,
+      "C2": 1.8646656903070364,
+      "C3": 6.37642225474533,
+      "C4": 2.3123510355273273
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.303347263122742,
+      "C2": -16.23046780648984,
+      "C3": 18.062953761004323,
+      "C4": -12.827655164903986
+     },
+     "champs": {
+      "Higuchi": 1.7974772070873386,
+      "Katz": 1.0273012133102934,
+      "Petrosian": 1.023953821921533,
+      "Sevcik": 1.6831736363785867,
+      "BoxCounting": 1.0082385076564264,
+      "DFA_Dim": 1.3672203907977094,
+      "PermutationEntropy": 0.9605257054307496,
+      "CorrelationD2": null,
+      "InformationD1": 1.5008050678867209,
+      "TwoNN": 5.550763497832068,
+      "VisibilityGraph": 1.8646656903070364,
+      "FisherInfo": 0.0755013081636155,
+      "LevinaBickel": 6.37642225474533,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.025700577298708,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.9046772034846222,
+      "SpectralBeta": 0.37529792894534564,
+      "SpectralR2": 0.057541633712847484,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3123510355273273,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.6327796092022906,
+      "HurstRS_Raw": 0.5428441064000196,
+      "SampleEn": 1.6362361055888246,
+      "MaxLyapunov": -0.0044914810076424755,
+      "MultifractalDeltaAlpha": 0.19658353249167515,
+      "SingularityFmax": 0.9856378314721028
+     }
+    },
+    "n8000": {
+     "d_classes": {
+      "C1": 1.243556986907322,
+      "C2": 2.2088185463263548,
+      "C3": 7.0,
+      "C4": 2.3082997707680373
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -24.772695883602424,
+      "C2": -16.097700265684477,
+      "C3": 26.96159046198592,
+      "C4": -15.203642921666626
+     },
+     "champs": {
+      "Higuchi": 1.8168311965603523,
+      "Katz": 1.0246498239619257,
+      "Petrosian": 1.0202037010653005,
+      "Sevcik": 1.7311804405251852,
+      "BoxCounting": 1.0044286466231869,
+      "DFA_Dim": 1.4624641498527184,
+      "PermutationEntropy": 0.9598097863387214,
+      "CorrelationD2": null,
+      "InformationD1": 2.2088185463263548,
+      "TwoNN": 5.780263864890782,
+      "VisibilityGraph": 1.643471520291216,
+      "FisherInfo": 0.09200332950840943,
+      "LevinaBickel": 7.270873434242803,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.2292259119874696,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.8849147774281875,
+      "SpectralBeta": 0.3834004584639258,
+      "SpectralR2": 0.054970588183095415,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3082997707680373,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.5375358501472817,
+      "HurstRS_Raw": 0.5200493183221617,
+      "SampleEn": 1.6362361055888246,
+      "MaxLyapunov": 0.00871819258474994,
+      "MultifractalDeltaAlpha": 0.18350397167165533,
+      "SingularityFmax": 0.986930539781852
+     }
+    },
+    "fenetre2_n2000": {
+     "d_classes": {
+      "C1": 1.2233582796904532,
+      "C2": 1.7003468075273707,
+      "C3": 6.839995591647694,
+      "C4": 2.3444460929349575
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.10498288116799,
+      "C2": -17.47943960675901,
+      "C3": 21.58652947764363,
+      "C4": -12.583703764115185
+     },
+     "champs": {
+      "Higuchi": 1.8257301142781803,
+      "Katz": 1.0294280501005704,
+      "Petrosian": 1.0237458595488171,
+      "Sevcik": 1.6894699502583908,
+      "BoxCounting": 1.0087616608547274,
+      "DFA_Dim": 1.4172885092803358,
+      "PermutationEntropy": 0.9556882870916554,
+      "CorrelationD2": null,
+      "InformationD1": 1.4597127626736344,
+      "TwoNN": 5.598701310535567,
+      "VisibilityGraph": 1.7003468075273707,
+      "FisherInfo": 0.08694958898514193,
+      "LevinaBickel": 6.839995591647694,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.0094073835526038,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.9320916641962774,
+      "SpectralBeta": 0.31110781413008476,
+      "SpectralR2": 0.035727296299233324,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3444460929349575,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.5827114907196643,
+      "HurstRS_Raw": 0.5372046360481326,
+      "SampleEn": 1.692668566583824,
+      "MaxLyapunov": 0.004469582759019536,
+      "MultifractalDeltaAlpha": 0.2310674187341638,
+      "SingularityFmax": 0.9795787201092238
+     }
+    },
+    "cadence_x2_n2000": {
+     "d_classes": {
+      "C1": 1.2945587677815835,
+      "C2": 2.0570781453720173,
+      "C3": 5.536047721243718,
+      "C4": 2.501839212983982
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.563794916115523,
+      "C2": -14.767959503539897,
+      "C3": 11.675348902375386,
+      "C4": -11.387374010819553
+     },
+     "champs": {
+      "Higuchi": 1.926834866485092,
+      "Katz": 1.0498565757421996,
+      "Petrosian": 1.0286524920435014,
+      "Sevcik": 1.7330748630784292,
+      "BoxCounting": 1.0096838932051262,
+      "DFA_Dim": 1.5392609598209677,
+      "PermutationEntropy": 0.9919193457532014,
+      "CorrelationD2": null,
+      "InformationD1": 1.637835919905343,
+      "TwoNN": 5.443634933701311,
+      "VisibilityGraph": 2.0570781453720173,
+      "FisherInfo": 0.07927174760787921,
+      "LevinaBickel": 5.536047721243718,
+      "PCAIntrinsic95": 7.0,
+      "LocalPCA": 6.0,
+      "GraphDimension": 1.5465852546966024,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 0.9540232327656016,
+      "SpectralBeta": -0.0036784259679639437,
+      "SpectralR2": 4.940114936680118e-06,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.501839212983982,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.4607390401790322,
+      "HurstRS_Raw": 0.47129278034144684,
+      "SampleEn": 2.0591018574427133,
+      "MaxLyapunov": 0.014189702772152145,
+      "MultifractalDeltaAlpha": 0.1484077148322399,
+      "SingularityFmax": 0.9882611194648236
+     }
+    },
+    "cadence_x4_n2000": {
+     "d_classes": {
+      "C1": 1.2812025936522946,
+      "C2": 1.7947652952717437,
+      "C3": 6.903246193158869,
+      "C4": 2.545888470043552
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -20.665313892904905,
+      "C2": -16.761773891036558,
+      "C3": 22.067291130237432,
+      "C4": -11.052559904494467
+     },
+     "champs": {
+      "Higuchi": 2.0126353421011025,
+      "Katz": 1.0621423806727752,
+      "Petrosian": 1.0321131069966376,
+      "Sevcik": 1.7497788163289172,
+      "BoxCounting": 1.0084459381864668,
+      "DFA_Dim": 1.500262806631814,
+      "PermutationEntropy": 0.9995834303070475,
+      "CorrelationD2": null,
+      "InformationD1": 1.4928244205510905,
+      "TwoNN": 5.911522402228801,
+      "VisibilityGraph": 1.7947652952717437,
+      "FisherInfo": 0.09567284240745619,
+      "LevinaBickel": 6.903246193158869,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.1993426285640552,
+      "MFA_Dim": 5.0,
+      "LZ76_Witness": 1.0307837227582362,
+      "SpectralBeta": -0.0917769400871035,
+      "SpectralR2": 0.0038799087146720312,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.545888470043552,
+      "SpectralRegime": "bruit_plat",
+      "Hurst": 0.4997371933681859,
+      "HurstRS_Raw": 0.5089773365617131,
+      "SampleEn": 2.3640948384694562,
+      "MaxLyapunov": 0.03512689536241499,
+      "MultifractalDeltaAlpha": 0.10073134429336894,
+      "SingularityFmax": 0.9918327470053827
+     }
+    },
+    "echelle_x10": {
+     "d_classes": {
+      "C1": 1.1972608020540014,
+      "C2": 1.8646656903070364,
+      "C3": 6.376422254745336,
+      "C4": 2.3123510355273273
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.303347263122742,
+      "C2": -16.23046780648984,
+      "C3": 18.062953761004362,
+      "C4": -12.827655164903986
+     },
+     "champs": {
+      "Higuchi": 1.7974772070873397,
+      "Katz": 1.0273012133102934,
+      "Petrosian": 1.023953821921533,
+      "Sevcik": 1.6831736363785867,
+      "BoxCounting": 1.0082385076564264,
+      "DFA_Dim": 1.3672203907977096,
+      "PermutationEntropy": 0.9605257054307496,
+      "CorrelationD2": null,
+      "InformationD1": 1.5008050678867209,
+      "TwoNN": 5.550763497832069,
+      "VisibilityGraph": 1.8646656903070364,
+      "FisherInfo": 0.07550130816361553,
+      "LevinaBickel": 6.376422254745336,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.025700577298708,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.9046772034846222,
+      "SpectralBeta": 0.37529792894534547,
+      "SpectralR2": 0.057541633712847484,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.3123510355273273,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.6327796092022904,
+      "HurstRS_Raw": 0.5428441064000196,
+      "SampleEn": 1.6362361055888246,
+      "MaxLyapunov": -0.0044914810076424755,
+      "MultifractalDeltaAlpha": 0.19658353249167648,
+      "SingularityFmax": 0.9856378314721028
+     }
+    },
+    "decalage_plus5": {
+     "d_classes": {
+      "C1": 1.1972608020540014,
+      "C2": 1.8646656903070364,
+      "C3": 6.376422254745354,
+      "C4": 2.312351035527327
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.303347263122742,
+      "C2": -16.23046780648984,
+      "C3": 18.062953761004504,
+      "C4": -12.82765516490399
+     },
+     "champs": {
+      "Higuchi": 1.7974772070873386,
+      "Katz": 1.0273012133102932,
+      "Petrosian": 1.023953821921533,
+      "Sevcik": 1.6831736363785867,
+      "BoxCounting": 1.0082385076564264,
+      "DFA_Dim": 1.3672203907977094,
+      "PermutationEntropy": 0.9605257054307496,
+      "CorrelationD2": null,
+      "InformationD1": 1.5008050678867209,
+      "TwoNN": 5.550763497832072,
+      "VisibilityGraph": 1.8646656903070364,
+      "FisherInfo": 0.07550130816361562,
+      "LevinaBickel": 6.376422254745354,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 7.0,
+      "GraphDimension": 1.025700577298708,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.9046772034846222,
+      "SpectralBeta": 0.37529792894534586,
+      "SpectralR2": 0.057541633712847484,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.312351035527327,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.6327796092022906,
+      "HurstRS_Raw": 0.5428441064000191,
+      "SampleEn": 1.6362361055888246,
+      "MaxLyapunov": -0.0044914810076424755,
+      "MultifractalDeltaAlpha": 0.19658353249167515,
+      "SingularityFmax": 0.9856378314721028
+     }
+    },
+    "bruit_0.1std": {
+     "d_classes": {
+      "C1": 1.1985448916424353,
+      "C2": 3.353201649935839,
+      "C3": 6.0,
+      "C4": 2.309031962676863
+     },
+     "signe_d_moins4": {
+      "C1": -1,
+      "C2": -1,
+      "C3": 1,
+      "C4": -1
+     },
+     "tlog_par_ancre": {
+      "C1": -21.293587023411742,
+      "C2": -4.916251169830444,
+      "C3": 15.201804919084164,
+      "C4": -12.852883113896478
+     },
+     "champs": {
+      "Higuchi": 1.8012834903786494,
+      "Katz": 1.0278687170936183,
+      "Petrosian": 1.0245072713279744,
+      "Sevcik": 1.6790048812769647,
+      "BoxCounting": 1.0103326561249895,
+      "DFA_Dim": 1.3692210661912523,
+      "PermutationEntropy": 0.964379924789288,
+      "CorrelationD2": 4.888182209319057,
+      "InformationD1": 1.5044943859684727,
+      "TwoNN": 5.850053264430401,
+      "VisibilityGraph": 1.8182210905526213,
+      "FisherInfo": 0.10586126846938324,
+      "LevinaBickel": 6.540458980023744,
+      "PCAIntrinsic95": 8.0,
+      "LocalPCA": 6.0,
+      "GraphDimension": 1.2842827395740375,
+      "MFA_Dim": 6.0,
+      "LZ76_Witness": 0.882745634915298,
+      "SpectralBeta": 0.381936074646274,
+      "SpectralR2": 0.05621506645871632,
+      "SpectralDimension": null,
+      "SpectralDimensionBruteInfo": 2.309031962676863,
+      "SpectralRegime": "stationnaire_ou_bruit_colore_faible",
+      "Hurst": 0.6307789338087477,
+      "HurstRS_Raw": 0.5433983424560759,
+      "SampleEn": 1.6940495338283514,
+      "MaxLyapunov": 0.013184021913197522,
+      "MultifractalDeltaAlpha": 0.1874040201264373,
+      "SingularityFmax": 0.9858402747100208
+     }
+    }
+   },
+   "pente_d_vs_lnn": {
+    "C1": 0.059450386110800224,
+    "C2": 0.04810607453855193,
+    "C3": 0.250985409015606,
+    "C4": -0.0416448631306701
+   }
+  }
+ },
+ "temps_total_s": 0.8572537899017334
+}

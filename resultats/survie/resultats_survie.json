@@ -1,0 +1,184 @@
+{
+  "exp_effet": {
+    "rc": 0,
+    "hr_b_vs_a": 0.328246679957056,
+    "vrai_hr": 0.3333333333333333,
+    "logrank_p": 1.931275634580358e-24,
+    "permutation_p": 0.005,
+    "concordance_oos": 0.6241340565017572,
+    "brier": {
+      "baseline_km_global": 0.21378345174638558,
+      "baseline_exponentielle": 0.21381572271640095,
+      "modele_cox": 0.1944755981046872,
+      "lecture": "plus bas meilleur, meme horizon memes plis, G de censure sur apprentissage"
+    },
+    "mediane_a": 24.544074044028743,
+    "mediane_b": 74.09904159613626,
+    "schoenfeld_p_global": 0.8553139451487326,
+    "porte": true
+  },
+  "weibull": {
+    "rc": 0,
+    "hr_b_vs_a": 0.3708530714690554,
+    "vrai_hr": 0.3535533905932738,
+    "mediane_a": 24.30454378199027,
+    "mediane_theorique_a": 23.49659306323954,
+    "porte": true
+  },
+  "nul_groupe": {
+    "rc": 0,
+    "hr": 1.093007245200539,
+    "ic": [
+      0.8900801108080486,
+      1.3421992285349564
+    ],
+    "logrank_p": 0.39588800817018466,
+    "porte": true
+  },
+  "nul_covariable": {
+    "rc": 0,
+    "concordance_oos": 0.4952667633717079,
+    "brier": {
+      "baseline_km_global": 0.22041393095617062,
+      "baseline_exponentielle": 0.22021521205724942,
+      "modele_cox": 0.22206583528711726,
+      "lecture": "plus bas meilleur, meme horizon memes plis, G de censure sur apprentissage"
+    },
+    "porte": true
+  },
+  "croisees": {
+    "rc": 0,
+    "schoenfeld_p_global": 5.188620344919666e-42,
+    "ph_non_tenus": true,
+    "porte": true
+  },
+  "refus": {
+    "doublon_id": {
+      "rc": 2,
+      "raisons": [
+        "doublon_id:2"
+      ],
+      "porte": true
+    },
+    "duree_negative": {
+      "rc": 2,
+      "raisons": [
+        "duree_negative_ligne:2"
+      ],
+      "porte": true
+    },
+    "evenement_2": {
+      "rc": 2,
+      "raisons": [
+        "evenement_hors_0_1_ligne:2"
+      ],
+      "porte": true
+    },
+    "duree_texte": {
+      "rc": 2,
+      "raisons": [
+        "duree_non_numerique_ou_non_finie_ligne:2"
+      ],
+      "porte": true
+    },
+    "duree_nan": {
+      "rc": 2,
+      "raisons": [
+        "duree_non_numerique_ou_non_finie_ligne:2"
+      ],
+      "porte": true
+    },
+    "cellule_vide": {
+      "rc": 2,
+      "raisons": [
+        "cellule_requise_vide_ligne:2"
+      ],
+      "porte": true
+    },
+    "ligne_vide": {
+      "rc": 2,
+      "raisons": [
+        "ligne_vide_non_compactee:12"
+      ],
+      "porte": true
+    },
+    "covariable_constante": {
+      "rc": 2,
+      "raisons": [
+        "covariable_constante_refusee:x"
+      ],
+      "porte": true
+    },
+    "groupe_1_modalite": {
+      "rc": 2,
+      "raisons": [
+        "groupe_moins_de_2_modalites"
+      ],
+      "porte": true
+    },
+    "horizon_hors_support": {
+      "rc": 2,
+      "raisons": [
+        "horizon_hors_support_observe"
+      ],
+      "porte": true
+    },
+    "n_trop_petit": {
+      "rc": 2,
+      "raisons": [
+        "n_inferieur_au_minimum:20<30"
+      ],
+      "porte": true
+    },
+    "evenements_trop_peu": {
+      "rc": 2,
+      "raisons": [
+        "evenements_inferieurs_au_minimum:2<5"
+      ],
+      "porte": true
+    },
+    "permutation_sans_iid": {
+      "rc": 2,
+      "raisons": [
+        "permutation_sans_echangeabilite_iid_declaree"
+      ],
+      "porte": true
+    }
+  },
+  "refus_porte": true,
+  "petit_groupe": {
+    "rc": 0,
+    "logrank_statut": "ABSTENTION_PETIT_GROUPE_ANTI_BORD",
+    "cox_statut": "ABSTENTION_PETIT_GROUPE_ANTI_BORD",
+    "km_global_present": true,
+    "porte": true
+  },
+  "anciennes_routes": {
+    "--private-ancres": {
+      "rc": 2,
+      "porte": true
+    },
+    "--f3": {
+      "rc": 2,
+      "porte": true
+    },
+    "--blackbox": {
+      "rc": 2,
+      "porte": true
+    },
+    "--surv": {
+      "rc": 2,
+      "porte": true
+    }
+  },
+  "gouvernance": {
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "diagnostic": null,
+    "certification": "NON_CERTIFIE",
+    "schema_id": "tlog-clean-survie-v1",
+    "porte": true
+  },
+  "portes_tenues": "12/12",
+  "monolithe_teste": "monolith/TLog_Universel_Propre.py"
+}

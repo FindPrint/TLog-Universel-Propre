@@ -1,0 +1,284 @@
+{
+ "verdict": "REPARATION_TIENT",
+ "criteres": {
+  "1_sensibilite": {
+   "ising": "9/12",
+   "pool": "20/24",
+   "tenu": true
+  },
+  "2_fp": {
+   "fp_primaire": "0/40",
+   "sigmoide_bruit": "0/16",
+   "tenu": true
+  },
+  "3_garde_reparee": {
+   "S64_artefact": "6/6",
+   "lisses_non_artefact": "27/27",
+   "basse_dim_non_artefact": "12/12",
+   "bruit_artefact": "20/20",
+   "tenu": true
+  },
+  "4_decouplage": {
+   "candidats_transition_bloques_ancienne_garde": 18,
+   "pretentions_accordees_sous_artefact": 0,
+   "tenu": true
+  }
+ },
+ "par_bras": {
+  "A1_sigmoide_hetero": {
+   "n": 4,
+   "artefact_reparee": 4,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 1.224661174583423,
+   "pente_LB_med": 0.7390520282245827,
+   "candidats": 4,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": 16.69172355567172,
+   "protection_tenue": 4,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 76.0,
+   "dispersion_med": 2.5
+  },
+  "A2_sigmoide_ar": {
+   "n": 4,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 3,
+   "pente_TwoNN_med": 1.198189066429248,
+   "pente_LB_med": 0.37582081113601484,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": 0.8996169128046394,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 78.5,
+   "dispersion_med": 0.75
+  },
+  "F1_sigmoide_bruit": {
+   "n": 12,
+   "artefact_reparee": 12,
+   "artefact_ancienne": 12,
+   "pente_TwoNN_med": 0.8828013858236914,
+   "pente_LB_med": 0.7491769507407837,
+   "candidats": 0,
+   "n_evalues": 12,
+   "candidats_ancien_couple": 0,
+   "R_med": 1.2953175008000914,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 78.0,
+   "dispersion_med": 1.5
+  },
+  "F2_sigmoide_large": {
+   "n": 4,
+   "artefact_reparee": 4,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 0.9350419183071061,
+   "pente_LB_med": 0.6269679592198829,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": 1.0913511407645886,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 100.0,
+   "dispersion_med": 0.75
+  },
+  "F3_lineaire": {
+   "n": 4,
+   "artefact_reparee": 4,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 0.8946095670274162,
+   "pente_LB_med": 0.6540147150217919,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": 1.088960264937848,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.6799999999999999,
+   "seuil_med": 102.5,
+   "dispersion_med": 7.75
+  },
+  "F4_exp_saturante": {
+   "n": 4,
+   "artefact_reparee": 4,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 0.9506679500575381,
+   "pente_LB_med": 0.718194447607821,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": null,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.035,
+   "seuil_med": 30.5,
+   "dispersion_med": 1.0
+  },
+  "F5_ising_basse": {
+   "n": 4,
+   "artefact_reparee": 2,
+   "artefact_ancienne": 2,
+   "pente_TwoNN_med": 0.6359190660834633,
+   "pente_LB_med": 0.6398634045708786,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": null,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.06,
+   "seuil_med": 1.592462311557789,
+   "dispersion_med": 7.5
+  },
+  "F5_ising_haute": {
+   "n": 4,
+   "artefact_reparee": 4,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 0.9342027919670938,
+   "pente_LB_med": 0.848448042673485,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": 1.3732930834222756,
+   "protection_tenue": 0,
+   "p_holm_max_med": 1.0,
+   "seuil_med": 3.5125628140703515,
+   "dispersion_med": 59.5
+  },
+  "F6_ar09": {
+   "n": 4,
+   "artefact_reparee": 3,
+   "artefact_ancienne": 3,
+   "pente_TwoNN_med": 0.789704945600628,
+   "pente_LB_med": 0.5541135558479755,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": 1.1239890389408933,
+   "protection_tenue": 0,
+   "p_holm_max_med": 0.38,
+   "seuil_med": 42.5,
+   "dispersion_med": 2.5
+  },
+  "F6_blanc": {
+   "n": 4,
+   "artefact_reparee": 4,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 0.8646840963078646,
+   "pente_LB_med": 0.8558944003715705,
+   "candidats": 0,
+   "n_evalues": 4,
+   "candidats_ancien_couple": 0,
+   "R_med": null,
+   "protection_tenue": 0,
+   "p_holm_max_med": 1.0,
+   "seuil_med": 157.0,
+   "dispersion_med": 42.5
+  },
+  "G1_ising_S16": {
+   "n": 6,
+   "artefact_reparee": 6,
+   "artefact_ancienne": 6,
+   "pente_TwoNN_med": 0.806636745665523,
+   "pente_LB_med": 0.7838758316739929
+  },
+  "G1_ising_S64": {
+   "n": 6,
+   "artefact_reparee": 6,
+   "artefact_ancienne": 6,
+   "pente_TwoNN_med": 1.1985977623561945,
+   "pente_LB_med": 0.7548739691215636
+  },
+  "G2_tendance": {
+   "n": 12,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 11,
+   "pente_TwoNN_med": 1.1032533240505504,
+   "pente_LB_med": 0.18665450293685248
+  },
+  "G2_trie": {
+   "n": 12,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 0.6055614344456776,
+   "pente_LB_med": 0.040114236457801204
+  },
+  "G3_sigmoide_pure": {
+   "n": 3,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 0,
+   "pente_TwoNN_med": 0.014303697392184735,
+   "pente_LB_med": -9.080854134982575e-05
+  },
+  "G4_logistique": {
+   "n": 6,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 0,
+   "pente_TwoNN_med": 0.006358752048314636,
+   "pente_LB_med": 0.05608698014105634
+  },
+  "G5_lorenz": {
+   "n": 6,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 0,
+   "pente_TwoNN_med": 0.050902032131511184,
+   "pente_LB_med": 0.026725159055992084
+  },
+  "T1_ising": {
+   "n": 12,
+   "artefact_reparee": 12,
+   "artefact_ancienne": 12,
+   "pente_TwoNN_med": 0.9654046819206944,
+   "pente_LB_med": 0.7804317507295269,
+   "candidats": 9,
+   "n_evalues": 12,
+   "candidats_ancien_couple": 0,
+   "R_med": 5.659912223341754,
+   "protection_tenue": 9,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 2.3391959798994977,
+   "dispersion_med": 1.0,
+   "verite_posthoc": 2.269185,
+   "ecart_seuil_verite_med": 0.0700109798994979
+  },
+  "T2_kuramoto": {
+   "n": 6,
+   "artefact_reparee": 0,
+   "artefact_ancienne": 4,
+   "pente_TwoNN_med": 1.0466744326535466,
+   "pente_LB_med": 0.3774801128596028,
+   "candidats": 5,
+   "n_evalues": 6,
+   "candidats_ancien_couple": 1,
+   "R_med": 3.5709159282142964,
+   "protection_tenue": 5,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 1.7452261306532662,
+   "dispersion_med": 0.5,
+   "verite_posthoc": 1.5958,
+   "ecart_seuil_verite_med": 0.14942613065326604
+  },
+  "T3_percolation": {
+   "n": 6,
+   "artefact_reparee": 6,
+   "artefact_ancienne": 5,
+   "pente_TwoNN_med": 0.8700081847285865,
+   "pente_LB_med": 0.6102421313867294,
+   "candidats": 6,
+   "n_evalues": 6,
+   "candidats_ancien_couple": 1,
+   "R_med": 64.28926444806544,
+   "protection_tenue": 6,
+   "p_holm_max_med": 0.03,
+   "seuil_med": 0.6018844221105527,
+   "dispersion_med": 0.75,
+   "verite_posthoc": 0.592746,
+   "ecart_seuil_verite_med": 0.009138422110552713
+  }
+ },
+ "adversarial": {
+  "A1_sigmoide_hetero": "4/4",
+  "A2_sigmoide_ar": "0/4"
+ },
+ "n_series": 123
+}
