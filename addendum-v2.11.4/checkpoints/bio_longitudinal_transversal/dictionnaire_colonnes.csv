@@ -1,0 +1,42 @@
+fichier,colonne,definition,type
+evenements.csv,subject,sujet anonymisé CHB-MIT,object
+evenements.csv,file,fichier EDF source,object
+evenements.csv,split,calibration ou reserve sujet-disjoint,object
+evenements.csv,onset_s,onset événement secondes fichier,int64
+evenements.csv,end_s,fin événement secondes fichier,int64
+evenements.csv,duration_s,durée événement,int64
+evenements.csv,channels,canaux gardés,object
+evenements.csv,start_rec,premier enregistrement EDF téléchargé partiel,int64
+fenetres_longitudinal.csv,subject,sujet anonymisé CHB-MIT,object
+fenetres_longitudinal.csv,file,fichier EDF source,object
+fenetres_longitudinal.csv,split,calibration ou reserve sujet-disjoint,object
+fenetres_longitudinal.csv,rel_start_s,début fenêtre secondes relatif onset,int64
+fenetres_longitudinal.csv,rel_end_s,fin fenêtre relatif onset,int64
+fenetres_longitudinal.csv,phase,far_pre peri_pre event post,object
+fenetres_longitudinal.csv,label_event,1 si fenêtre event,int64
+fenetres_longitudinal.csv,log_rms,log médiane RMS canaux EEG µV,float64
+fenetres_longitudinal.csv,log_line_length,log médiane longueur ligne,float64
+fenetres_longitudinal.csv,spectral_entropy,entropie spectrale normalisée 0.5-45Hz,float64
+fenetres_longitudinal.csv,band_ratio,puissance 4-30 / 0.5-45,float64
+fenetres_longitudinal.csv,hjorth_mobility,médiane mobilité Hjorth,float64
+fenetres_longitudinal.csv,zero_cross_rate,médiane taux passages zéro,float64
+fenetres_longitudinal.csv,n_channels,canaux EEG gardés,int64
+fenetres_longitudinal.csv,score_longitudinal,score logistique calibré sujets calibration,float64
+fenetres_longitudinal.csv,axe_transversal,axe déclaré entropie spectrale orienté calibration,float64
+fenetres_longitudinal.csv,pred_transversal,seuil axe calibré,float64
+snapshots_transversal.csv,rang_axe,rang snapshot tri axe transversal,int64
+snapshots_transversal.csv,subject,sujet anonymisé CHB-MIT,object
+snapshots_transversal.csv,file,fichier EDF source,object
+snapshots_transversal.csv,split,calibration ou reserve sujet-disjoint,object
+snapshots_transversal.csv,phase,far_pre peri_pre event post,object
+snapshots_transversal.csv,label_event,1 si fenêtre event,int64
+snapshots_transversal.csv,log_rms,log médiane RMS canaux EEG µV,float64
+snapshots_transversal.csv,log_line_length,log médiane longueur ligne,float64
+snapshots_transversal.csv,spectral_entropy,entropie spectrale normalisée 0.5-45Hz,float64
+snapshots_transversal.csv,band_ratio,puissance 4-30 / 0.5-45,float64
+snapshots_transversal.csv,hjorth_mobility,médiane mobilité Hjorth,float64
+snapshots_transversal.csv,zero_cross_rate,médiane taux passages zéro,float64
+snapshots_transversal.csv,n_channels,canaux EEG gardés,int64
+snapshots_transversal.csv,score_longitudinal,score logistique calibré sujets calibration,float64
+snapshots_transversal.csv,axe_transversal,axe déclaré entropie spectrale orienté calibration,float64
+snapshots_transversal.csv,pred_transversal,seuil axe calibré,float64

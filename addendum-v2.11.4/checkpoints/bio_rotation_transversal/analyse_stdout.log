@@ -1,0 +1,156 @@
+RUN /usr/bin/python3 /home/hatch/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py --rotation --input /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv --control log_rms --seed 20261227 --n-null 0 --n-boot 100 --families-json [["log_rms", "log_line_length"], ["spectral_entropy", "band_ratio"], ["hjorth_mobility", "zero_cross_rate"]] --output /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/rotation_log_rms.json
+RUN /usr/bin/python3 /home/hatch/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py --rotation --input /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv --control log_line_length --seed 20261227 --n-null 0 --n-boot 100 --families-json [["log_rms", "log_line_length"], ["spectral_entropy", "band_ratio"], ["hjorth_mobility", "zero_cross_rate"]] --output /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/rotation_log_line_length.json
+RUN /usr/bin/python3 /home/hatch/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py --rotation --input /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv --control spectral_entropy --seed 20261227 --n-null 0 --n-boot 100 --families-json [["log_rms", "log_line_length"], ["spectral_entropy", "band_ratio"], ["hjorth_mobility", "zero_cross_rate"]] --output /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/rotation_spectral_entropy.json
+RUN /usr/bin/python3 /home/hatch/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py --rotation --input /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv --control band_ratio --seed 20261227 --n-null 0 --n-boot 100 --families-json [["log_rms", "log_line_length"], ["spectral_entropy", "band_ratio"], ["hjorth_mobility", "zero_cross_rate"]] --output /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/rotation_band_ratio.json
+RUN /usr/bin/python3 /home/hatch/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py --rotation --input /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv --control hjorth_mobility --seed 20261227 --n-null 0 --n-boot 100 --families-json [["log_rms", "log_line_length"], ["spectral_entropy", "band_ratio"], ["hjorth_mobility", "zero_cross_rate"]] --output /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/rotation_hjorth_mobility.json
+RUN /usr/bin/python3 /home/hatch/workspace/tlog-prive-niveau-superieur/monolith/TLog_Universel_Propre.py --rotation --input /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv --control zero_cross_rate --seed 20261227 --n-null 0 --n-boot 100 --families-json [["log_rms", "log_line_length"], ["spectral_entropy", "band_ratio"], ["hjorth_mobility", "zero_cross_rate"]] --output /home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/rotation_zero_cross_rate.json
+{
+  "protocole": "PROTOCOLE_GELE.md gelé avant tout run",
+  "provenance": "CHB-MIT Scalp EEG Database v1.0.0, Guttag 2010, PhysioNet DOI 10.13026/C2K01R, licence ODC-By-1.0 ; fenetres_longitudinal.csv antérieur, EEG instrumental",
+  "calibration": {
+    "sujets": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb05"
+    ],
+    "n": 222,
+    "n_event": 30
+  },
+  "reserves": {
+    "sujets": [
+      "chb08",
+      "chb09",
+      "chb11",
+      "chb13",
+      "chb14",
+      "chb18",
+      "chb19",
+      "chb22"
+    ],
+    "n": 440,
+    "n_event": 56
+  },
+  "traits": [
+    "log_rms",
+    "log_line_length",
+    "spectral_entropy",
+    "band_ratio",
+    "hjorth_mobility",
+    "zero_cross_rate"
+  ],
+  "familles_declarees": {
+    "amplitude": [
+      "log_rms",
+      "log_line_length"
+    ],
+    "spectral": [
+      "spectral_entropy",
+      "band_ratio"
+    ],
+    "forme": [
+      "hjorth_mobility",
+      "zero_cross_rate"
+    ]
+  },
+  "regle_selection": "axe primaire = plus grand rotations_familles.par_controle[trait].maxsep calibration, 6 runs --rotation symétriques",
+  "axe_primaire": "hjorth_mobility",
+  "axes": {
+    "log_rms": {
+      "role": "secondaire",
+      "maxsep_familles_calibration": 1.431597982469522,
+      "auc_calibration_brut": 0.8980902777777777,
+      "direction": 1,
+      "seuil_score": 3.983491538499978,
+      "seuil_trait": 3.983491538499978,
+      "youden_calibration": 0.765625,
+      "sens_calibration": 1.0,
+      "spec_calibration": 0.765625,
+      "auc_reserve": 0.8642578125,
+      "sens_reserve": 0.8571428571428571,
+      "spec_reserve": 0.6536458333333334
+    },
+    "log_line_length": {
+      "role": "secondaire",
+      "maxsep_familles_calibration": 1.6244007941657888,
+      "auc_calibration_brut": 0.8274305555555556,
+      "direction": 1,
+      "seuil_score": 2.19173867616161,
+      "seuil_trait": 2.19173867616161,
+      "youden_calibration": 0.7291666666666665,
+      "sens_calibration": 1.0,
+      "spec_calibration": 0.7291666666666666,
+      "auc_reserve": 0.7316313244047619,
+      "sens_reserve": 0.7678571428571429,
+      "spec_reserve": 0.4401041666666667
+    },
+    "spectral_entropy": {
+      "role": "secondaire",
+      "maxsep_familles_calibration": 1.3493581813851383,
+      "auc_calibration_brut": 0.6038194444444445,
+      "direction": 1,
+      "seuil_score": 0.7672772465393505,
+      "seuil_trait": 0.7672772465393505,
+      "youden_calibration": 0.3270833333333334,
+      "sens_calibration": 0.5666666666666667,
+      "spec_calibration": 0.7604166666666666,
+      "auc_reserve": 0.37606956845238093,
+      "sens_reserve": 0.30357142857142855,
+      "spec_reserve": 0.4609375
+    },
+    "band_ratio": {
+      "role": "secondaire",
+      "maxsep_familles_calibration": 1.5203778205383223,
+      "auc_calibration_brut": 0.63125,
+      "direction": 1,
+      "seuil_score": 0.4154278638654926,
+      "seuil_trait": 0.4154278638654926,
+      "youden_calibration": 0.3333333333333335,
+      "sens_calibration": 0.5,
+      "spec_calibration": 0.8333333333333334,
+      "auc_reserve": 0.45461309523809523,
+      "sens_reserve": 0.26785714285714285,
+      "spec_reserve": 0.7734375
+    },
+    "hjorth_mobility": {
+      "role": "primaire",
+      "maxsep_familles_calibration": 3.201234445042926,
+      "auc_calibration_brut": 0.4449652777777778,
+      "direction": -1,
+      "seuil_score": -0.466345905885595,
+      "seuil_trait": 0.466345905885595,
+      "youden_calibration": 0.2427083333333333,
+      "sens_calibration": 0.9666666666666667,
+      "spec_calibration": 0.2760416666666667,
+      "auc_reserve": 0.6169084821428571,
+      "sens_reserve": 0.8392857142857143,
+      "spec_reserve": 0.23177083333333334
+    },
+    "zero_cross_rate": {
+      "role": "secondaire",
+      "maxsep_familles_calibration": 3.184257413615198,
+      "auc_calibration_brut": 0.3935763888888889,
+      "direction": -1,
+      "seuil_score": -0.12075029308323564,
+      "seuil_trait": 0.12075029308323564,
+      "youden_calibration": 0.3656250000000001,
+      "sens_calibration": 0.9333333333333333,
+      "spec_calibration": 0.4322916666666667,
+      "auc_reserve": 0.6620861235119048,
+      "sens_reserve": 0.8214285714285714,
+      "spec_reserve": 0.4713541666666667
+    }
+  },
+  "porte": {
+    "auc_longitudinal_anterieur": 0.886,
+    "auc_rms_anterieur": 0.864,
+    "auc_primaire_reserve": 0.6169084821428571,
+    "surpasser_temps_tenue": false
+  },
+  "verdict": "PORTE NON TENUE",
+  "limites": [
+    "même centre, pas cohorte institution externe",
+    "aucune conclusion clinique/diagnostic/prédiction crise",
+    "discrimination descriptive event vs far_pre seulement"
+  ]
+}

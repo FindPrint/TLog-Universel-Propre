@@ -1,0 +1,7 @@
+# Amendement 1 au protocole gelé — rotation transversale bio
+Date : 2026-12-29, après refus de gouvernance du premier run et AVANT tout run réussi / tout résultat (aucun maxsep, seuil ou AUC nouveau n'a été calculé ni vu ; le JSON de refus est conservé : rotation_log_rms_REFUS_gouvernance.json).
+
+Refus du monolithe (exit 2, statut NON_QUALIFIE) : « nul permutation brute effectif (permutation_rotations_brutes, permutation_rotations_familles, n=39) sans echangeabilite IID declaree : declarer --exchangeability iid si les lignes sont echangeables, ou --n-null 0 ».
+
+Décision gelée par cet amendement : `--n-null 0` au lieu de `--n-null 39`. Raison : les 222 fenêtres calibration sont corrélées intra-sujet et intra-événement (fenêtres 10 s du même enregistrement) ; déclarer une échangeabilité IID serait faux et les p de permutation seraient anti-conservateurs. Conséquences nommées : p_permutation et q_bh_fdr non calculés (colonnes présentes, valeurs vides/null dans JSON brut et CSV), aucun verdict fondé sur p. Inchangés : entrée snapshots, familles déclarées, 6 runs symétriques, règle de sélection (plus grand maxsep familles calibration), direction/seuil Youden calibration, évaluation réservés, porte AUC primaire > 0,886 et > 0,864, livrables, aucune conclusion clinique.
+Protocole d'origine : PROTOCOLE_GELE.md SHA-256 017237989de6950b4f56173106cdcacc947b166f864c82309b179fb0e5659c2d, non modifié.
