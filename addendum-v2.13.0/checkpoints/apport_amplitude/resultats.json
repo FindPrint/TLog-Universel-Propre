@@ -1,0 +1,842 @@
+{
+ "protocole_sha256": "318c062182203c50c7c7f474213e6f1359dbddb20c193b38909d7c4a2a323226",
+ "monolithe_sha256": "fb90a3ecbf41d1dde6a56d255700eb3637d641ed1db569967535d20e64908ffd",
+ "zip": {
+  "url": "http://emodb.bilderbar.info/download/download.zip",
+  "fichier": "download.zip",
+  "octets": 40567066,
+  "sha256": "259383ffa7cf08b26043b652600a5e4ef3d945aa21c4e631f82563886b7f32c7",
+  "n_wav_dans_zip": 535,
+  "docs_hors_audio_annotations": [
+   "erkennung.txt",
+   "erklaerung.txt"
+  ],
+  "supprime_apres_extraction": true
+ },
+ "effectifs": {
+  "calibration": {
+   "n": 181,
+   "positifs": 107,
+   "par_acteur": {
+    "3": 30,
+    "8": 37,
+    "9": 22,
+    "10": 29,
+    "11": 36,
+    "12": 27
+   },
+   "par_emotion": {
+    "A": 35,
+    "L": 40,
+    "T": 34,
+    "W": 72
+   },
+   "par_acteur_emotion": {
+    "3/A": 4,
+    "3/L": 5,
+    "3/T": 7,
+    "3/W": 14,
+    "8/A": 6,
+    "8/L": 10,
+    "8/T": 9,
+    "8/W": 12,
+    "9/A": 1,
+    "9/L": 4,
+    "9/T": 4,
+    "9/W": 13,
+    "10/A": 8,
+    "10/L": 8,
+    "10/T": 3,
+    "10/W": 10,
+    "11/A": 10,
+    "11/L": 8,
+    "11/T": 7,
+    "11/W": 11,
+    "12/A": 6,
+    "12/L": 5,
+    "12/T": 4,
+    "12/W": 12
+   }
+  },
+  "reserve": {
+   "n": 158,
+   "positifs": 89,
+   "par_acteur": {
+    "13": 34,
+    "14": 46,
+    "15": 34,
+    "16": 44
+   },
+   "par_emotion": {
+    "A": 34,
+    "L": 41,
+    "T": 28,
+    "W": 55
+   },
+   "par_acteur_emotion": {
+    "13/A": 7,
+    "13/L": 10,
+    "13/T": 5,
+    "13/W": 12,
+    "14/A": 12,
+    "14/L": 8,
+    "14/T": 10,
+    "14/W": 16,
+    "15/A": 8,
+    "15/L": 9,
+    "15/T": 4,
+    "15/W": 13,
+    "16/A": 7,
+    "16/L": 14,
+    "16/T": 9,
+    "16/W": 14
+   }
+  }
+ },
+ "acteurs_calibration": [
+  3,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "acteurs_reserve": [
+  13,
+  14,
+  15,
+  16
+ ],
+ "exclus": [],
+ "sr_observes": [
+  16000
+ ],
+ "directions_score": {
+  "log_spectral_centroid": 1,
+  "spectral_entropy": 1,
+  "band_ratio_voice": 1,
+  "hjorth_mobility": 1,
+  "zero_cross_rate": 1,
+  "log_mean_abs_diff": 1
+ },
+ "auc_calibration_traits_score": {
+  "log_spectral_centroid": 0.9823187673654964,
+  "spectral_entropy": 0.94152563778732,
+  "band_ratio_voice": 0.9247284667845416,
+  "hjorth_mobility": 0.9563020964890124,
+  "zero_cross_rate": 0.9581965142712806,
+  "log_mean_abs_diff": 0.9771406920939631
+ },
+ "moyennes_calibration": {
+  "log_spectral_centroid": 6.569617510225866,
+  "spectral_entropy": 0.7302670486088978,
+  "band_ratio_voice": 0.6086586506433047,
+  "hjorth_mobility": 0.46043216720926317,
+  "zero_cross_rate": 0.12843570415391573,
+  "log_mean_abs_diff": -1.6093500103289609
+ },
+ "ecarts_types_calibration": {
+  "log_spectral_centroid": 0.5314662110166585,
+  "spectral_entropy": 0.07991816474487669,
+  "band_ratio_voice": 0.2666914804881505,
+  "hjorth_mobility": 0.1560371034784977,
+  "zero_cross_rate": 0.03820268017320165,
+  "log_mean_abs_diff": 0.33939055432138565
+ },
+ "residualisation_ols": {
+  "a": -3.780347304231471,
+  "b": -1.7983973363816406
+ },
+ "standardisations": {
+  "log_rms": {
+   "moyenne_cal": -2.102064559235555,
+   "sd_cal": 0.26756267028945896
+  },
+  "residu": {
+   "moyenne_cal": 1.4776393736585647e-15,
+   "sd_cal": 0.7545450533254431
+  }
+ },
+ "direction_baseline_calibration": -1,
+ "correlations": {
+  "structure_log_rms_calibration": -0.5376856655418933,
+  "structure_log_rms_reserve": -0.6274429542250758,
+  "residu_log_rms_calibration": 1.860917200535791e-16,
+  "residu_log_rms_reserve": -0.19263709122057113
+ },
+ "lambda_l2": 1.0,
+ "modeles": {
+  "A": {
+   "colonnes": [
+    "z_baseline"
+   ],
+   "coefficients": [
+    0.48911378231064834,
+    -1.2945764165064053
+   ],
+   "iterations": 6,
+   "objectif": 98.53652378535926,
+   "norme_gradient_max": 3.638644940906488e-12
+  },
+  "B": {
+   "colonnes": [
+    "z_baseline",
+    "z_residu"
+   ],
+   "coefficients": [
+    1.113393014848533,
+    -2.1050663721128706,
+    3.2618488292074903
+   ],
+   "iterations": 8,
+   "objectif": 32.123229564725,
+   "norme_gradient_max": 4.440892098500626e-16
+  },
+  "C": {
+   "colonnes": [
+    "z_baseline",
+    "z_log_spectral_centroid",
+    "z_spectral_entropy",
+    "z_band_ratio_voice",
+    "z_hjorth_mobility",
+    "z_zero_cross_rate",
+    "z_log_mean_abs_diff"
+   ],
+   "coefficients": [
+    1.619416700995842,
+    -0.48118053021606794,
+    1.8605474928915369,
+    -0.1267712435677719,
+    0.9708955107951015,
+    0.794928016935451,
+    1.1523243951992557,
+    1.0096375817371126
+   ],
+   "iterations": 9,
+   "objectif": 22.460026311655575,
+   "norme_gradient_max": 1.1102230246251565e-15
+  }
+ },
+ "auc_calibration": {
+  "auc_A": 0.7844152563778732,
+  "auc_B": 0.9906542056074766,
+  "auc_C": 0.9930538014650164,
+  "auc_baseline_dirigee": 0.7844152563778732,
+  "auc_structure": 0.9906542056074766,
+  "auc_residu": 0.9262440010103562,
+  "gain_B_moins_A": 0.2062389492296034,
+  "gain_C_moins_A": 0.2086385450871432
+ },
+ "auc_reserve": {
+  "auc_A": 0.7272431200130272,
+  "auc_B": 0.9478912229278619,
+  "auc_C": 0.9465885035010585,
+  "auc_baseline_dirigee": 0.7272431200130272,
+  "auc_structure": 0.9480540628562123,
+  "auc_residu": 0.9299788308093144,
+  "gain_B_moins_A": 0.22064810291483472,
+  "gain_C_moins_A": 0.21934538348803134
+ },
+ "porte_primaire": {
+  "regle": "AUC reservee B - A > 0,03",
+  "gain_B_moins_A_reserve": 0.22064810291483472,
+  "tenue": true
+ },
+ "par_acteur_reserve_descriptif": {
+  "13": {
+   "n": 34,
+   "positifs": 19,
+   "auc_A": 0.7719298245614035,
+   "auc_B": 0.8771929824561403,
+   "auc_C": 0.8842105263157894,
+   "auc_baseline_dirigee": 0.7719298245614035,
+   "gain_B_moins_A": 0.10526315789473684
+  },
+  "14": {
+   "n": 46,
+   "positifs": 28,
+   "auc_A": 0.49603174603174605,
+   "auc_B": 0.9563492063492064,
+   "auc_C": 0.9563492063492064,
+   "auc_baseline_dirigee": 0.49603174603174605,
+   "gain_B_moins_A": 0.46031746031746035
+  },
+  "15": {
+   "n": 34,
+   "positifs": 21,
+   "auc_A": 0.8168498168498168,
+   "auc_B": 1.0,
+   "auc_C": 1.0,
+   "auc_baseline_dirigee": 0.8168498168498168,
+   "gain_B_moins_A": 0.18315018315018317
+  },
+  "16": {
+   "n": 44,
+   "positifs": 21,
+   "auc_A": 0.8695652173913043,
+   "auc_B": 0.9937888198757764,
+   "auc_C": 0.9958592132505176,
+   "auc_baseline_dirigee": 0.8695652173913043,
+   "gain_B_moins_A": 0.12422360248447206
+  }
+ },
+ "rotations": {
+  "log_rms": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "log_rms",
+      "maxsep": 2.099340351436419,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_spectral_centroid+spectral_entropy+band_ratio_voice",
+      "maxsep": 2.094434447388659,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "hjorth_mobility+zero_cross_rate+log_mean_abs_diff",
+      "maxsep": 1.806469446288342,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "log_rms",
+    "maxsep_primaire": 2.099340351436419
+   },
+   "primaire_est_bord": false
+  },
+  "log_spectral_centroid": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "log_spectral_centroid",
+      "maxsep": 2.3199902711227653,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "spectral_entropy+band_ratio_voice",
+      "maxsep": 2.2868492250325874,
+      "evaluable": false,
+      "statut_anti_bord": "BORD_NON_EVALUABLE",
+      "eligible_primaire": false
+     },
+     {
+      "controle": "hjorth_mobility+zero_cross_rate+log_mean_abs_diff",
+      "maxsep": 2.04371410956335,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_rms",
+      "maxsep": 2.0232994560205046,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [
+     "spectral_entropy+band_ratio_voice"
+    ],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "log_spectral_centroid",
+    "maxsep_primaire": 2.3199902711227653
+   },
+   "primaire_est_bord": false
+  },
+  "spectral_entropy": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "spectral_entropy",
+      "maxsep": 2.8299591839771057,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_rms",
+      "maxsep": 2.146252901907911,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_spectral_centroid+band_ratio_voice",
+      "maxsep": 1.9470941998873272,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "hjorth_mobility+zero_cross_rate+log_mean_abs_diff",
+      "maxsep": 1.9387867396421221,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "spectral_entropy",
+    "maxsep_primaire": 2.8299591839771057
+   },
+   "primaire_est_bord": false
+  },
+  "band_ratio_voice": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "log_spectral_centroid+spectral_entropy",
+      "maxsep": 2.3793238584853817,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_rms",
+      "maxsep": 2.0692238498307045,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "hjorth_mobility+zero_cross_rate+log_mean_abs_diff",
+      "maxsep": 1.7490808931463757,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "band_ratio_voice",
+      "maxsep": 1.7307272731603092,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "log_spectral_centroid+spectral_entropy",
+    "maxsep_primaire": 2.3793238584853817
+   },
+   "primaire_est_bord": false
+  },
+  "hjorth_mobility": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "hjorth_mobility",
+      "maxsep": 2.430114464861681,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_spectral_centroid+spectral_entropy+band_ratio_voice",
+      "maxsep": 2.3443485418920713,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "zero_cross_rate+log_mean_abs_diff",
+      "maxsep": 2.2293485360538283,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_rms",
+      "maxsep": 1.9449577868363896,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "hjorth_mobility",
+    "maxsep_primaire": 2.430114464861681
+   },
+   "primaire_est_bord": false
+  },
+  "zero_cross_rate": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "zero_cross_rate",
+      "maxsep": 2.2916860912805244,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "hjorth_mobility+log_mean_abs_diff",
+      "maxsep": 2.21859461385581,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_spectral_centroid+spectral_entropy+band_ratio_voice",
+      "maxsep": 2.11550626629927,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_rms",
+      "maxsep": 1.9271382061678948,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "zero_cross_rate",
+    "maxsep_primaire": 2.2916860912805244
+   },
+   "primaire_est_bord": false
+  },
+  "log_mean_abs_diff": {
+   "rc": 0,
+   "statut_rotation": "LECTURE",
+   "selection_primaire": {
+    "politique_declaree": "abstention",
+    "loupe": "rotations_familles, un vote par famille",
+    "classement_maxsep": [
+     {
+      "controle": "hjorth_mobility+zero_cross_rate",
+      "maxsep": 2.36601441572647,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_spectral_centroid+spectral_entropy+band_ratio_voice",
+      "maxsep": 2.261704493870725,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_mean_abs_diff",
+      "maxsep": 2.232427436089933,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     },
+     {
+      "controle": "log_rms",
+      "maxsep": 1.9310134596734203,
+      "evaluable": true,
+      "statut_anti_bord": "EVALUABLE",
+      "eligible_primaire": true
+     }
+    ],
+    "axes_non_eligibles": [],
+    "regle": "un axe BORD_NON_EVALUABLE n'est jamais primaire ; descriptif bord ne rend pas éligible",
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE",
+    "statut": "PRIMAIRE_EVALUABLE",
+    "primaire": "hjorth_mobility+zero_cross_rate",
+    "maxsep_primaire": 2.36601441572647
+   },
+   "primaire_est_bord": false
+  }
+ },
+ "evaluation_rc": 0,
+ "evaluation": {
+  "mode": "evaluation_gardee_opt_in",
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "conclusion_clinique": null,
+  "lecture": "évaluation descriptive gardée, jamais verdict régime ni diagnostic",
+  "input_sha256": "ccdfe5ed380e9a849e348fd27ce1364e9370f699d846b1d5fadab278c5909050",
+  "lien_theorie": "C7 nulls qualifie la lecture transversale ; qualification avant classes ; aucun lien démontré référence 4 ni T_log loi",
+  "statut": "GAIN_HORS_ECHANTILLON_TENU",
+  "qualification_transversale": {
+   "avant_mesure": true,
+   "n_calibration": 181,
+   "n_hors_echantillon": 158,
+   "positifs_calibration": 107,
+   "positifs_hors_echantillon": 89,
+   "groupe_declare": "groupe",
+   "baseline_declaree": "log_rms",
+   "n_groupes_calibration": 6,
+   "n_groupes_hors_echantillon": 4,
+   "groupes_a_cheval": [],
+   "groupes_hors_echantillon_deux_classes": 4
+  },
+  "colonnes": {
+   "score": "score_B",
+   "baseline": "log_rms",
+   "label": "label",
+   "bloc": "bloc",
+   "groupe": "groupe"
+  },
+  "directions_apprises_calibration": {
+   "score": 1,
+   "baseline": -1,
+   "auc_calibration_score": 0.9906542056074766,
+   "auc_calibration_baseline": 0.2155847436221268
+  },
+  "hors_echantillon": {
+   "auc_score": 0.9478912229278619,
+   "auc_baseline": 0.7272431200130272,
+   "gain_auc": 0.22064810291483472,
+   "gain_min_declare": 0.03,
+   "gain_min_provenance": "seuil déclaré par l'appelant, convention d'évaluation, pas constante physique",
+   "score_jamais_seul": true
+  },
+  "nul_transversal": {
+   "type": "permutation_etiquettes_intra_groupe",
+   "n_null": 999,
+   "p_gain_par_groupe": 0.001,
+   "statut": "NUL_INTRA_GROUPE_CALCULE",
+   "statistique": "moyenne par groupe de AUC score - AUC baseline, hors échantillon",
+   "gain_moyen_par_groupe": 0.2182386009617131,
+   "composition_groupes_preservee": true,
+   "portee": "conditionnel à la composition de chaque groupe ; ne prouve ni régime ni causalité"
+  },
+  "limites": "gain descriptif hors échantillon sous découpage et baseline déclarés ; indépendance des blocs déclarée, non prouvée par le code",
+  "source": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/apport_amplitude/evaluation.csv",
+  "provenance": "fichier fourni par l'appelant ; rôles des colonnes, baseline, découpage et groupe déclarés par l'appelant ; aucune donnée embarquée",
+  "qualification_gouvernance": {
+   "version": "2.12.0-universel-propre-gardes-transversal",
+   "lieu_logique": "avant C1-C5, apres la donnee",
+   "qualifie": true,
+   "raisons": [],
+   "avertissements": [],
+   "checks": [
+    {
+     "contrat": "support",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "n": 339,
+      "n_finis": 339,
+      "colonne": "score_B",
+      "n_finis_toutes_colonnes": 1695,
+      "n_cellules": 1695,
+      "colonnes_non_finies": [],
+      "constant": false,
+      "resolution": {
+       "span": 18.44416378533106,
+       "resolution_declared": null,
+       "numerical_ulps": 32.0,
+       "representation_floor": 5.684341886080802e-14,
+       "effective_floor": 5.684341886080802e-14,
+       "unresolved": false,
+       "resolution_source": "representation_only"
+      },
+      "resolution_statut": "resolved_or_constant"
+     }
+    },
+    {
+     "contrat": "integrite_source",
+     "ok": true,
+     "bloquant": false,
+     "detail": {
+      "verified": true,
+      "expected": "42c0570e254a790a1a9a5f2432e0de92dac8b8adf9b4f089b257b855df67ba15",
+      "canonical_sha256": "42c0570e254a790a1a9a5f2432e0de92dac8b8adf9b4f089b257b855df67ba15",
+      "canonicalization": "only SCEAU_SHA256 digits zeroed",
+      "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+     }
+    },
+    {
+     "contrat": "contrat_nul",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "family": "private_qualification",
+      "n_requested": 199,
+      "seed": 20261229,
+      "alpha": 0.05,
+      "exchangeability": "undeclared",
+      "null_kinds": [
+       "permutation_etiquettes_intra_groupe"
+      ],
+      "exchangeability_empirically_verified": false,
+      "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+      "p_resolution": 0.005
+     }
+    },
+    {
+     "contrat": "temps_unites",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "order": "undeclared",
+      "dt": null,
+      "clock_provenance": null,
+      "clock_verified": false,
+      "physical_qualification": "NOT_ESTABLISHED"
+     }
+    },
+    {
+     "contrat": "selection_prospective",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "scope": "RETROSPECTIVE_FULL_INPUT",
+      "start_index": 0,
+      "end_index_exclusive": 339,
+      "n_selected_slots": 339,
+      "suffix_numeric_conversion": "NOT_APPLICABLE",
+      "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+      "causal_qualification": "NOT_ESTABLISHED",
+      "physical_qualification": "NOT_ESTABLISHED"
+     }
+    },
+    {
+     "contrat": "fenetre_theiler",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+      "samples": null
+     }
+    },
+    {
+     "contrat": "support_D2",
+     "ok": true,
+     "bloquant": false,
+     "detail": {
+      "status": "AVAILABLE_DESCRIPTIVE",
+      "value": null,
+      "pairs_eligible_directed": 113232
+     }
+    }
+   ],
+   "anciens_contrats_dormants": [
+    "--s55-axis",
+    "--s55-spectrum",
+    "--qualified-battery",
+    "--qualified-growth",
+    "--s57-multiflux",
+    "--prospective"
+   ],
+   "aucun_verdict_regime": true
+  },
+  "version_moteur": null,
+  "version": "2.12.0-universel-propre-gardes-transversal",
+  "version_monolithe": "2.12.0-universel-propre-gardes-transversal",
+  "monolithe_sha256": "fb90a3ecbf41d1dde6a56d255700eb3637d641ed1db569967535d20e64908ffd",
+  "schema_id": "tlog-clean-evaluation-gardee-v1",
+  "schema_classes": {
+   "evaluation_gardee": "baseline simple declaree obligatoire, gain hors echantillon score jamais seul, qualification groupe avant mesure, nul intra-groupe ou abstention, jamais verdict"
+  },
+  "calibrations_provenance": {
+   "seuil_bruit_aiguillage": {
+    "valeur": 0.04206727548990689,
+    "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+    "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+   },
+   "anti_bord": {
+    "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+    "provenance": "choix gele 2026-12-27, non calibre population",
+    "domaine_validite": "garde descriptive, pas un seuil physique"
+   },
+   "cassure_lag1": {
+    "valeur": 0.2,
+    "provenance": "dev7 cassure deux etages",
+    "domaine_validite": "residus de cassure, pas universel"
+   },
+   "traits_rang": {
+    "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+    "provenance": "dev15 transfert, choix sur transfert mesure",
+    "domaine_validite": "domaines dev15 ; rang, pas alarme"
+   },
+   "garde_m": {
+    "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+    "provenance": "dev8/dev9 artefact reconstruction",
+    "domaine_validite": "estimateurs delay-embedding"
+   }
+  },
+  "contrat_route_effectif": {
+   "route": "--evaluation-gardee",
+   "schema_id": "tlog-clean-evaluation-gardee-v1",
+   "arguments_effectifs": {
+    "--input": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/apport_amplitude/evaluation.csv",
+    "--score": "score_B",
+    "--baseline": "log_rms",
+    "--label": "label",
+    "--groupe": "groupe",
+    "--bloc": "bloc",
+    "--gain-min": 0.03,
+    "--n-null": 999,
+    "--seed": 20261229,
+    "--output": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/apport_amplitude/evaluation_gardee.json",
+    "--order": "undeclared",
+    "--exchangeability": "undeclared"
+   },
+   "flags": [
+    "--enable-evaluation-gardee"
+   ],
+   "n_null_effectif_max_par_type": 999,
+   "types_nuls_effectifs": [
+    "permutation_etiquettes_intra_groupe"
+   ],
+   "ordre_declare": "undeclared",
+   "echangeabilite_declaree": "undeclared",
+   "allow_abbrev": false,
+   "colonne_effective": "score_B"
+  }
+ }
+}

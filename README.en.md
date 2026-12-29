@@ -4,7 +4,7 @@
 
 **Verdict first.** A domain-agnostic instrument for analysing series and streams, organised around classes C1–C8 of Zackary Drasse-Ménard's TLog theory. The software is verified as software (seal, self-tests, regeneration from modules, equivalences). **The science is not demonstrated as a law**: a universal reference 4, `T_log` as a universal law, a demonstrated physical regime and superior prediction remain **not demonstrated**. The instrument states this in its outputs (`verdict_regime = None`, `prediction = NON_DEMONTREE`) and refuses or abstains when declared conditions are missing.
 
-Current monolith: **2.12.0** (`2.12.0-universel-propre-gardes-transversal`), 16,553 lines, SHA-256 `fb90a3ecbf41d1dde6a56d255700eb3637d641ed1db569967535d20e64908ffd`, at `addendum-v2.12.0/monolith/TLog_Universel_Propre.py`. Root `code/` is the historical 2.10.0 from the initial deposit; do not confuse it with the current version. The unchanged C1–C8 theory accompanies each addendum.
+Current monolith: **2.13.0** (`2.13.0-universel-propre-apport-structure`), 17,005 lines, SHA-256 `5bf2c5033cc38e98f9c324c3fd3c585f808ca9c554a5ab958b524691fc9d7c56`, at `addendum-v2.13.0/monolith/TLog_Universel_Propre.py`. New in 2.13.0: opt-in route `--apport-structure --enable-apport-structure` (declared baseline required, structure residual learned on calibration, out-of-sample gain, group required), confirmed under a frozen protocol on PTB-XL (gain +0.0336 > 0.03, 1,031 held-out patients, narrowly — see addendum). Root `code/` is the historical 2.10.0 from the initial deposit; do not confuse it with the current version. The unchanged C1–C8 theory accompanies each addendum.
 
 ## Limitations — read first
 - **Not a diagnostic, not a medical device, not certified.** No clinical conclusion may be drawn from biological examples.
@@ -19,11 +19,11 @@ Requires Python 3.12, `numpy>=1.26`, `scipy>=1.11` (see `requirements.txt`). No 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --verify
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --capabilities
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --doctor
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --selftest
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --theory
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --verify
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --capabilities
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --doctor
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --selftest
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --theory
 ```
 Expected outputs, troubleshooting and a minimal CSV example: [docs/REPRODUCTION.md](docs/REPRODUCTION.md) and [examples/README.md](examples/README.md). If output differs, first compare version, SHA-256 and Python/numpy/scipy (`--doctor`), then open an issue with those four items — never with sensitive data.
 
@@ -42,6 +42,7 @@ Expected outputs, troubleshooting and a minimal CSV example: [docs/REPRODUCTION.
 | v2.11.4 | Bio rotation + external cohort | Not held, no clinical claim |
 | v2.12.0 | Three transversal guards + real + audit | Guards held; real gain not held; audit 18/18 |
 | v2.12.1 | Hard real data, structure transversal, consolidation | Hard real RAVDESS gain −0.135 not held; structure transversal EEGMMIDB gain −0.009 not held; external-reader consolidation |
+| v2.13.0 | Three gates + PTB-XL confirmation + opt-in apport-structure route | EmoDB gain +0.221 (4 held-out actors); lateralization +0.065; synthetic weak-amplitude held (too easy); PTB-XL gain +0.0336 > 0.03 held narrowly, 1,031 held-out patients, no clinical claim |
 
 Each addendum contains README, PROVENANCE, reports, frozen protocols, runners, results/checkpoints and `MANIFEST_SHA256.txt` where applicable. GitHub Releases carry the complete zip and its SHA-256.
 
