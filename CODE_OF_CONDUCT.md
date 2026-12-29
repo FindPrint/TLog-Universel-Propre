@@ -1,0 +1,2 @@
+# Code of Conduct / Code de conduite
+Participer = rester respectueux, factuel et centré sur les preuves. Harcèlement, discrimination, divulgation de données personnelles et attaques personnelles sont interdits. Désaccord scientifique vigoureux bienvenu s'il vise les méthodes, les chiffres et les interprétations — pas les personnes. Le mainteneur peut masquer, fermer ou bloquer en cas de violation. Signalement : ouvrir une issue sans données sensibles, ou contacter le mainteneur via GitHub.

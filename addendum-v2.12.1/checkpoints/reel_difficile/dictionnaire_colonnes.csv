@@ -1,0 +1,19 @@
+colonne,definition
+bloc,0 calibration acteurs 01-16 ; 1 reserve acteurs 17-24
+groupe,acteur RAVDESS 1-24 (groupe disjoint par bloc)
+label,1 emotions actees 05 angry + 06 fearful ; 0 emotions 02 calm + 04 sad
+emotion,code emotion du jeu (02/04/05/06 gardes)
+intensite,"code intensite du jeu (01 normal, 02 strong)"
+enonce,code enonce du jeu (01/02)
+repetition,code repetition du jeu (01/02)
+fichier,nom .wav source dans le zip (non republie)
+sr,frequence d'echantillonnage Hz lue dans le .wav
+duree_s,duree du fichier en secondes
+score,"moyenne des z diriges des 6 traits de forme, directions/moyennes/ecarts-types calibration seulement"
+log_rms,baseline declaree : log RMS amplitude globale
+log_spectral_centroid,"forme, signal normalise RMS=1, log centroide spectral f>=20 Hz Hann"
+spectral_entropy,"forme, entropie spectrale normalisee f>=20 Hz"
+band_ratio_voice,"forme, puissance 300-3400 / 20-12000 Hz"
+hjorth_mobility,"forme, sqrt(var(diff y)/var y), y normalise"
+zero_cross_rate,"forme, fraction changements de signe y-mean"
+log_mean_abs_diff,"forme, log mean|diff y|, y normalise"

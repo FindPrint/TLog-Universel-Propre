@@ -1,38 +1,55 @@
-# TLog — clean universal instrument (workshop, 27–28 December 2026)
+# TLog — clean universal instrument
 
-**Verdict first.** This prepared repository holds a domain-agnostic
-analysis instrument for series and fluxes that refuses cleanly when
-conditions are not met. The software is proven as software (self-tests,
-equivalences, regeneration). The science — a universal reference 4,
-`T_log` as a law, a demonstrated regime, prediction — remains
-**not demonstrated**, and the instrument says so in its own outputs
-(`verdict_regime = None`, `prediction = NON_DEMONTREE`).
+[Français](README.md) · [Limitations](#limitations--read-first) · [Quick start](#quick-start-clean-copy) · [Addenda map](#addenda-map) · [Reproduce](docs/REPRODUCTION.md) · [Provenance](PROVENANCE.md) · [Cite](CITATION.cff)
 
-## Read in order
-1. `BILAN_COMPLET.md` (French) — one simple page, then full detail:
-   demonstrated / failed / open.
-2. `PROVENANCE.md` — sources, row nature, licences, what is missing.
-3. `docs/REPRODUCTION.md` — clean-copy start, numbered tests.
-4. `rapports/` — 67 campaign reports (failures included, same level).
-5. `protocoles/` — protocols frozen before results.
-6. `resultats/` — aggregated results and per-campaign manifests.
-7. `figures/` — micro / meso / macro figures (human reading, not proof).
+**Verdict first.** A domain-agnostic instrument for analysing series and streams, organised around classes C1–C8 of Zackary Drasse-Ménard's TLog theory. The software is verified as software (seal, self-tests, regeneration from modules, equivalences). **The science is not demonstrated as a law**: a universal reference 4, `T_log` as a universal law, a demonstrated physical regime and superior prediction remain **not demonstrated**. The instrument states this in its outputs (`verdict_regime = None`, `prediction = NON_DEMONTREE`) and refuses or abstains when declared conditions are missing.
 
-## Quick start
+Current monolith: **2.12.0** (`2.12.0-universel-propre-gardes-transversal`), 16,553 lines, SHA-256 `fb90a3ecbf41d1dde6a56d255700eb3637d641ed1db569967535d20e64908ffd`, at `addendum-v2.12.0/monolith/TLog_Universel_Propre.py`. Root `code/` is the historical 2.10.0 from the initial deposit; do not confuse it with the current version. The unchanged C1–C8 theory accompanies each addendum.
+
+## Limitations — read first
+- **Not a diagnostic, not a medical device, not certified.** No clinical conclusion may be drawn from biological examples.
+- **Not a proof of TLog.** A SHA-256 proves byte integrity, not scientific correctness. A self-test proves a software contract, not a physical law.
+- **Universal = same procedure everywhere**, not same reference everywhere: declare conditions when known, calibrate out-of-sample when not, refuse otherwise. No domain is hard-coded; no reference 4 is fixed.
+- **Analysis, not prediction.** Thresholds are zones with possible definition bias, never precise points without an instability zone.
+- **Third-party data are not relicensed.** MIT covers this repository's code and original texts. Cited datasets keep their own licences (see [PROVENANCE.md](PROVENANCE.md)); some raw files are excluded and only hashed/named.
+- Negative results are kept at the same level as positive ones. A failure falsifies the precise reading tested, not automatically the whole theory — and a local success does not demonstrate it.
+
+## Quick start (clean copy)
+Requires Python 3.12, `numpy>=1.26`, `scipy>=1.11` (see `requirements.txt`). No network, account or personal data needed for these commands.
 ```bash
-python3 code/TLog_Universel_Propre.py --verify
-python3 code/TLog_Universel_Propre.py --capabilities
-python3 code/TLog_Universel_Propre.py --selftest   # ~90 s, expect 23/23
-python3 code/TLog_Universel_Propre.py --theory
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --verify
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --capabilities
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --doctor
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --selftest
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --theory
 ```
-Dependencies: Python 3.12, numpy, scipy (`requirements.txt`).
-Version `2.10.0-universel-propre-multi-references`, 15,743 lines,
-SHA-256 `9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2`.
+Expected outputs, troubleshooting and a minimal CSV example: [docs/REPRODUCTION.md](docs/REPRODUCTION.md) and [examples/README.md](examples/README.md). If output differs, first compare version, SHA-256 and Python/numpy/scipy (`--doctor`), then open an issue with those four items — never with sensitive data.
 
-Excluded on purpose: per-sample PDAC data and per-cohort outputs (no
-licence/consent review for public release), raw bulk checkpoints
-(Release zip only), restricted raw data (e.g. SILSO CC BY-NC) — sources
-and attributions are named in `PROVENANCE.md`, never relicensed as MIT.
+## How to read this repository (15 minutes)
+1. This page, limitations included. 2. [docs/GLOSSAIRE.md](docs/GLOSSAIRE.md) (French glossary; terms defined). 3. [BILAN_COMPLET.md](BILAN_COMPLET.md) (state at 28 Dec, historical). 4. The most recent addendum below. 5. [PROVENANCE.md](PROVENANCE.md) before reusing any data or number.
 
-Code and original texts: MIT (`LICENSE`).
-Author: Zackary Drasse-Ménard, ORCID 0009-0001-0166-6264 (`CITATION.cff`).
+## Addenda map
+| Version | Content | Honest verdict |
+|---|---|---|
+| v2.10.0 | Initial deposit, multi-references | Real data not demonstrated |
+| v2.10.1 | Derived streams, effective guard, dependence nulls | Not held as verdicts |
+| v2.11.0 | Descriptive rank direction, opt-in | Strong/clean systems only |
+| v2.11.1 | Linear map, separation, parametric null | Not held |
+| v2.11.2 | Observability, Bonn 14/16, bell, confrontation | Bonn named domain; rest not held |
+| v2.11.3 | Protocol v2.3, Lorenz ceiling | Cube4 held; Lorenz not |
+| v2.11.4 | Bio rotation + external cohort | Not held, no clinical claim |
+| v2.12.0 | Three transversal guards + real + audit | Guards held; real gain not held; audit 18/18 |
+| v2.12.1 | Hard real data, structure transversal, consolidation | Hard real RAVDESS gain −0.135 not held; structure transversal EEGMMIDB gain −0.009 not held; external-reader consolidation |
+
+Each addendum contains README, PROVENANCE, reports, frozen protocols, runners, results/checkpoints and `MANIFEST_SHA256.txt` where applicable. GitHub Releases carry the complete zip and its SHA-256.
+
+## Theory on one page
+C1 confinement · C2 saturation-roughness · C3 criticality-transition · C4 criticality-slowing · C5 dynamics-complexity · C6 chaos · C7 simple nulls · C8 IAAFT only (restricted to C5/C6, working definition not demonstrated at the frozen criterion). Metrological qualification before classes. Stream families: one vote, never averaged into a verdict. Axis/control/target/stream rotation: each column takes a turn as control, control never analysed in its own run, no imposed consensus — several thresholds may follow in a causal chain. `T_log(n,d)=(d−4)·ln(n)` is the historical form; under declared conditions or external calibration the reference is learned, never imposed at 4.
+
+## Contribute, critique, report
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md). Critique is welcome when it names file, version/SHA, command, obtained output and expected output. Never attach personal or identifiable medical data, secrets or keys.
+
+## Licence and citation
+Code and original texts: MIT ([LICENSE](LICENSE)). Third-party data: their own licences, see [PROVENANCE.md](PROVENANCE.md). Cite via [CITATION.cff](CITATION.cff) — Zackary Drasse-Ménard, ORCID [0009-0001-0166-6264](https://orcid.org/0009-0001-0166-6264).

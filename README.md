@@ -1,40 +1,55 @@
-# TLog — instrument universel propre (atelier 27–28 décembre 2026)
+# TLog — instrument universel propre
 
-**Verdict d'abord.** Ce dépôt préparé contient un instrument d'analyse de
-séries et de flux, agnostique au domaine, qui refuse proprement quand les
-conditions ne sont pas réunies. Le logiciel est prouvé comme logiciel
-(autotests, équivalences, régénération). La science — référence 4
-universelle, `T_log` comme loi, régime démontré, prédiction — reste
-**non démontrée**, et l'instrument l'écrit dans ses sorties
-(`verdict_regime = None`, `prediction = NON_DEMONTREE`).
+[English](README.en.md) · [Limites](#limites--à-lire-avant-tout) · [Démarrage](#démarrage-rapide-copie-propre) · [Carte des addenda](#carte-des-addenda) · [Reproduire](docs/REPRODUCTION.md) · [Provenance](PROVENANCE.md) · [Citer](CITATION.cff)
 
-## Lire dans l'ordre
-1. `BILAN_COMPLET.md` — page simple, puis détail démontré / échoué / ouvert.
-2. `PROVENANCE.md` — sources, nature des lignes, licences, ce qui manque.
-3. `docs/REPRODUCTION.md` — démarrer depuis une copie propre, tests chiffrés.
-4. `rapports/` — les 67 rapports de campagne (échecs inclus, même niveau).
-5. `protocoles/` — protocoles gelés avant résultats.
-6. `resultats/` — résultats agrégés et manifestes par campagne.
-7. `figures/` — figures micro / méso / macro (lecture humaine, pas preuve).
+**Verdict d'abord.** Instrument d'analyse de séries et de flux, agnostique au domaine, organisé autour des classes C1–C8 de la théorie TLog de Zackary Drasse-Ménard. Le logiciel est vérifié comme logiciel (sceau, autotests, régénération depuis modules, équivalences). **La science n'est pas démontrée comme loi** : référence 4 universelle, `T_log` comme loi universelle, régime physique démontré et prédiction supérieure restent **non démontrés**. L'instrument l'écrit dans ses sorties (`verdict_regime = None`, `prediction = NON_DEMONTREE`) et refuse ou s'abstient quand les conditions déclarées manquent.
 
-## Démarrage rapide
+Version courante du monolithe : **2.12.0** (`2.12.0-universel-propre-gardes-transversal`), 16 553 lignes, SHA-256 `fb90a3ecbf41d1dde6a56d255700eb3637d641ed1db569967535d20e64908ffd`, dans `addendum-v2.12.0/monolith/TLog_Universel_Propre.py`. Le code racine `code/` est la version historique 2.10.0 du dépôt initial ; ne pas le confondre avec la version courante. La théorie C1–C8 inchangée accompagne chaque addendum.
+
+## Limites — à lire avant tout
+- **Pas un diagnostic, pas un dispositif médical, pas certifié.** Aucune conclusion clinique ne doit être tirée des exemples biologiques.
+- **Pas une preuve de TLog.** Un SHA-256 prouve l'intégrité des octets, pas l'exactitude scientifique. Un autotest prouve un contrat logiciel, pas une loi physique.
+- **Universel = même procédure partout**, pas même référence partout : déclarer les conditions quand elles sont connues, calibrer hors échantillon quand elles ne le sont pas, refuser sinon. Aucun domaine n'est codé en dur ; aucune référence 4 n'est figée.
+- **Analyse, pas prédiction.** Les seuils sont des zones avec biais de définition possible, jamais des points précis sans zone d'instabilité.
+- **Données tierces non relicenciées.** Le MIT couvre le code et les textes originaux de ce dépôt. Les jeux de données cités gardent leurs licences (voir [PROVENANCE.md](PROVENANCE.md)) ; certains fichiers bruts sont exclus et seulement hachés/nommés.
+- Résultats négatifs conservés au même niveau que les positifs. Un échec falsifie la lecture précise testée, pas automatiquement toute la théorie — et un succès local ne la démontre pas.
+
+## Démarrage rapide (copie propre)
+Prérequis : Python 3.12, `numpy>=1.26`, `scipy>=1.11` (voir `requirements.txt`). Aucun réseau, aucun compte, aucune donnée personnelle requis pour ces commandes.
 ```bash
-python3 code/TLog_Universel_Propre.py --verify
-python3 code/TLog_Universel_Propre.py --capabilities
-python3 code/TLog_Universel_Propre.py --selftest   # ~90 s, 23/23 attendu
-python3 code/TLog_Universel_Propre.py --theory
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --verify
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --capabilities
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --doctor
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --selftest
+python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --theory
 ```
-Dépendances : Python 3.12, numpy, scipy (voir `requirements.txt`).
-Version : `2.10.0-universel-propre-multi-references`, 15 743 lignes,
-SHA-256 `9e542869e12cffccb1738cdef47ebfa7d44e98b766b3e7408474042709e465c2`.
+Sorties attendues, dépannage et exemple CSV minimal : [docs/REPRODUCTION.md](docs/REPRODUCTION.md) et [examples/README.md](examples/README.md). Si une sortie diffère, comparer d'abord version, SHA-256, Python/numpy/scipy (`--doctor`), puis ouvrir une issue avec ces quatre éléments — jamais avec des données sensibles.
 
-## Ce qui n'est pas dans ce dépôt, et pourquoi
-- Données PDAC par échantillon et sorties par cohorte : hors dépôt public
-  sans relecture licence/consentement (voir `PROVENANCE.md`).
-- Gros checkpoints bruts (runs, .npz) : Release zip seulement, exclusions
-  nommées dans `PROVENANCE.md`.
-- Données réelles brutes sous licence restrictive (ex. SILSO CC BY-NC) :
-  sources et attributions nommées, pas relicenciées MIT.
+## Comment lire ce dépôt (15 minutes)
+1. Cette page, limites incluses. 2. [docs/GLOSSAIRE.md](docs/GLOSSAIRE.md) pour les termes. 3. [BILAN_COMPLET.md](BILAN_COMPLET.md) (état au 28 déc., historique). 4. L'addendum le plus récent ci-dessous. 5. [PROVENANCE.md](PROVENANCE.md) avant de réutiliser une donnée ou un chiffre.
 
-Licence du code et des textes originaux : MIT (`LICENSE`).
-Auteur : Zackary Drasse-Ménard, ORCID 0009-0001-0166-6264 (`CITATION.cff`).
+## Carte des addenda
+| Version | Contenu | Verdict honnête |
+|---|---|---|
+| v2.10.0 | Dépôt initial, multi-références | Réel non démontré |
+| v2.10.1 | Flux dérivés, garde effectif, nuls dépendance | Non tenus comme verdicts |
+| v2.11.0 | Direction rang descriptive opt-in | Forte/propre seulement |
+| v2.11.1 | Carte linéaire, séparation, nul paramétrique | Non tenus |
+| v2.11.2 | Observabilité, Bonn 14/16, bell, confrontation | Bonn domaine nommé ; reste non tenu |
+| v2.11.3 | Protocole v2.3, Lorenz plafond | Cube4 tenu ; Lorenz non |
+| v2.11.4 | Bio rotation + cohorte externe | Non tenus, aucune clinique |
+| v2.12.0 | Trois gardes transversal + réel + audit | Gardes tenues ; gain réel non tenu ; audit 18/18 |
+| v2.12.1 | Réel difficile, transversal structure, consolidation | Réel difficile RAVDESS gain −0,135 non tenu ; transversal structure EEGMMIDB gain −0,009 non tenu ; consolidation lecteur externe |
+
+Chaque addendum contient README, PROVENANCE, rapports, protocoles gelés, runners, résultats/checkpoints et `MANIFEST_SHA256.txt` quand applicable. Les Releases GitHub portent le zip complet et son SHA-256.
+
+## Théorie en une page
+C1 confinement · C2 saturation-rugosité · C3 criticité-transition · C4 criticité-ralentissement · C5 dynamique-complexité · C6 chaos · C7 nulls simples · C8 IAAFT seul (restreint C5/C6, définition de travail non démontrée au critère gelé). Qualification métrologique avant les classes. Familles de flux : un vote, jamais moyennées en verdict. Rotation axe/contrôle/cible/flux : chaque colonne contrôle à tour de rôle, contrôle jamais analysé dans son run, aucun consensus imposé — plusieurs seuils peuvent se succéder en chaîne causale. `T_log(n,d)=(d−4)·ln(n)` est la forme historique ; sous conditions déclarées ou calibration externe, la référence est apprise, jamais imposée à 4.
+
+## Contribuer, critiquer, signaler
+Voir [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md). Critique bienvenue si elle nomme fichier, version/SHA, commande, sortie obtenue et sortie attendue. Ne joignez jamais données personnelles, médicales identifiables, secrets ou clés.
+
+## Licence et citation
+Code et textes originaux : MIT ([LICENSE](LICENSE)). Données tierces : licences propres, voir [PROVENANCE.md](PROVENANCE.md). Citer via [CITATION.cff](CITATION.cff) — Zackary Drasse-Ménard, ORCID [0009-0001-0166-6264](https://orcid.org/0009-0001-0166-6264).
