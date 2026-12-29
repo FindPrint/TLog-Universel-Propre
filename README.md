@@ -4,7 +4,7 @@
 
 **Verdict d'abord.** Instrument d'analyse de séries et de flux, agnostique au domaine, organisé autour des classes C1–C8 de la théorie TLog de Zackary Drasse-Ménard. Le logiciel est vérifié comme logiciel (sceau, autotests, régénération depuis modules, équivalences). **La science n'est pas démontrée comme loi** : référence 4 universelle, `T_log` comme loi universelle, régime physique démontré et prédiction supérieure restent **non démontrés**. L'instrument l'écrit dans ses sorties (`verdict_regime = None`, `prediction = NON_DEMONTREE`) et refuse ou s'abstient quand les conditions déclarées manquent.
 
-Version courante du monolithe : **2.12.0** (`2.12.0-universel-propre-gardes-transversal`), 16 553 lignes, SHA-256 `fb90a3ecbf41d1dde6a56d255700eb3637d641ed1db569967535d20e64908ffd`, dans `addendum-v2.12.0/monolith/TLog_Universel_Propre.py`. Le code racine `code/` est la version historique 2.10.0 du dépôt initial ; ne pas le confondre avec la version courante. La théorie C1–C8 inchangée accompagne chaque addendum.
+Version courante du monolithe : **2.13.0** (`2.13.0-universel-propre-apport-structure`), 17 005 lignes, SHA-256 `5bf2c5033cc38e98f9c324c3fd3c585f808ca9c554a5ab958b524691fc9d7c56`, dans `addendum-v2.13.0/monolith/TLog_Universel_Propre.py`. Nouveauté 2.13.0 : route opt-in `--apport-structure --enable-apport-structure` (baseline déclarée obligatoire, résidu de structure appris en calibration, gain hors échantillon, groupe obligatoire), confirmée sous protocole gelé sur PTB-XL (gain +0,0336 > 0,03, 1 031 patients réservés, de justesse — voir addendum). Le code racine `code/` est la version historique 2.10.0 du dépôt initial ; ne pas le confondre avec la version courante. La théorie C1–C8 inchangée accompagne chaque addendum.
 
 ## Limites — à lire avant tout
 - **Pas un diagnostic, pas un dispositif médical, pas certifié.** Aucune conclusion clinique ne doit être tirée des exemples biologiques.
@@ -19,11 +19,11 @@ Prérequis : Python 3.12, `numpy>=1.26`, `scipy>=1.11` (voir `requirements.txt`)
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --verify
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --capabilities
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --doctor
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --selftest
-python3 addendum-v2.12.0/monolith/TLog_Universel_Propre.py --theory
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --verify
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --capabilities
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --doctor
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --selftest
+python3 addendum-v2.13.0/monolith/TLog_Universel_Propre.py --theory
 ```
 Sorties attendues, dépannage et exemple CSV minimal : [docs/REPRODUCTION.md](docs/REPRODUCTION.md) et [examples/README.md](examples/README.md). Si une sortie diffère, comparer d'abord version, SHA-256, Python/numpy/scipy (`--doctor`), puis ouvrir une issue avec ces quatre éléments — jamais avec des données sensibles.
 
@@ -42,6 +42,7 @@ Sorties attendues, dépannage et exemple CSV minimal : [docs/REPRODUCTION.md](do
 | v2.11.4 | Bio rotation + cohorte externe | Non tenus, aucune clinique |
 | v2.12.0 | Trois gardes transversal + réel + audit | Gardes tenues ; gain réel non tenu ; audit 18/18 |
 | v2.12.1 | Réel difficile, transversal structure, consolidation | Réel difficile RAVDESS gain −0,135 non tenu ; transversal structure EEGMMIDB gain −0,009 non tenu ; consolidation lecteur externe |
+| v2.13.0 | Trois portes + confirmation PTB-XL + route apport-structure opt-in | EmoDB gain +0,221 (4 acteurs réservés) ; latéralisation +0,065 ; amplitude faible synthétique tenue (trop facile) ; PTB-XL gain +0,0336 > 0,03 tenu de justesse, 1 031 patients réservés, aucune clinique |
 
 Chaque addendum contient README, PROVENANCE, rapports, protocoles gelés, runners, résultats/checkpoints et `MANIFEST_SHA256.txt` quand applicable. Les Releases GitHub portent le zip complet et son SHA-256.
 

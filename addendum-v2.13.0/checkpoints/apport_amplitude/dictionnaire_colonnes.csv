@@ -1,0 +1,25 @@
+colonne,definition
+bloc,"0 calibration acteurs 03,08,09,10,11,12 ; 1 reserve acteurs 13,14,15,16 (disjoints)"
+groupe,acteur EmoDB (groupe disjoint par bloc)
+label,1 emotions actees W colere + A peur ; 0 L ennui + T tristesse
+emotion,lettre emotion du jeu (W/A/L/T gardes)
+texte,code texte lu du jeu (lettre + 2 chiffres)
+version,lettre de version du jeu
+fichier,nom .wav source dans le zip (non republie)
+sr,frequence d'echantillonnage Hz lue dans le .wav
+duree_s,duree du fichier en secondes
+sha256_wav,SHA-256 du .wav source (brut non conserve)
+score_structure,"moyenne des z diriges des 6 traits de forme, calibration seulement"
+residu,score_structure residualise lineairement sur log_rms en calibration (OLS a + b*log_rms)
+z_baseline,(log_rms - moyenne cal)/ecart-type cal ddof=0
+z_residu,(residu - moyenne cal)/ecart-type cal ddof=0
+score_A,"logit modele A logistique baseline seule, L2 lambda=1, calibration seulement"
+score_B,"logit modele B logistique [z_baseline, z_residu], L2 lambda=1, calibration seulement"
+score_C,"logit modele C secondaire [z_baseline + 6 z traits], L2 lambda=1, calibration seulement"
+log_rms,baseline declaree : log RMS amplitude globale
+log_spectral_centroid,"forme, signal normalise RMS=1, log centroide spectral f>=20 Hz Hann"
+spectral_entropy,"forme, entropie spectrale normalisee f>=20 Hz"
+band_ratio_voice,"forme, puissance 300-3400 / 20-12000 Hz (Nyquist si sr=16000)"
+hjorth_mobility,"forme, sqrt(var(diff y)/var y), y normalise"
+zero_cross_rate,"forme, fraction changements de signe y-mean"
+log_mean_abs_diff,"forme, log mean|diff y|, y normalise"
