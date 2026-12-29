@@ -1,0 +1,15 @@
+# Glossaire / Glossary
+- **Axe / axis** : colonne le long de laquelle on ordonne les lignes (temps, température, rang déclaré…). Déclaré, jamais deviné.
+- **Contrôle / control** : colonne-axe d'un run ; jamais analysée comme flux dans ce même run.
+- **Flux / stream** : colonne mesurée analysée le long de l'axe. **Famille** : flux dérivés d'une même source ; un vote par famille.
+- **Rotation** : chaque colonne devient contrôle à tour de rôle ; aucun consensus imposé.
+- **Lien / cassure / régime** : trois verdicts séparés — association le long de l'axe ; marche/pente au-delà d'une tendance lisse ; régime physique, toujours non démontré ici.
+- **Nul / null (C7, C8)** : modèle témoin qui casse la structure testée en gardant le reste ; C8 = IAAFT seul. Rejeter un nul ≠ prouver un régime ni une cause.
+- **Anti-bord** : seuil trop près du bord ou groupe trop petit → masqué, `BORD_NON_EVALUABLE`, jamais primaire.
+- **Baseline** : lecteur simple déclaré (ex. amplitude) rapporté côte à côte ; le gain hors échantillon décide, jamais le score seul.
+- **Groupe / group** : unité d'indépendance déclarée (sujet, site…) ; fuite entre calibration et réservé refusée.
+- **Protocole gelé** : critères écrits et hachés avant les résultats ; tout écart est un erratum nommé.
+- **Réservé / held-out** : données jamais vues en calibration, utilisées une fois pour juger.
+- **AUC** : probabilité qu'un positif tiré au hasard score au-dessus d'un négatif ; 0,5 = hasard, 1 = séparation parfaite sur cet échantillon.
+- **d, d_ref, T_log** : dimension estimée, référence apprise ou déclarée, forme historique `(d−4)·ln(n)` ; 4 n'est jamais imposé.
+- **Provenance** : source, auteur, date, dépôt/URL/DOI, licence, nature des lignes, production de chaque valeur, hachages, ce qui manque.
