@@ -1,0 +1,39 @@
+fichier,colonne,definition
+evenements_externes.csv,subject,identifiant sujet Siena (PNxx)
+evenements_externes.csv,rang_liste,rang de la crise dans Seizures-list-PNxx.txt (ordre officiel)
+evenements_externes.csv,file_liste,nom de fichier tel qu écrit dans la liste officielle
+evenements_externes.csv,reg_start_s,heure de début d enregistrement en secondes depuis minuit (liste officielle)
+evenements_externes.csv,reg_dur_s,"durée d enregistrement déduite des heures de la liste, modulo 24 h"
+evenements_externes.csv,onset_s,début de crise en secondes depuis le début du fichier
+evenements_externes.csv,end_s,fin de crise en secondes depuis le début du fichier
+evenements_externes.csv,duration_s,"durée de crise en secondes (fin-début, modulo 24 h)"
+evenements_externes.csv,file,fichier EDF réel dans RECORDS après correspondance technique des typos de la liste
+evenements_externes.csv,note_fichier,correspondance technique appliquée si le nom de la liste diffère de RECORDS
+evenements_externes.csv,eligible,"éligible selon le protocole gelé (onset>=600 s, durée 20-3600 s, fin dans l enregistrement, fichier trouvé)"
+evenements_externes.csv,raison_ineligibilite,raison technique si non éligible
+evenements_externes.csv,selected,"premier événement éligible du sujet, sélectionné avant scores"
+evenements_externes.csv,canaux_officiels_eeg,"canaux EEG de la liste officielle (numéro:étiquette), EKG exclus"
+fenetres_externes.csv,subject,identifiant sujet Siena
+fenetres_externes.csv,file,fichier EDF source du segment
+fenetres_externes.csv,rang_liste,rang de la crise sélectionnée dans la liste officielle
+fenetres_externes.csv,onset_s,onset en secondes depuis le début du fichier
+fenetres_externes.csv,duration_s,durée de crise annotée en secondes
+fenetres_externes.csv,rel_start_s,début de fenêtre 10 s relatif à l onset
+fenetres_externes.csv,rel_end_s,fin de fenêtre relatif à l onset
+fenetres_externes.csv,phase,"far_pre [-600,-120) débuts -600..-130; peri_pre [-120,0); event débuts 0..durée exclue"
+fenetres_externes.csv,label_event,"1 si phase event, 0 sinon (primaire: event vs far_pre)"
+fenetres_externes.csv,log_rms,"log(médiane canaux RMS en uV + 1e-9), après décimation 512->256 Hz"
+fenetres_externes.csv,log_line_length,log(médiane canaux mean|diff| + 1e-9)
+fenetres_externes.csv,spectral_entropy,"entropie spectrale normalisée, PSD moyenne des canaux, 0.5-45 Hz"
+fenetres_externes.csv,band_ratio,"puissance 4-30 Hz / puissance 0.5-45 Hz, PSD moyenne des canaux"
+fenetres_externes.csv,hjorth_mobility,médiane canaux std(diff)/std
+fenetres_externes.csv,zero_cross_rate,médiane canaux fraction de changements de signe
+fenetres_externes.csv,n_channels,nombre de canaux EEG officiels gardés
+fenetres_externes.csv,score_fige,"score logistique CHB-MIT figé (coefficients protocole gelé), aucun réglage externe"
+fenetres_externes.csv,pred_seuil_fige,1 si score_fige >= seuil Youden calibration 0.15761421083525284
+telechargements.csv,subject/file/kind,"sujet, fichier EDF, type de plage (en-tête, chunk de segment, segment assemblé)"
+telechargements.csv,url,URL PhysioNet exacte de la plage
+telechargements.csv,range_start/range_end,plage d octets HTTP Range inclusive dans le fichier EDF
+telechargements.csv,bytes/http_code,octets reçus et code HTTP
+telechargements.csv,sha256,SHA-256 des octets reçus pour cette plage
+telechargements.csv,tentatives,"tentatives HTTP, ou nombre de chunks pour la ligne segment assemblé"
