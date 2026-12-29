@@ -1,0 +1,412 @@
+{
+ "protocole_sha256": "6685cda9f2840c29da0736c82e03afc05e94059a9a0a2d9742638df0bed9c5cd",
+ "branche": "bnci2014_001",
+ "motif_repli": null,
+ "autre_jeu": true,
+ "calibration": "EEGMMIDB S001-S012 bloc 0 transversal_structure/fenetres.csv (echelle z + directions secondaire + bloc 0)",
+ "calibration_sha256": "d0abb51cc33a6177906d0e34c9a306eeaec743d7367b169fc18d86843b60f544",
+ "n_cal": 540,
+ "n_res": 2592,
+ "n_cal_droit": 266,
+ "n_res_droit": 1296,
+ "sujets_reserves": [
+  "A01",
+  "A02",
+  "A03",
+  "A04",
+  "A05",
+  "A06",
+  "A07",
+  "A08",
+  "A09"
+ ],
+ "exclusions": [],
+ "n_exclusions": 0,
+ "compteurs": {
+  "runs_sans_essai": 52,
+  "essais_classes_pieds_langue_exclus": 2592,
+  "essais_gardes_flag_artefact": 246,
+  "canaux_depuis_fichier": 0,
+  "canaux_ordre_declare_moabb": 108,
+  "ordre_canaux_ecart_declare": 0
+ },
+ "echelle_z_moyennes": {
+  "D_spectral_entropy": 0.0008378608489534672,
+  "D_band_ratio": -0.009917712723473146,
+  "D_hjorth_mobility": 0.00746022161181964,
+  "D_zero_cross_rate": 0.0034833371994123564
+ },
+ "echelle_z_ecarts_types": {
+  "D_spectral_entropy": 0.03548839870021502,
+  "D_band_ratio": 0.08045267515155659,
+  "D_hjorth_mobility": 0.05229465004141046,
+  "D_zero_cross_rate": 0.026496070126385638
+ },
+ "note_z": "AUC invariante a la transformation z monotone croissante (sd>0)",
+ "directions_secondaire": {
+  "D_band_ratio": 1,
+  "D_spectral_entropy": -1,
+  "D_hjorth_mobility": -1,
+  "D_zero_cross_rate": -1
+ },
+ "direction_primaire": "+ physiologique gelee (jamais apprise)",
+ "auc_calibration": {
+  "primaire": 0.5427940288677899,
+  "secondaire": 0.5746940343559629,
+  "baseline": 0.5007546237857418
+ },
+ "auc_reserve": {
+  "primaire": 0.5604536989407103,
+  "secondaire": 0.5423573007163542,
+  "baseline": 0.5211441186556928
+ },
+ "gain_primaire_reserve": 0.03930958028501752,
+ "gain_secondaire_reserve": 0.021213182060661473,
+ "auc_primaire_moins_0_5": 0.06045369894071029,
+ "porte_gain_superieur_0_03": true,
+ "medianes_par_sujet_reserve": {
+  "primaire": 0.5256558641975309,
+  "secondaire": 0.5243055555555556,
+  "baseline": 0.5442226080246914
+ },
+ "n_sujets_primaire_superieur_baseline": 4,
+ "n_sujets_primaire_auc_au_moins_0_60": 1,
+ "n_sujets_primaire_auc_sous_0_50": 3,
+ "evaluation_rc": 0,
+ "evaluation": {
+  "mode": "evaluation_gardee_opt_in",
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "conclusion_clinique": null,
+  "lecture": "évaluation descriptive gardée, jamais verdict régime ni diagnostic",
+  "input_sha256": "97b51f648aec045793d6a242d9a45666e06a1dd2874537f8ed394a4896d80d85",
+  "lien_theorie": "C7 nulls qualifie la lecture transversale ; qualification avant classes ; aucun lien démontré référence 4 ni T_log loi",
+  "statut": "GAIN_HORS_ECHANTILLON_TENU",
+  "qualification_transversale": {
+   "avant_mesure": true,
+   "n_calibration": 540,
+   "n_hors_echantillon": 2592,
+   "positifs_calibration": 266,
+   "positifs_hors_echantillon": 1296,
+   "groupe_declare": "groupe",
+   "baseline_declaree": "log_rms",
+   "n_groupes_calibration": 12,
+   "n_groupes_hors_echantillon": 9,
+   "groupes_a_cheval": [],
+   "groupes_hors_echantillon_deux_classes": 9
+  },
+  "colonnes": {
+   "score": "score_primaire",
+   "baseline": "log_rms",
+   "label": "label",
+   "bloc": "bloc",
+   "groupe": "groupe"
+  },
+  "directions_apprises_calibration": {
+   "score": 1,
+   "baseline": 1,
+   "auc_calibration_score": 0.5427940288677899,
+   "auc_calibration_baseline": 0.5007546237857418
+  },
+  "hors_echantillon": {
+   "auc_score": 0.5604536989407103,
+   "auc_baseline": 0.5211441186556928,
+   "gain_auc": 0.03930958028501752,
+   "gain_min_declare": 0.03,
+   "gain_min_provenance": "seuil déclaré par l'appelant, convention d'évaluation, pas constante physique",
+   "score_jamais_seul": true
+  },
+  "nul_transversal": {
+   "type": "permutation_etiquettes_intra_groupe",
+   "n_null": 199,
+   "p_gain_par_groupe": 0.33,
+   "statut": "NUL_INTRA_GROUPE_CALCULE",
+   "statistique": "moyenne par groupe de AUC score - AUC baseline, hors échantillon",
+   "gain_moyen_par_groupe": 0.006038880315500699,
+   "composition_groupes_preservee": true,
+   "portee": "conditionnel à la composition de chaque groupe ; ne prouve ni régime ni causalité"
+  },
+  "limites": "gain descriptif hors échantillon sous découpage et baseline déclarés ; indépendance des blocs déclarée, non prouvée par le code",
+  "source": "evaluation.csv",
+  "provenance": "fichier fourni par l'appelant ; rôles des colonnes, baseline, découpage et groupe déclarés par l'appelant ; aucune donnée embarquée",
+  "qualification_gouvernance": {
+   "version": "2.13.0-universel-propre-apport-structure",
+   "lieu_logique": "avant C1-C5, apres la donnee",
+   "qualifie": true,
+   "raisons": [],
+   "avertissements": [],
+   "checks": [
+    {
+     "contrat": "support",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "n": 3132,
+      "n_finis": 3132,
+      "colonne": "score_primaire",
+      "n_finis_toutes_colonnes": 15660,
+      "n_cellules": 15660,
+      "colonnes_non_finies": [],
+      "constant": false,
+      "resolution": {
+       "span": 10.817081528662882,
+       "resolution_declared": null,
+       "numerical_ulps": 32.0,
+       "representation_floor": 2.842170943040401e-14,
+       "effective_floor": 2.842170943040401e-14,
+       "unresolved": false,
+       "resolution_source": "representation_only"
+      },
+      "resolution_statut": "resolved_or_constant"
+     }
+    },
+    {
+     "contrat": "integrite_source",
+     "ok": true,
+     "bloquant": false,
+     "detail": {
+      "verified": true,
+      "expected": "01b2eef9a67c06bd4d72b99ca4f8a1942297309010ff8d8658a00443fc8602f6",
+      "canonical_sha256": "01b2eef9a67c06bd4d72b99ca4f8a1942297309010ff8d8658a00443fc8602f6",
+      "canonicalization": "only SCEAU_SHA256 digits zeroed",
+      "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+     }
+    },
+    {
+     "contrat": "contrat_nul",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "family": "private_qualification",
+      "n_requested": 199,
+      "seed": 20261229,
+      "alpha": 0.05,
+      "exchangeability": "undeclared",
+      "null_kinds": [
+       "permutation_etiquettes_intra_groupe"
+      ],
+      "exchangeability_empirically_verified": false,
+      "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+      "p_resolution": 0.005
+     }
+    },
+    {
+     "contrat": "temps_unites",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "order": "undeclared",
+      "dt": null,
+      "clock_provenance": null,
+      "clock_verified": false,
+      "physical_qualification": "NOT_ESTABLISHED"
+     }
+    },
+    {
+     "contrat": "selection_prospective",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "scope": "RETROSPECTIVE_FULL_INPUT",
+      "start_index": 0,
+      "end_index_exclusive": 3132,
+      "n_selected_slots": 3132,
+      "suffix_numeric_conversion": "NOT_APPLICABLE",
+      "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+      "causal_qualification": "NOT_ESTABLISHED",
+      "physical_qualification": "NOT_ESTABLISHED"
+     }
+    },
+    {
+     "contrat": "fenetre_theiler",
+     "ok": true,
+     "bloquant": true,
+     "detail": {
+      "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+      "samples": null
+     }
+    },
+    {
+     "contrat": "support_D2",
+     "ok": true,
+     "bloquant": false,
+     "detail": {
+      "status": "AVAILABLE_DESCRIPTIVE",
+      "value": null,
+      "pairs_eligible_directed": 9793770
+     }
+    }
+   ],
+   "anciens_contrats_dormants": [
+    "--s55-axis",
+    "--s55-spectrum",
+    "--qualified-battery",
+    "--qualified-growth",
+    "--s57-multiflux",
+    "--prospective"
+   ],
+   "aucun_verdict_regime": true
+  },
+  "version_moteur": null,
+  "version": "2.13.0-universel-propre-apport-structure",
+  "version_monolithe": "2.13.0-universel-propre-apport-structure",
+  "monolithe_sha256": "5bf2c5033cc38e98f9c324c3fd3c585f808ca9c554a5ab958b524691fc9d7c56",
+  "schema_id": "tlog-clean-evaluation-gardee-v1",
+  "schema_classes": {
+   "evaluation_gardee": "baseline simple declaree obligatoire, gain hors echantillon score jamais seul, qualification groupe avant mesure, nul intra-groupe ou abstention, jamais verdict"
+  },
+  "calibrations_provenance": {
+   "seuil_bruit_aiguillage": {
+    "valeur": 0.04206727548990689,
+    "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+    "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+   },
+   "anti_bord": {
+    "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+    "provenance": "choix gele 2026-12-27, non calibre population",
+    "domaine_validite": "garde descriptive, pas un seuil physique"
+   },
+   "cassure_lag1": {
+    "valeur": 0.2,
+    "provenance": "dev7 cassure deux etages",
+    "domaine_validite": "residus de cassure, pas universel"
+   },
+   "traits_rang": {
+    "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+    "provenance": "dev15 transfert, choix sur transfert mesure",
+    "domaine_validite": "domaines dev15 ; rang, pas alarme"
+   },
+   "garde_m": {
+    "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+    "provenance": "dev8/dev9 artefact reconstruction",
+    "domaine_validite": "estimateurs delay-embedding"
+   }
+  },
+  "contrat_route_effectif": {
+   "route": "--evaluation-gardee",
+   "schema_id": "tlog-clean-evaluation-gardee-v1",
+   "arguments_effectifs": {
+    "--input": "evaluation.csv",
+    "--score": "score_primaire",
+    "--baseline": "log_rms",
+    "--label": "label",
+    "--groupe": "groupe",
+    "--bloc": "bloc",
+    "--gain-min": 0.03,
+    "--n-null": 199,
+    "--seed": 20261229,
+    "--output": "evaluation_gardee.json",
+    "--order": "undeclared",
+    "--exchangeability": "undeclared"
+   },
+   "flags": [
+    "--enable-evaluation-gardee"
+   ],
+   "n_null_effectif_max_par_type": 199,
+   "types_nuls_effectifs": [
+    "permutation_etiquettes_intra_groupe"
+   ],
+   "ordre_declare": "undeclared",
+   "echangeabilite_declaree": "undeclared",
+   "allow_abbrev": false,
+   "colonne_effective": "score_primaire"
+  }
+ },
+ "par_sujet_reserve": [
+  {
+   "sujet": "A01",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.5802951388888888,
+   "auc_secondaire": 0.5581114969135802,
+   "auc_baseline": 0.48818479938271603,
+   "gain_primaire": 0.09211033950617281
+  },
+  {
+   "sujet": "A02",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.5580632716049383,
+   "auc_secondaire": 0.5682388117283951,
+   "auc_baseline": 0.47101658950617287,
+   "gain_primaire": 0.08704668209876543
+  },
+  {
+   "sujet": "A03",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.8997395833333334,
+   "auc_secondaire": 0.8853684413580247,
+   "auc_baseline": 0.5442226080246914,
+   "gain_primaire": 0.355516975308642
+  },
+  {
+   "sujet": "A04",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.5592689043209876,
+   "auc_secondaire": 0.52734375,
+   "auc_baseline": 0.5883005401234568,
+   "gain_primaire": -0.029031635802469147
+  },
+  {
+   "sujet": "A05",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.48017939814814814,
+   "auc_secondaire": 0.41377314814814814,
+   "auc_baseline": 0.4992283950617284,
+   "gain_primaire": -0.01904899691358025
+  },
+  {
+   "sujet": "A06",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.5116222993827161,
+   "auc_secondaire": 0.5243055555555556,
+   "auc_baseline": 0.5521797839506173,
+   "gain_primaire": -0.0405574845679012
+  },
+  {
+   "sujet": "A07",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.5256558641975309,
+   "auc_secondaire": 0.4802758487654321,
+   "auc_baseline": 0.5225694444444444,
+   "gain_primaire": 0.0030864197530864335
+  },
+  {
+   "sujet": "A08",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.45949074074074076,
+   "auc_secondaire": 0.47897376543209874,
+   "auc_baseline": 0.5623070987654321,
+   "gain_primaire": -0.1028163580246913
+  },
+  {
+   "sujet": "A09",
+   "n": 288,
+   "n_droit": 144,
+   "n_gauche": 144,
+   "auc_primaire": 0.4592013888888889,
+   "auc_secondaire": 0.46002121913580246,
+   "auc_baseline": 0.7511574074074074,
+   "gain_primaire": -0.29195601851851855
+  }
+ ],
+ "telechargements_n": 18,
+ "telechargements_octets_total": 779873919,
+ "monolithe_sha256_avant": "5bf2c5033cc38e98f9c324c3fd3c585f808ca9c554a5ab958b524691fc9d7c56",
+ "monolithe_sha256_apres": "5bf2c5033cc38e98f9c324c3fd3c585f808ca9c554a5ab958b524691fc9d7c56",
+ "correction_encodage_groupe": "Premier passage: groupe BNCI 1-9 chevauchant calibration EEGMMIDB 1-12, monolithe REFUSE_FUITE_GROUPE (evaluation_gardee_refus_fuite_groupe.json conserve). Correction d'encodage seulement: reserves BNCI groupe 101-109, partition par sujet identique, AUC reservees recalculees identiques avant/apres (primaire/secondaire/baseline), runner corrige. Aucun choix de score/direction/porte modifie."
+}

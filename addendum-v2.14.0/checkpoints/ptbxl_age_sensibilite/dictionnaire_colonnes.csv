@@ -1,0 +1,18 @@
+colonne,definition
+bloc,0 calibration folds1-8; 1 reserve folds9-10
+groupe/patient_id,"patient PTB-XL anonymise, disjoint par bloc"
+ecg_id,identifiant enregistrement PTB-XL
+label,1 superclass diagnostique exactement MI; 0 exactement NORM
+fold,strat_fold officiel patient-wise
+age,age PTB-XL; vide si manquant (sentinelle >=300 convertie)
+age_manquant,"1 si age manquant, 0 sinon; inclus dans tous les modeles ajustes"
+age_impute,age observe ou mediane calibration si manquant
+z_age,(age_impute - moyenne calibration observee) / ecart-type calibration observe ddof0
+sex,"code 0/1 tel que dans fenetres.csv, non standardise, sans interpretation"
+z_baseline/z_residu,"standardisations calibration d'origine, reprises telles quelles"
+log_rms/residu,baseline amplitude et residu de structure d'origine (residu non residualise sur l'age)
+score_A/score_B,"logits originaux (confirmation), repris de fenetres.csv"
+score_A_age/score_B_age,"logits logistiques L2 lambda1 calibration: [z_baseline,z_age,age_manquant] et + z_residu"
+score_A_age_sexe/score_B_age_sexe,idem + sex brut des deux cotes
+score_age_seul,"logit logistique L2 lambda1 calibration: [z_age,age_manquant]"
+strate_age,"lt55 (<55), 55_69 (55-69), ge70 (>=70); vide si age manquant"

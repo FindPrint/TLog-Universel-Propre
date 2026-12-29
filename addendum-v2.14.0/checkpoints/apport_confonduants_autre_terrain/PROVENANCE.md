@@ -1,0 +1,84 @@
+# Provenance — apport confondants, autre terrain neuf
+
+- Terrain retenu : `multi_capteurs_rivas_caicedo_2025`
+- Source téléchargée : https://zenodo.org/api/records/15830858/files/DatasetHAR.rar/content
+- DOI jeu : 10.5281/zenodo.15830858 ; DOI article : 10.3390/data10080129 ; licence : CC BY 4.0.
+- Attribution principal : Rivas-Caicedo, Saldaña-Aristizabal, Niño-Tejada & Patarroyo-Montenegro, Data 2025, 10(8), 129 ; jeu Zenodo v2 DOI 10.5281/zenodo.15830858, CC BY 4.0.
+- Attribution repli éventuel : Malekzadeh, Clegg, Cavallaro & Haddadi, MotionSense, dépôt GitHub licence MIT, commit 261cb0d60611a049ab38127738e42cc510ed50f4.
+- Archive téléchargée : 375935534 octets, SHA-256 `b2bfdf3d00108f6be07c6d592a2e0e075b21c8f70d9cfac66d4d337264844ff2`. Brut non conservé dans le checkpoint ; retéléchargement à la source, dérivés et hachages consignés.
+- Nature des lignes : fenêtres de 128 échantillons (2,56 s à 50 Hz) de mesures inertielles instrumentales, étiquette d'activité scriptée des auteurs du jeu, confondants démographiques déclarés par sujet. Aucune mesure clinique, aucun diagnostic.
+- Production des valeurs : baseline et traits calculés par `runner.py` selon les formules gelées au protocole ; directions, standardisations, résidualisations et modèles appris en calibration seulement par la route `--apport-structure` du monolithe 2.14.0 (SHA-256 `d74a705bf20c3abb0ff2d310751edd06f815e067f55ff0db83eb4aefabee83d5`).
+- Protocole gelé avant téléchargement, SHA-256 `4a4bdbde3d7edcfe9c3756104d6e2a1a322d7904ed6aeb38b2c7dc9e0b7d537e`.
+- Sujets éligibles 67, calibration 45, réservé 22, lignes 4020.
+- Ce qui manque : vitesse de tapis / résistance vélo, placement exact des capteurs, ordre fixe des activités, session unique par sujet ; confondance résiduelle possible.
+
+## Fichiers sources utilisés (SHA-256)
+
+- `DatasetHAR/SynchronizedDataSubject10_etiquetado.csv` : `08b9cce375767f1e194b930d42041511b9a5441f22b5f063757ba06bcdba090a`
+- `DatasetHAR/SynchronizedDataSubject11_etiquetado.csv` : `97df3836dec2c072388e144f1e5a9d09d432a0a79032949922ed46f0ee2c2f2d`
+- `DatasetHAR/SynchronizedDataSubject12_etiquetado.csv` : `9d42d35b03447e0f33aa93c16d2c713f02add921bb7cae5e2bbcb248efa764ff`
+- `DatasetHAR/SynchronizedDataSubject13_etiquetado.csv` : `8b379010c34e69d27d1146f4de418ddef31267a484085f0faa0df189c5a2be66`
+- `DatasetHAR/SynchronizedDataSubject14_etiquetado.csv` : `c6b687425a85687ca601286aab3430ad819d6489e625f90833513cfeb18cf562`
+- `DatasetHAR/SynchronizedDataSubject15_etiquetado.csv` : `c8de437d3524437a67561b16f040708d09c1d7e4d706ef17f352f089644eb2ac`
+- `DatasetHAR/SynchronizedDataSubject16_etiquetado.csv` : `64da85e4f9be3b7160dbf2be729537f47b2676b1391c9e07ef9b7d603248fbc5`
+- `DatasetHAR/SynchronizedDataSubject17_etiquetado.csv` : `72df1d743259d3ec72afe7673f23e2190f354c76b0f46baabfa29a21e8dbb7ae`
+- `DatasetHAR/SynchronizedDataSubject18_etiquetado.csv` : `3cdf49705c06293f6d33e0249ee8d0d966831e90115d09931f92507aca9f357c`
+- `DatasetHAR/SynchronizedDataSubject19_etiquetado.csv` : `9ff4576af5dcec7fc465ed5aa67edd17c88b4e6af8dcef6a95caca196e3b5f70`
+- `DatasetHAR/SynchronizedDataSubject1_etiquetado.csv` : `8402a7743c906e6203670d54c12e0448e78045e4496af6e8f171c76c5a0f6461`
+- `DatasetHAR/SynchronizedDataSubject20_etiquetado.csv` : `f892dbf36d4cbe9e3b30e63db5417781c6a9ce0cd71e914a81b6ee771ba87d32`
+- `DatasetHAR/SynchronizedDataSubject21_etiquetado.csv` : `b6078be18532f33f7462e9694d9c15d92de2847c8857251e835e3def285bb7c0`
+- `DatasetHAR/SynchronizedDataSubject22_etiquetado.csv` : `171b34ec6b2c4b9027df48a39b842b0805d99ae51d3310d63a035f44e7d5ba8a`
+- `DatasetHAR/SynchronizedDataSubject23_etiquetado.csv` : `5332ede20ac2a0ceccdce71263e5ba42798cd37acb2dee6f740a04fb7726201f`
+- `DatasetHAR/SynchronizedDataSubject24_etiquetado.csv` : `a488d17b30445c7d814dee469775a59b046fadff0d2cad884798a230c7d54928`
+- `DatasetHAR/SynchronizedDataSubject25_etiquetado.csv` : `f743a940c963ee2199e2711ed95c20653c18d074a608356bc7c61678c42e221a`
+- `DatasetHAR/SynchronizedDataSubject26_etiquetado.csv` : `131196526eafec521e359a859c3a0b6ac2092f92bfa99fdac243454547e9f20e`
+- `DatasetHAR/SynchronizedDataSubject27_etiquetado.csv` : `241c624387fb67adf795db1c1c211c82261fcad7688f1575db700b20600ad7ca`
+- `DatasetHAR/SynchronizedDataSubject28_etiquetado.csv` : `f1118638409eef03ccbe76e8a74b1eb3d39916caa8f417ec3e2f2556f0b60910`
+- `DatasetHAR/SynchronizedDataSubject29_etiquetado.csv` : `5fe592ffc5972b05a705c8c18d2ba38fd27b5f30221729e774fe8467ef207c31`
+- `DatasetHAR/SynchronizedDataSubject2_etiquetado.csv` : `eea95df670bb1ae783e100db533e91d102f2f6d0c3bd56fadea630739bee3468`
+- `DatasetHAR/SynchronizedDataSubject30_etiquetado.csv` : `adfe572821ef5e061bb7973b36b2c9e3989c13e9f98f5f7c13baf6efea8bd570`
+- `DatasetHAR/SynchronizedDataSubject31_etiquetado.csv` : `9c2154d4ff603f2fba965be9e9c7ceb235de0778b52e89c9b48fbe9e1df5b7cc`
+- `DatasetHAR/SynchronizedDataSubject32_etiquetado.csv` : `dcd89aa100216c09a26d43c2f6ce6190b923cdc9fa00dbd3c796c5fb77bbf645`
+- `DatasetHAR/SynchronizedDataSubject33_etiquetado.csv` : `86dc524822a8fc17896d208d0a4c09d2817e8c4deaf562399e131f76ca3a2057`
+- `DatasetHAR/SynchronizedDataSubject34_etiquetado.csv` : `d825399ea1523e50c715a2fd7e5537dff9757545efbb28366d7b8a4da4966150`
+- `DatasetHAR/SynchronizedDataSubject35_etiquetado.csv` : `864b6e57e3dd97877caa8195c7291f9beb5db65da8fb5e88ed03bd5bfd957a6e`
+- `DatasetHAR/SynchronizedDataSubject36_etiquetado.csv` : `a16edd5deed4888bec70b307565ed1949f2a0506ec2e14274f5bb0878a9e44cc`
+- `DatasetHAR/SynchronizedDataSubject37_etiquetado.csv` : `db97a5923fe1c3838dd625def21eb5ef437264e8ff93326cf4756a2b183cf764`
+- `DatasetHAR/SynchronizedDataSubject38_etiquetado.csv` : `9404193d0dc4ebdbab407e6263904f44290dfae6fa639e76054e12d2dc3c3b30`
+- `DatasetHAR/SynchronizedDataSubject39_etiquetado.csv` : `f10d0953fc254a1e027c7200f2a03e841bbc843b7119dc5ca2ef17c88d5eb1e7`
+- `DatasetHAR/SynchronizedDataSubject3_etiquetado.csv` : `d8063ea85555164306a5fd8b63e0fd0dd58a1404d2cd7c0751c3307d2bd0dbd8`
+- `DatasetHAR/SynchronizedDataSubject40_etiquetado.csv` : `a453348414f936d80d02bbbf2600a1c22901c6e1a4052a15152dad056730a0eb`
+- `DatasetHAR/SynchronizedDataSubject41_etiquetado.csv` : `71b3d1acc140c5c555a01a5aa5ffb664657e56d2f01d98e6df3060a8ce636a4b`
+- `DatasetHAR/SynchronizedDataSubject42_etiquetado.csv` : `e71a91dc57a5df43a65e11bac6c8382be570062cac6b9d0c33c56e55d51ea258`
+- `DatasetHAR/SynchronizedDataSubject43_etiquetado.csv` : `e8ba2bcd5722b308eb264823aefba1f4753f3d1e70bec5486619b15ecf745fe4`
+- `DatasetHAR/SynchronizedDataSubject44_etiquetado.csv` : `a424cca78f5c87a6c3b1f9b1c07ef433898465ff3092a7528f764df7052aa832`
+- `DatasetHAR/SynchronizedDataSubject45_etiquetado.csv` : `3f66aef3f63741f7e09deb6dcfb938d0e120de12faeace1be2d0f02b6b9559f1`
+- `DatasetHAR/SynchronizedDataSubject46_etiquetado.csv` : `1d8889a80f61c9dba70e155e45e59b3e6ee353ea33465b6c8a177c35d5ee839a`
+- `DatasetHAR/SynchronizedDataSubject47_etiquetado.csv` : `2b243d3f1e2526d81275f38b36a825288ac93642787f998cafc599c306665caa`
+- `DatasetHAR/SynchronizedDataSubject48_etiquetado.csv` : `147763dfbaaa6eee9878e80c5e1884e64030d0d5069749616bb031da051067d2`
+- `DatasetHAR/SynchronizedDataSubject49_etiquetado.csv` : `f152c1bd386b49fa0f5f020d939482d24b6a56a5468ad3128154733f93a2182d`
+- `DatasetHAR/SynchronizedDataSubject4_etiquetado.csv` : `47cec4a5ad0fdd9c08a7debcaf4e24647299346f3d880ac1a2b08e064e37ab5b`
+- `DatasetHAR/SynchronizedDataSubject50_etiquetado.csv` : `57f6690412c4bd4196f28b708029dbed305bfe5b6335f1308c48c3f7b92be597`
+- `DatasetHAR/SynchronizedDataSubject51_etiquetado.csv` : `eba1b08e1fb8f518062ba74537a0679051c3e180a67f23cd13137349ed67e466`
+- `DatasetHAR/SynchronizedDataSubject52_etiquetado.csv` : `acf645a3595d1b7c71ff13598eb5bcfbddbad72083ab3a95389f021f8891cbf2`
+- `DatasetHAR/SynchronizedDataSubject53_etiquetado.csv` : `87ffda9fe6da0d3789a46a83e200d6596ad4013dee146a925e6140329968f7da`
+- `DatasetHAR/SynchronizedDataSubject54_etiquetado.csv` : `badd6e2ed17fc955c1d555326df50d4c47f165a21efe452d9be5944a16ae4073`
+- `DatasetHAR/SynchronizedDataSubject55_etiquetado.csv` : `37fda9922554f1ac698793341fb4a08832b5c4a618818f93e01c906bb75379cc`
+- `DatasetHAR/SynchronizedDataSubject56_etiquetado.csv` : `2dc7a602f7fdf82cf38861dcf0c3b400f1883b039c3990f740f4cf3552decfe6`
+- `DatasetHAR/SynchronizedDataSubject57_etiquetado.csv` : `004c999153387f2ebd0c26e77820d17a110f6eaf0b9e6d24087bce2c664a311d`
+- `DatasetHAR/SynchronizedDataSubject58_etiquetado.csv` : `d15ccf561bdabe707a9a58702bc003fa28b3ddbaff8ebc81c752049e9e9feb92`
+- `DatasetHAR/SynchronizedDataSubject59_etiquetado.csv` : `d241a7e63ad34ce2bdec6e7654fe327ba020da763e706f0d21e71196e08d6a0e`
+- `DatasetHAR/SynchronizedDataSubject5_etiquetado.csv` : `8dc1cf6d059651c10214a987e56cbad4ce834bfdfad4174b6f0c496303c4abb2`
+- `DatasetHAR/SynchronizedDataSubject60_etiquetado.csv` : `5a9be957a23dd5c5ca893e2bd44567742d11b055d809abef8fa442fa91a7b6b4`
+- `DatasetHAR/SynchronizedDataSubject61_etiquetado.csv` : `473b175efa00b5c153de4f9998ccc1a2e2f60a68f980d5819f92717aa6183bf9`
+- `DatasetHAR/SynchronizedDataSubject62_etiquetado.csv` : `afb5df6cc4dfb4fb3e9c5c437875b209c5668f35004cb078987407ba95ad6788`
+- `DatasetHAR/SynchronizedDataSubject63_etiquetado.csv` : `aeadb6ee3253b01963abdeabe566517f02821b2ff8cfd56543bfda5eaab074b5`
+- `DatasetHAR/SynchronizedDataSubject64_etiquetado.csv` : `03058b8052649a91d234a9336705ec89e82848cf691b1eec482ca3606ef8c1da`
+- `DatasetHAR/SynchronizedDataSubject65_etiquetado.csv` : `80fe3b3953ab894c98e08ebf0c0802b225ac52b26ce344d511c42a26d1bdc6d6`
+- `DatasetHAR/SynchronizedDataSubject66_etiquetado.csv` : `9c2ae17f6a12b1f2a93d96ed6bcee08a1ea1a19200f7fef6afe505cab30f1ebc`
+- `DatasetHAR/SynchronizedDataSubject67_etiquetado.csv` : `5aa1d26e7ebaf0bfbbcae1ae827bae6ec03dca0447062d46283f07f7a9f5b697`
+- `DatasetHAR/SynchronizedDataSubject6_etiquetado.csv` : `857d2b4b968e448d96ba7592ba255312b4f6ac74a71fb1984048adfad8c9db13`
+- `DatasetHAR/SynchronizedDataSubject7_etiquetado.csv` : `4bc79bcd3eb1e92977e86cef7646abec6f062082f7f2f126818d3e9849808b9b`
+- `DatasetHAR/SynchronizedDataSubject8_etiquetado.csv` : `eefce3ea7318c82a18867f7b2a2e495ba2f3b9aea106d336c97a30459c55b911`
+- `DatasetHAR/SynchronizedDataSubject9_etiquetado.csv` : `732e2dec7ab79ba66007e378dc8e3f4e7f3ad5b37c3bfe6aeb0d7086db99bcb0`
+- `Participants_info.csv` : `a55086af082f3d1e9857456615b373c77461b94c7a0ed81eefa35c46e61a76de`
