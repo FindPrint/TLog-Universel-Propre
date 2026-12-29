@@ -1,0 +1,94 @@
+{
+  "distribution": "3.1.0-candidate-s51-metadata",
+  "engines": {
+    "native": {
+      "origin": "S45 native V2.6.1 + correction PCA95 S46 + garde de qualification LB S47",
+      "entrypoints": [
+        "--mode voie1",
+        "--mode voie2",
+        "--mode nuage",
+        "--mode axe"
+      ],
+      "functions": [
+        "voie1",
+        "voie2_series",
+        "voie2_cloud",
+        "axe_externe",
+        "estimator_battery"
+      ],
+      "meaning": "historical theory/qualification and native measurement engine; physical regime not established"
+    },
+    "f3": {
+      "origin": "7.1.0-candidate-s45",
+      "technical_patch": "S46 PCA95 fractionnaire/PR + garde de qualification LB S47, colonnes standardisées",
+      "entrypoints": [
+        "--f3",
+        "--blackbox"
+      ],
+      "functions": [
+        "f3_compute_29_estimators",
+        "f3_compute_29_typed",
+        "f3_calibrated_29_matrix",
+        "f3_map_tdcnw_card",
+        "f3_diagnose_mtw_sensitivity",
+        "f3_compute_holographic_state",
+        "f3_causal_early_warning",
+        "f3_analyze"
+      ],
+      "meaning": "exploratory descriptive scores, marginal model-null rejection and prefix warning; no causal or physical verdict",
+      "preserved_contracts": [
+        "gap/constant/nonrepresentable input refusals",
+        "finite Monte Carlo p-resolution",
+        "near-tie conservative ranks",
+        "prefix invariance",
+        "within-panel maxT and cross-channel Bonferroni"
+      ]
+    },
+    "legacy": {
+      "origin": "static frozen V6.2, native V2.6.1 section 07B",
+      "entrypoint": "--pipeline",
+      "meaning": "optional historical compatibility only; lazy dependency imports"
+    }
+  },
+  "shared": {
+    "registry": "V25_BATTERY_CLASSES / V25_BATTERY_NAMES",
+    "formula": "tension_formula(d, n, ref=4.0)",
+    "theory": "THEORY_ORIGINAL and THEORY_V24, exact source bytes",
+    "measurement_semantics": "Native and F3 fields use the same inventory but not identical implementation, support, or qualifications. Cross-engine numeric agreement is not assumed."
+  },
+  "optional_native_tools": [
+    "--joint4",
+    "--exact4",
+    "--observation-contract",
+    "--axis-contract",
+    "--s17-joint",
+    "--s18-exact4",
+    "--s19-contract",
+    "--s19-axis",
+    "--s8-discrete",
+    "--s10-ablation",
+    "--s11-guard"
+  ],
+  "historical_blackbox_engines_not_ported": {
+    "openworld_novelty": "outlier novelty is not evidence of new physics",
+    "cross_system_contagion": "cross-channel lag does not identify causation",
+    "ghost_predictability": "incremental predictive features require independent held-out tests",
+    "variable_attribution": "historical module not in qualified V7.1",
+    "multiscale_pyramid": "historical module not in qualified V7.1; new loupe is separate if available",
+    "map_universality": "historical compare/clustering did not establish universality; --compare refused",
+    "information_chaos_decomposition": "historical assignment not a validated chaos measure"
+  },
+  "registered_routes": [
+    "--blackbox",
+    "--f3",
+    "--loupe",
+    "--multiaxis",
+    "--periodic-exploratory"
+  ],
+  "registered_extension_tests": [
+    "S46_integration",
+    "S47_LB_model_guard",
+    "S51_D1_grid_metadata"
+  ],
+  "scientific_campaigns": "separate archives only; no campaign payload or results integrated"
+}

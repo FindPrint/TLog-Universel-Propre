@@ -1,0 +1,473 @@
+{
+  "version": "4.8.0-candidate-dynamic-signature-trio",
+  "suite": "TLOG_V4_8_0_REGRESSION_SUITE",
+  "all_passed": true,
+  "passed_count": "38/38",
+  "total_elapsed_ms": 13833.7,
+  "checks": [
+    {
+      "name": "1_verify_manifest_07b",
+      "passed": true,
+      "elapsed_ms": 50.0,
+      "detail": {
+        "version": "4.8.0-candidate-dynamic-signature-trio",
+        "sections": "16/16 + S15",
+        "legacy_07b_ok": true
+      }
+    },
+    {
+      "name": "2_binary_binary_anm_guard",
+      "passed": true,
+      "elapsed_ms": 398.8,
+      "detail": {
+        "status": "DISCRETE_DISCRETE_ANM_NONIDENTIFIABLE",
+        "proposed_direction": null,
+        "raw_before_guard": "ORIENTED_ANM_UNDER_ASSUMPTION"
+      }
+    },
+    {
+      "name": "3_var1_null_calibration",
+      "passed": true,
+      "elapsed_ms": 94.2,
+      "detail": {
+        "ref": "VAR1_MATCHED",
+        "max_eig_clamped": 0.8232
+      }
+    },
+    {
+      "name": "4_c5_planted_break_recovery",
+      "passed": true,
+      "elapsed_ms": 1408.3,
+      "detail": {
+        "top_pair": "c0->y_true",
+        "t0": 0.32613,
+        "d": 5.3764,
+        "q_bh": 0.025,
+        "null": "smooth_ar1_detrend",
+        "noise_fdr_fp": 0
+      }
+    },
+    {
+      "name": "5_c5_ar1_noise_fp_control",
+      "passed": true,
+      "elapsed_ms": 293.6,
+      "detail": {
+        "n_trials": 10,
+        "rho": 0.7,
+        "fp_nom_pct": 0.0,
+        "fp_fdr_pct": 0.0
+      }
+    },
+    {
+      "name": "6_tabular_baseline_smoke",
+      "passed": true,
+      "elapsed_ms": 77.0,
+      "detail": {
+        "status": "COMPLETED",
+        "logreg_auroc": 0.99,
+        "backend": "numpy_scipy_fallback"
+      }
+    },
+    {
+      "name": "7_c4_targeted_wiring_non_none",
+      "passed": true,
+      "elapsed_ms": 876.4,
+      "detail": {
+        "T_log_classic": 5.0106,
+        "T_log_calibrated_w": -1.6225,
+        "tension_norm": 1.435,
+        "spectral_beta_ordered": 0.8923
+      }
+    },
+    {
+      "name": "8_voie2_full_space_holographic_6d",
+      "passed": true,
+      "elapsed_ms": 1036.9,
+      "detail": {
+        "full_space_dim": 6,
+        "vector_d": {
+          "d_sat": 1.8996,
+          "d_crit": 8.947,
+          "d_div": 5.9956,
+          "d_null": 2.0468
+        },
+        "spread": 4.096,
+        "t0_split": 0.1143
+      }
+    },
+    {
+      "name": "9_epistemic_l2_data_verified_env",
+      "passed": true,
+      "elapsed_ms": 1255.3,
+      "detail": {
+        "level": 2,
+        "label": "MULTI_ENV_INVARIANT",
+        "deltas_by_env": {
+          "B": 1.9211,
+          "A": 1.9872
+        }
+      }
+    },
+    {
+      "name": "10_epistemic_l4_confounded_block",
+      "passed": true,
+      "elapsed_ms": 9.7,
+      "detail": {
+        "level": 0,
+        "confirmed": false,
+        "max_abs_smd": 2.2242,
+        "p_perm_ate": 0.00249
+      }
+    },
+    {
+      "name": "11_epistemic_l45_clean_rct_pass",
+      "passed": true,
+      "elapsed_ms": 26.2,
+      "detail": {
+        "level": 5,
+        "label": "RANDOMIZED_REPLICATED_CONFIRMED",
+        "max_abs_smd": 0.013,
+        "p_perm_ate": 0.00249
+      }
+    },
+    {
+      "name": "12_leakfree_cat_and_research_predictions",
+      "passed": true,
+      "elapsed_ms": 932.3,
+      "detail": {
+        "encoded": [
+          "region"
+        ],
+        "dropped": [
+          "uid_text"
+        ],
+        "n_predictions": 1
+      }
+    },
+    {
+      "name": "13_extended_vector_and_dcrit_separation",
+      "passed": true,
+      "elapsed_ms": 994.9,
+      "detail": {
+        "vector_d_len": 4,
+        "vector_holographic_extended_len": 31,
+        "d_crit_formula_theoretical": 4.0,
+        "d_crit_formula_calibrated": 6.0,
+        "d_crit_observed_twonn": 8.947,
+        "w_n": 0.25,
+        "log_n": 5.193,
+        "log_t_ordered": 5.193
+      }
+    },
+    {
+      "name": "14_epistemic_l1_binary_tabular_no_env",
+      "passed": true,
+      "elapsed_ms": 224.6,
+      "detail": {
+        "task": "binary_classification",
+        "max_cv_auroc": 0.9369,
+        "epistemic_level": 1,
+        "epistemic_label": "OBSERVATIONAL_INVARIANT",
+        "checks_passed": [
+          "L1_FDR_SOLID_THRESHOLDS_AND_C5_GENERALIZATION"
+        ]
+      }
+    },
+    {
+      "name": "15_tlog_spectrum_vs_log_ratio_exact",
+      "passed": true,
+      "elapsed_ms": 636.3,
+      "detail": {
+        "vector_holographic_extended_len": 31,
+        "T_log_sat": -10.7842,
+        "log_ratio_sat": -0.7323,
+        "T_log_crit": 23.4841,
+        "log_ratio_crit": 0.7564,
+        "T_log_div": 9.9471,
+        "log_ratio_div": 0.3913
+      }
+    },
+    {
+      "name": "16_v45_constant_cloud_abstain",
+      "passed": true,
+      "elapsed_ms": 0.1,
+      "detail": {
+        "twonn": null,
+        "mle_lb": null,
+        "pca95": null,
+        "status": "ABSTAIN_CONSTANT_OR_DEGENERATE",
+        "reason": "Nuage entièrement constant (variance nulle sur toutes les colonnes)."
+      }
+    },
+    {
+      "name": "17_v45_continuous_slope_rdd_rejected",
+      "passed": true,
+      "elapsed_ms": 3.7,
+      "detail": {
+        "passed": false,
+        "local_jump": -0.0003,
+        "p_rdd": 0.988477,
+        "reason": "SMOOTH_CONTINUOUS_SLOPE_OR_CURVE_NOT_REJECTED"
+      }
+    },
+    {
+      "name": "18_v45_duplicate_replication_rejected",
+      "passed": true,
+      "elapsed_ms": 9.2,
+      "detail": {
+        "epistemic_level": 4,
+        "rep_status": "REJECTED_DUPLICATE_OR_OVERLAPPING_FILE",
+        "identical_sha256": true
+      }
+    },
+    {
+      "name": "19_v45_rotation_ar1_sigmoid_guards",
+      "passed": true,
+      "elapsed_ms": 678.2,
+      "detail": {
+        "ar1_fp_15": 1,
+        "sigmoid_fp_15": 0
+      }
+    },
+    {
+      "name": "20_v45_multipeak_binseg_double_and_sigmoid",
+      "passed": true,
+      "elapsed_ms": 74.2,
+      "detail": {
+        "double_break_both_15": 15,
+        "sigmoid_fp_15": 0
+      }
+    },
+    {
+      "name": "21_v45_weights_propagated_and_s15_sealed",
+      "passed": true,
+      "elapsed_ms": 421.8,
+      "detail": {
+        "w_n": 0.42,
+        "d_crit_calibrated": 5.5,
+        "section_15_verified": true
+      }
+    },
+    {
+      "name": "22_v46_perceptual_map_29_of_29",
+      "passed": true,
+      "elapsed_ms": 0.0,
+      "detail": {
+        "mapped_count": 29,
+        "missing": [],
+        "extra": [],
+        "n_axes": 6
+      }
+    },
+    {
+      "name": "23_v46_n_and_d_variants_and_abstention",
+      "passed": true,
+      "elapsed_ms": 1.1,
+      "detail": {
+        "n_raw": 150,
+        "n_eff": 127.76,
+        "n_phys": 64,
+        "er_bound": 4.2128,
+        "d_erank": 4.9314,
+        "d_pr": 4.8684,
+        "const_status": "ABSTAIN_CONSTANT_OR_DEGENERATE"
+      }
+    },
+    {
+      "name": "24_v46_tlog_extended_signed_symmetry",
+      "passed": true,
+      "elapsed_ms": 0.0,
+      "detail": {
+        "pos": {
+          "T_log": 10.5966,
+          "T_log_neg": -10.5966,
+          "T_log_inv_log": 0.3775,
+          "T_log_compressed_tanh": 0.964,
+          "T_log_compressed_symlog": 2.4507,
+          "T_log_compressed_asinh": 3.0559,
+          "T_log_neff": 8.7641,
+          "T_log_neff_compressed_tanh": 0.964,
+          "T_log_neff_compressed_symlog": 2.2787,
+          "T_log_neff_compressed_asinh": 2.867,
+          "tanh_scale": 5.2983
+        },
+        "neg_symlog": -2.4507,
+        "neg_tanh": -0.964
+      }
+    },
+    {
+      "name": "25_v46_full_propagation_voie2_c4",
+      "passed": true,
+      "elapsed_ms": 477.0,
+      "detail": {
+        "vector_holographic_extended_len": 31,
+        "n_phys": 64,
+        "d_erank": 5.9138,
+        "T_log_neff": 2.9325
+      }
+    },
+    {
+      "name": "26_v461_best_empirical_duo_present",
+      "passed": true,
+      "elapsed_ms": 0.0,
+      "detail": {
+        "best_empirical_duo": {
+          "status": "BEST_EMPIRICAL_RESULT_OBSERVED",
+          "d_div_minus_d_sat": 3.0,
+          "d_div_minus_d_sat_log_neff": 11.7361,
+          "sym_contrast": 0.5,
+          "log_ratio_div_sat_companion": 1.0986,
+          "empirical_benchmarks_v460": {
+            "d_div_minus_d_sat": {
+              "lofo_auroc": 0.9111,
+              "global_auroc": 0.8889,
+              "fp_hard_neg": 0.0,
+              "rho_n_raw": 0.0787,
+              "rho_L": 0.1054
+            },
+            "d_div_minus_d_sat_log_neff": {
+              "lofo_auroc": 0.9444,
+              "global_auroc": 0.9091,
+              "fp_hard_neg": 0.0,
+              "rho_n_raw": 0.2623,
+              "rho_L": 0.0
+            },
+            "sym_contrast": {
+              "lofo_auroc": 0.8611,
+              "global_auroc": 0.8653,
+              "fp_hard_neg": 0.0,
+              "rho_n_raw": 0.0525,
+              "rho_L": -0.0527
+            }
+          },
+          "note_fr": "Duo empirique le plus robuste hors-famille (LOFO 0.9111–0.9444, FP 0.0%). sym_contrast et ln(d_div/d_sat) sont monotones équivalents."
+        }
+      }
+    },
+    {
+      "name": "27_v461_diagnostic_z_gap_retained",
+      "passed": true,
+      "elapsed_ms": 0.0,
+      "detail": {
+        "status": "DIAGNOSTIC_UNDERPERFORMED_RETAINED",
+        "rule": "LOW_NEFF_OR_ER->z_gap",
+        "z_gap": -3.36
+      }
+    },
+    {
+      "name": "28_v461_neff_modes_and_tie_warn",
+      "passed": true,
+      "elapsed_ms": 0.8,
+      "detail": {
+        "t_mode": "TEMPORAL_ORDERED",
+        "s_tie": 0.98,
+        "s_warn": true
+      }
+    },
+    {
+      "name": "29_v461_research_predictions_version",
+      "passed": true,
+      "elapsed_ms": 362.1,
+      "detail": {
+        "rp_version": "4.8.0-candidate-dynamic-signature-trio",
+        "view_version": "4.8.0-candidate-dynamic-signature-trio"
+      }
+    },
+    {
+      "name": "30_v470_zgap_trajectory_shift",
+      "passed": true,
+      "elapsed_ms": 1784.7,
+      "detail": {
+        "status": "TRANSIENT_BELL_PEAK_DETECTED",
+        "n_valid": 5,
+        "delta_zg": -0.2767
+      }
+    },
+    {
+      "name": "31_v470_std_null_floor_guard",
+      "passed": true,
+      "elapsed_ms": 0.6,
+      "detail": {
+        "status": "TRAJECTORY_REGIME_SHIFT_DETECTED",
+        "zc": {
+          "count": 1,
+          "positions": [
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "32_v470_trajectory_abstention",
+      "passed": true,
+      "elapsed_ms": 0.8,
+      "detail": {
+        "status": "ABSTAIN_INSUFFICIENT_WINDOWS",
+        "n_valid": 0
+      }
+    },
+    {
+      "name": "33_v471_bell_peak_synthetic_and_legacy",
+      "passed": true,
+      "elapsed_ms": 0.6,
+      "detail": {
+        "status_linear": "FLAT_OR_NO_CLEAR_SHIFT",
+        "status_bell": "TRANSIENT_BELL_PEAK_DETECTED",
+        "bump_score": 2.3833,
+        "peak_idx": 2
+      }
+    },
+    {
+      "name": "34_v471_bell_peak_flat_ar1_negative",
+      "passed": true,
+      "elapsed_ms": 0.5,
+      "detail": {
+        "bump_score": 0.6333,
+        "amp": 1.2,
+        "status_bell": "FLAT_OR_NO_CLEAR_SHIFT"
+      }
+    },
+    {
+      "name": "35_v471_version_and_posthoc_provenance",
+      "passed": true,
+      "elapsed_ms": 835.7,
+      "detail": {
+        "version": "4.8.0-candidate-dynamic-signature-trio",
+        "status_linear": "FLAT_OR_NO_CLEAR_SHIFT",
+        "status_bell": "FLAT_OR_NO_CLEAR_SHIFT"
+      }
+    },
+    {
+      "name": "36_v480_trio_durable_vs_burst_vs_ar1",
+      "passed": true,
+      "elapsed_ms": 2.9,
+      "detail": {
+        "durable": "DURABLE_SHIFT",
+        "burst": "TRANSIENT_REVERSIBLE_EXCURSION",
+        "ar1": "LOW_SLOPE_OR_STATIONARY"
+      }
+    },
+    {
+      "name": "37_v480_trio_direction_erank_dpr",
+      "passed": true,
+      "elapsed_ms": 0.4,
+      "detail": {
+        "exp": "EXPANSION",
+        "cmp": "COMPRESSION"
+      }
+    },
+    {
+      "name": "38_v480_diagnostics_preserved_and_abstention",
+      "passed": true,
+      "elapsed_ms": 864.5,
+      "detail": {
+        "has_legacy_diags": true,
+        "axes6_diag_status": "DIAGNOSTIC_UNSTABLE_INTER_SEED",
+        "abstain_label": "ABSTAIN_INSUFFICIENT_WINDOWS"
+      }
+    }
+  ]
+}
