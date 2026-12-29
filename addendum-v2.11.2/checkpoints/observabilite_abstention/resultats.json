@@ -1,0 +1,103 @@
+{
+ "metriques": {
+  "n_C": 192,
+  "erreur_globale": 0.46875,
+  "erreur_A": 0.4305555555555556,
+  "erreur_B": 0.4027777777777778,
+  "couverture": 0.65625,
+  "n_abstenus": 66,
+  "erreur_gardes": 0.48412698412698413,
+  "erreur_abstenus": 0.4393939393939394,
+  "auc_risque": 0.49618736383442263,
+  "auc_risque_B": 0.7117080994386528,
+  "auc_mono_declare": 0.5195924764890282,
+  "n_mono": 124,
+  "erreurs_mono": 58,
+  "corrects_mono": 66,
+  "exactitude_equilibree_gardes": 0.5158730158730158,
+  "sensibilite_gardes": {
+   "0": 0.6666666666666666,
+   "1": 0.36507936507936506
+  },
+  "erreur_gardes_baseline_n": 0.46875,
+  "couverture_baseline_n": 1.0,
+  "erreur_gardes_aleatoire_sim_moy": 0.4693809523809524,
+  "erreur_gardes_aleatoire_sim_q05_q95": [
+   0.42857142857142855,
+   0.5079365079365079
+  ],
+  "seuil_risque_B_q70": 0.4890093354850521,
+  "poids_logistique": [
+   -0.09174087230881134,
+   0.6290522569312207,
+   -1.1227498851312108,
+   -0.8875494582537183,
+   0.03349851412015104,
+   -0.45438134956578347,
+   0.4448181651147474,
+   -0.299524992641211,
+   -0.69993759709739,
+   -0.36269581807723505
+  ],
+  "traits_qualification": [
+   "log10n",
+   "bruit_estime",
+   "abs_ac1",
+   "abs_ac5",
+   "declaree",
+   "monotone_declaree",
+   "fraction_manquante",
+   "stabilite_echelle_ac",
+   "ecart_sigma_echelles"
+  ],
+  "traits_lecteur": [
+   "permEnt3",
+   "permEnt4",
+   "sampleEn",
+   "higuchi",
+   "katz",
+   "lz76",
+   "specEnt",
+   "dfa"
+  ],
+  "erreur_par_systeme_C": {
+   "ar1_07": 0.25,
+   "arma21": 0.6875,
+   "ma2_b": 0.1875,
+   "ar3": 0.5,
+   "fgn_h07": 0.125,
+   "ar1_neg2": 0.0,
+   "thomas": 0.375,
+   "chua": 0.125,
+   "narma": 0.9375,
+   "expar": 0.8125,
+   "tma": 1.0,
+   "sine_map": 0.625
+  },
+  "abstention_par_systeme_C": {
+   "ar1_07": 0.3125,
+   "arma21": 0.125,
+   "ma2_b": 0.4375,
+   "ar3": 0.3125,
+   "fgn_h07": 0.5625,
+   "ar1_neg2": 0.3125,
+   "thomas": 0.375,
+   "chua": 0.1875,
+   "narma": 0.5,
+   "expar": 0.1875,
+   "tma": 0.375,
+   "sine_map": 0.4375
+  }
+ },
+ "portes": {
+  "1a_auc>=0.70": false,
+  "1b_err_abstenus>=err_gardes+0.15": false,
+  "2_auc_mono>=0.65": false,
+  "3_err_gardes<=globale-0.10_et<=0.25": false,
+  "4_balacc_gardes>=0.75_et_sens>=0.65": false,
+  "5_couverture_0.60_0.85": true,
+  "6_bat_baselines": false
+ },
+ "toutes_portes_tenues": false,
+ "protocole_sha256": "834ca0a9c2e77637c779d28993e60c034d4dee9e0675764ad94781cc007cf1d9"
+}
