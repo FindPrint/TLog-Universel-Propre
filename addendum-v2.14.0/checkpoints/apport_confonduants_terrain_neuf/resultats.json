@@ -1,0 +1,157 @@
+{
+  "protocole_sha256": "435e87d5d83d9d82e7e74b602540de704ee522e188cebb4b10f58c5bbd69177b",
+  "monolithe_sha256": "d74a705bf20c3abb0ff2d310751edd06f815e067f55ff0db83eb4aefabee83d5",
+  "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/parkinsons/telemonitoring/parkinsons_updrs.data",
+  "source_octets": 911261,
+  "source_sha256": "f2c7d5025dec4e92e7feae367a5f7ccf58789a10ac6b54bdf15976c599f9dd39",
+  "lignes_lues": 5875,
+  "sujets": 42,
+  "sujets_calibration": [
+    2,
+    4,
+    33,
+    9,
+    31,
+    15,
+    39,
+    34,
+    22,
+    12,
+    8,
+    17,
+    32,
+    30,
+    29,
+    41,
+    13,
+    24,
+    1,
+    5,
+    18,
+    25,
+    21,
+    11,
+    16,
+    10,
+    27,
+    26
+  ],
+  "sujets_reserve": [
+    20,
+    19,
+    23,
+    14,
+    37,
+    28,
+    38,
+    40,
+    7,
+    36,
+    3,
+    35,
+    42,
+    6
+  ],
+  "lignes_retenues": 2100,
+  "exclues_log_ou_illisible": 0,
+  "seuil_motor_updrs_mediane_calibration": 20.47,
+  "effectifs": {
+    "calibration": {
+      "n": 1400,
+      "groupes": 28,
+      "positifs": 699
+    },
+    "reserve": {
+      "n": 700,
+      "groupes": 14,
+      "positifs": 354
+    }
+  },
+  "statut_route": "PAS_DE_GAIN_HORS_ECHANTILLON",
+  "code_route": 0,
+  "auc_reserve": {
+    "auc_A_baseline_seule": 0.5671965317919075,
+    "auc_B_baseline_plus_residu": 0.5454589987263643,
+    "auc_C_baseline_plus_traits": 0.576744717677411,
+    "auc_A_avec_confonduants": 0.5019512752686065,
+    "auc_B_avec_confonduants_plus_residu_ajuste": 0.5124016198034029,
+    "auc_C_avec_confonduants_plus_traits": 0.5412053819274354,
+    "auc_baseline_dirigee": 0.5671965317919075,
+    "auc_structure": 0.5532967571274615,
+    "auc_residu": 0.5116586656216322,
+    "gain_B_moins_A": -0.02173753306554327,
+    "gain_C_moins_A": 0.009548185885503435,
+    "auc_residu_ajuste": 0.5408461513340518,
+    "gain_sans_confonduants": -0.02173753306554327,
+    "gain_avec_confonduants": 0.01045034453479643,
+    "gain_C_avec_confonduants": 0.03925410665882889
+  },
+  "auc_calibration": {
+    "auc_A_baseline_seule": 0.5833287414872276,
+    "auc_B_baseline_plus_residu": 0.6448911120226776,
+    "auc_C_baseline_plus_traits": 0.6841054777662812,
+    "auc_A_avec_confonduants": 0.6999524488825487,
+    "auc_B_avec_confonduants_plus_residu_ajuste": 0.7110014510233694,
+    "auc_C_avec_confonduants_plus_traits": 0.7328974140763552,
+    "auc_baseline_dirigee": 0.5833287414872276,
+    "auc_structure": 0.6291686309563898,
+    "auc_residu": 0.60506041849065,
+    "gain_B_moins_A": 0.061562370535449995,
+    "gain_C_moins_A": 0.10077673627905359,
+    "auc_residu_ajuste": 0.5616195135092112,
+    "gain_sans_confonduants": 0.061562370535449995,
+    "gain_avec_confonduants": 0.011049002140820718,
+    "gain_C_avec_confonduants": 0.03294496519380652
+  },
+  "hors_echantillon": {
+    "gain_auc_B_moins_A": 0.01045034453479643,
+    "gain_sans_confonduants": -0.02173753306554327,
+    "gain_avec_confonduants": 0.01045034453479643,
+    "difference_avec_moins_sans": 0.0321878776003397,
+    "fraction_gain_retenue_avec_confonduants": -0.4807511737089221,
+    "porte_jugee_sur": "gain_avec_confonduants",
+    "confondants_declares": [
+      "age",
+      "sex",
+      "test_time"
+    ],
+    "aucun_confondu_connu_declare": false,
+    "gain_min_declare": 0.03,
+    "gain_min_provenance": "seuil déclaré par l'appelant, convention d'évaluation, pas constante physique",
+    "score_jamais_seul": true,
+    "modele_C_secondaire_jamais_porte": true
+  },
+  "directions_traits": {
+    "log10_jitter_ppq5": 1,
+    "log10_shimmer_apq11": 1,
+    "log10_nhr": 1,
+    "RPDE": 1,
+    "DFA": -1,
+    "PPE": 1
+  },
+  "gain_replique_runner": 0.01045034453479643,
+  "ecart_gain_runner_route": 0.0,
+  "bootstrap_sujet_reserve": {
+    "tirages": 2000,
+    "graine": 20261229,
+    "mediane": 0.015901378625592655,
+    "ic95": [
+      -0.09489079173312065,
+      0.11059580381922451
+    ],
+    "fraction_gain_positif": 0.6145,
+    "fraction_gain_sup_003": 0.3855
+  },
+  "gardes": {
+    "sans_declaration": {
+      "code": 2,
+      "statut": "REFUSE_CONFDONANTS_NON_DECLARES"
+    },
+    "aucun_declare_controle_logiciel": {
+      "code": 0,
+      "statut": "PAS_DE_GAIN_HORS_ECHANTILLON",
+      "gain_sans": -0.02173753306554327,
+      "gain_avec": -0.02173753306554327
+    }
+  }
+}

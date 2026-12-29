@@ -1,0 +1,17 @@
+colonne,definition
+bloc,0 calibration 34 sujets hash; 1 reserve 17 sujets hash
+groupe/sujet,"sujet WISDM 1600-1650, disjoint par bloc"
+code/label,A marche label 0; C escaliers label 1
+fichier/sha256_fichier,"entree phone accel source, hash, brut non conserve"
+run_id/start,segment contigu dans le fichier; debut fenetre apres garde 200/200
+selection_hash,hash plafond 10 fenetres par sujet x etiquette
+score_structure,"moyenne z diriges 6 traits forme, calibration seulement"
+residu,structure residualisee OLS sur log_rms calibration
+score_A/B/C,logits logistiques L2 lambda1 calibration seulement
+log_rms,baseline log RMS centre de la norme acceleration telephone m/s2
+log_spectral_centroid,forme RMS1 log centroide f>=0.3Hz Hann sr nominal 20Hz
+spectral_entropy,forme entropie spectrale normalisee f>=0.3Hz
+band_ratio_gait,forme puissance 1-3 / 0.3-9 Hz
+hjorth_mobility,forme sqrt(var diff/var)
+zero_cross_rate,forme fraction changements signe
+log_mean_abs_diff,forme log mean abs diff
