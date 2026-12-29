@@ -1,0 +1,838 @@
+{
+ "n_connu": 72,
+ "n_reserve_total": 54,
+ "n_reserve_scorable": 36,
+ "n_reserve_abstention_conception": 18,
+ "champs26": [
+  "Higuchi",
+  "Katz",
+  "Petrosian",
+  "Sevcik",
+  "BoxCounting",
+  "DFA_Dim",
+  "PermutationEntropy",
+  "InformationD1",
+  "TwoNN",
+  "VisibilityGraph",
+  "FisherInfo",
+  "LevinaBickel",
+  "PCAIntrinsic95",
+  "LocalPCA",
+  "GraphDimension",
+  "MFA_Dim",
+  "LZ76_Witness",
+  "SpectralBeta",
+  "SpectralR2",
+  "SpectralDimensionBruteInfo",
+  "Hurst",
+  "HurstRS_Raw",
+  "SampleEn",
+  "MaxLyapunov",
+  "MultifractalDeltaAlpha",
+  "SingularityFmax"
+ ],
+ "familles": {
+  "C2": [
+   "Higuchi",
+   "Katz",
+   "Petrosian",
+   "Sevcik",
+   "BoxCounting",
+   "DFA_Dim",
+   "PermutationEntropy"
+  ],
+  "C3": [
+   "InformationD1",
+   "TwoNN",
+   "VisibilityGraph",
+   "FisherInfo"
+  ],
+  "C5": [
+   "LevinaBickel",
+   "PCAIntrinsic95",
+   "LocalPCA",
+   "GraphDimension",
+   "MFA_Dim",
+   "LZ76_Witness"
+  ],
+  "C6": [
+   "SpectralBeta",
+   "SpectralR2",
+   "SpectralDimensionBruteInfo",
+   "Hurst",
+   "HurstRS_Raw",
+   "SampleEn",
+   "MaxLyapunov",
+   "MultifractalDeltaAlpha",
+   "SingularityFmax"
+  ]
+ },
+ "echelle_primaire": "micro",
+ "familles_dyn": {
+  "C2": {
+   "bal_acc": 0.6388888888888888,
+   "confusion": {
+    "LINEAIRE": {
+     "LINEAIRE": 4,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 8
+    },
+    "NON_LINEAIRE": {
+     "LINEAIRE": 0,
+     "NON_LINEAIRE": 12,
+     "MIXTE": 0
+    },
+    "MIXTE": {
+     "LINEAIRE": 5,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 7
+    }
+   }
+  },
+  "C3": {
+   "bal_acc": 0.5555555555555555,
+   "confusion": {
+    "LINEAIRE": {
+     "LINEAIRE": 9,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 3
+    },
+    "NON_LINEAIRE": {
+     "LINEAIRE": 7,
+     "NON_LINEAIRE": 4,
+     "MIXTE": 1
+    },
+    "MIXTE": {
+     "LINEAIRE": 5,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 7
+    }
+   }
+  },
+  "C5": {
+   "bal_acc": 0.6944444444444445,
+   "confusion": {
+    "LINEAIRE": {
+     "LINEAIRE": 5,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 7
+    },
+    "NON_LINEAIRE": {
+     "LINEAIRE": 3,
+     "NON_LINEAIRE": 9,
+     "MIXTE": 0
+    },
+    "MIXTE": {
+     "LINEAIRE": 1,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 11
+    }
+   }
+  },
+  "C6": {
+   "bal_acc": 0.3055555555555555,
+   "confusion": {
+    "LINEAIRE": {
+     "LINEAIRE": 4,
+     "NON_LINEAIRE": 1,
+     "MIXTE": 7
+    },
+    "NON_LINEAIRE": {
+     "LINEAIRE": 11,
+     "NON_LINEAIRE": 1,
+     "MIXTE": 0
+    },
+    "MIXTE": {
+     "LINEAIRE": 6,
+     "NON_LINEAIRE": 0,
+     "MIXTE": 6
+    }
+   }
+  }
+ },
+ "vote_familles": {
+  "bal_acc_abstention_erreur": 0.4166666666666667,
+  "bal_acc_non_abstention": 0.6273809523809524,
+  "abstention_scorable": 0.3055555555555556,
+  "confusion": {
+   "LINEAIRE": {
+    "LINEAIRE": 4,
+    "NON_LINEAIRE": 0,
+    "MIXTE": 6,
+    "ABSTENTION": 2
+   },
+   "NON_LINEAIRE": {
+    "LINEAIRE": 3,
+    "NON_LINEAIRE": 5,
+    "MIXTE": 0,
+    "ABSTENTION": 4
+   },
+   "MIXTE": {
+    "LINEAIRE": 1,
+    "NON_LINEAIRE": 0,
+    "MIXTE": 6,
+    "ABSTENTION": 5
+   }
+  },
+  "predictions": [
+   {
+    "system": "arma21",
+    "dyn": "LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20271501,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "arma21",
+    "dyn": "LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20271502,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "arma21",
+    "dyn": "LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20271503,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "egarch",
+    "dyn": "MIXTE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272701,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "egarch",
+    "dyn": "MIXTE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272702,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "egarch",
+    "dyn": "MIXTE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272703,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "markov_switch_mv",
+    "dyn": "MIXTE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272801,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "markov_switch_mv",
+    "dyn": "MIXTE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272802,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "markov_switch_mv",
+    "dyn": "MIXTE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272803,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "threshold_var",
+    "dyn": "MIXTE",
+    "declaration": "MONOTONE",
+    "obs_name": "sign_sqrt",
+    "seed": 20272901,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "threshold_var",
+    "dyn": "MIXTE",
+    "declaration": "MONOTONE",
+    "obs_name": "sign_sqrt",
+    "seed": 20272902,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "threshold_var",
+    "dyn": "MIXTE",
+    "declaration": "MONOTONE",
+    "obs_name": "sign_sqrt",
+    "seed": 20272903,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "MIXTE",
+     "C5": "LINEAIRE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "moe_ar",
+    "dyn": "MIXTE",
+    "declaration": "MONOTONE",
+    "obs_name": "sinh08",
+    "seed": 20273001,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "moe_ar",
+    "dyn": "MIXTE",
+    "declaration": "MONOTONE",
+    "obs_name": "sinh08",
+    "seed": 20273002,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "moe_ar",
+    "dyn": "MIXTE",
+    "declaration": "MONOTONE",
+    "obs_name": "sinh08",
+    "seed": 20273003,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "long_ma",
+    "dyn": "LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20271601,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "MIXTE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "long_ma",
+    "dyn": "LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20271602,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "long_ma",
+    "dyn": "LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20271603,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "ar2_negosc",
+    "dyn": "LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "arctan3",
+    "seed": 20271701,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "ar2_negosc",
+    "dyn": "LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "arctan3",
+    "seed": 20271702,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "ar2_negosc",
+    "dyn": "LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "arctan3",
+    "seed": 20271703,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "MIXTE",
+     "C5": "LINEAIRE",
+     "C6": "NON_LINEAIRE"
+    }
+   },
+   {
+    "system": "fgn_b06",
+    "dyn": "LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "cube_std",
+    "seed": 20271801,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "fgn_b06",
+    "dyn": "LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "cube_std",
+    "seed": 20271802,
+    "pred": "MIXTE",
+    "votes_familles": {
+     "C2": "MIXTE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "fgn_b06",
+    "dyn": "LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "cube_std",
+    "seed": 20271803,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "MIXTE",
+     "C6": "MIXTE"
+    }
+   },
+   {
+    "system": "thomas",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272101,
+    "pred": "NON_LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "MIXTE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "thomas",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272102,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "thomas",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272103,
+    "pred": "NON_LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "NON_LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "sprott_b",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272201,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "sprott_b",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272202,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "sprott_b",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "LINEAIRE",
+    "obs_name": "id",
+    "seed": 20272203,
+    "pred": "NON_LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "NON_LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "NON_LINEAIRE"
+    }
+   },
+   {
+    "system": "sprott_f",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "softclip",
+    "seed": 20272301,
+    "pred": "NON_LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "NON_LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "sprott_f",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "softclip",
+    "seed": 20272302,
+    "pred": "ABSTENTION",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "sprott_f",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "softclip",
+    "seed": 20272303,
+    "pred": "NON_LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "NON_LINEAIRE",
+     "C5": "NON_LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "lorenz96",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "exp06",
+    "seed": 20272401,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "lorenz96",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "exp06",
+    "seed": 20272402,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   },
+   {
+    "system": "lorenz96",
+    "dyn": "NON_LINEAIRE",
+    "declaration": "MONOTONE",
+    "obs_name": "exp06",
+    "seed": 20272403,
+    "pred": "LINEAIRE",
+    "votes_familles": {
+     "C2": "NON_LINEAIRE",
+     "C3": "LINEAIRE",
+     "C5": "LINEAIRE",
+     "C6": "LINEAIRE"
+    }
+   }
+  ]
+ },
+ "cellule_lineaire_monotone": {
+  "n": 6,
+  "n_non_abstention": 5,
+  "faux_nonlin_mixte": 0.4,
+  "preds": [
+   "LINEAIRE",
+   "LINEAIRE",
+   "LINEAIRE",
+   "MIXTE",
+   "MIXTE",
+   "ABSTENTION"
+  ]
+ },
+ "invariance": {
+  "LINEAIRE": {
+   "n": 18,
+   "bal_acc_abstention_erreur": 0.38888888888888884,
+   "abstention": 0.3888888888888889
+  },
+  "MONOTONE": {
+   "n": 18,
+   "bal_acc_abstention_erreur": 0.4444444444444444,
+   "abstention": 0.2222222222222222
+  }
+ },
+ "estimateurs_seuls_dyn": {
+  "PermutationEntropy": 0.75,
+  "LevinaBickel": 0.75,
+  "LZ76_Witness": 0.75,
+  "SampleEn": 0.7222222222222222,
+  "Petrosian": 0.6944444444444445,
+  "SpectralR2": 0.6944444444444443,
+  "Higuchi": 0.6666666666666666,
+  "Sevcik": 0.5833333333333334,
+  "LocalPCA": 0.5833333333333334,
+  "TwoNN": 0.5555555555555556,
+  "MFA_Dim": 0.5277777777777778,
+  "MultifractalDeltaAlpha": 0.5277777777777778,
+  "GraphDimension": 0.4444444444444445,
+  "Katz": 0.4166666666666667,
+  "BoxCounting": 0.4166666666666667,
+  "VisibilityGraph": 0.4166666666666667,
+  "DFA_Dim": 0.3888888888888889,
+  "PCAIntrinsic95": 0.3888888888888889,
+  "Hurst": 0.3888888888888889,
+  "InformationD1": 0.3611111111111111,
+  "FisherInfo": 0.27777777777777773,
+  "MaxLyapunov": 0.25,
+  "SpectralBeta": 0.2222222222222222,
+  "SpectralDimensionBruteInfo": 0.2222222222222222,
+  "HurstRS_Raw": 0.2222222222222222,
+  "SingularityFmax": 0.2222222222222222
+ },
+ "C1_direct_dyn": {
+  "bal_acc": 0.47222222222222215
+ },
+ "C4_direct_dyn": {
+  "bal_acc": 0.4166666666666667
+ },
+ "baseline_lineaire_dyn": {
+  "bal_acc": 0.47222222222222215,
+  "confusion": {
+   "LINEAIRE": {
+    "LINEAIRE": 8,
+    "NON_LINEAIRE": 2,
+    "MIXTE": 2
+   },
+   "NON_LINEAIRE": {
+    "LINEAIRE": 5,
+    "NON_LINEAIRE": 2,
+    "MIXTE": 5
+   },
+   "MIXTE": {
+    "LINEAIRE": 5,
+    "NON_LINEAIRE": 0,
+    "MIXTE": 7
+   }
+  }
+ },
+ "iaaft": {
+  "auc_dyn_nonlin_mixte_vs_lineaire_scorable": 0.8298611111111112,
+  "score_median_par_dyn_declaration": {
+   "LINEAIRE|LINEAIRE": 0.30952380952380953,
+   "LINEAIRE|MONOTONE": 0.27976190476190477,
+   "NON_LINEAIRE|LINEAIRE": 0.8055555555555556,
+   "NON_LINEAIRE|MONOTONE": 0.5833333333333333,
+   "MIXTE|LINEAIRE": 0.5099206349206349,
+   "MIXTE|MONOTONE": 0.41468253968253965
+  },
+  "familles_score_median": {
+   "C2": 0.6428571428571428,
+   "C3": 0.375,
+   "C5": 0.3333333333333333,
+   "C6": 0.5555555555555556
+  }
+ },
+ "manquants": {
+  "manquants": 100,
+  "total": 2808,
+  "fraction": 0.03561253561253561,
+  "par_champ": {
+   "Higuchi": 4,
+   "Katz": 0,
+   "Petrosian": 0,
+   "Sevcik": 4,
+   "BoxCounting": 4,
+   "DFA_Dim": 4,
+   "PermutationEntropy": 0,
+   "InformationD1": 4,
+   "TwoNN": 8,
+   "VisibilityGraph": 4,
+   "FisherInfo": 0,
+   "LevinaBickel": 8,
+   "PCAIntrinsic95": 4,
+   "LocalPCA": 8,
+   "GraphDimension": 8,
+   "MFA_Dim": 4,
+   "LZ76_Witness": 0,
+   "SpectralBeta": 4,
+   "SpectralR2": 4,
+   "SpectralDimensionBruteInfo": 4,
+   "Hurst": 4,
+   "HurstRS_Raw": 4,
+   "SampleEn": 0,
+   "MaxLyapunov": 8,
+   "MultifractalDeltaAlpha": 4,
+   "SingularityFmax": 4
+  }
+ },
+ "portes": {
+  "valeurs": {
+   "abstention_conception": 1.0,
+   "faux_nonlin_lineaire_monotone": 0.4,
+   "dyn_vote_bal_acc": 0.4166666666666667,
+   "dyn_vote_bal_acc_non_abstention": 0.6273809523809524,
+   "baseline_dyn": 0.47222222222222215,
+   "abstention_scorable": 0.3055555555555556,
+   "invariance_lineaire": 0.38888888888888884,
+   "invariance_monotone": 0.4444444444444444,
+   "iaaft_auc": 0.8298611111111112,
+   "manquants_fraction": 0.03561253561253561
+  },
+  "tenues": {
+   "1a_abstention_non_declaree_non_monotone_100pct": true,
+   "1b_faux_nonlin_lineaire_monotone<=0.25": false,
+   "2_dyn_vote_bal_acc>=0.60": false,
+   "3_vote>=baseline+0.05": false,
+   "4_abstention_scorable<=0.40": true,
+   "5_invariance_reponse": false,
+   "6_iaaft_auc>=0.70": true,
+   "7_manquants<=0.05": true
+  },
+  "toutes_tenues": false
+ }
+}
