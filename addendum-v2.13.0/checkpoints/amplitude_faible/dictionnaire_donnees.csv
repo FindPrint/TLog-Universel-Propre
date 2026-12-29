@@ -1,0 +1,13 @@
+colonne,definition
+sujet_id,"id global du sujet simule ; 0-39 calibration, 1000-1039 reserves, disjoints"
+bloc,"0 calibration, 1 reserve (hors echantillon)"
+paire_id,0-15 ; chaque paire partage le meme multi-ensemble d'enveloppe entre label 1 et label 0
+label,"1 rafales periodiques lisses, 0 enveloppe melangee par blocs de 16"
+log_rms,"baseline declaree : log RMS apres normalisation exacte, identiquement 0"
+log_rms_pre,diagnostic hors porte : log RMS avant normalisation
+env_autocorr_lag250,correlation de Pearson de l'enveloppe estimee au lag 250 echantillons
+hjorth_mobility,"sqrt(var(diff(x))/var(x)), ddof=0"
+spectral_entropy,"entropie spectrale normalisee, PSD Hann 1-250 Hz"
+zero_cross_rate,proportion de changements de signe
+band_ratio_mod,"puissance enveloppe 3,5-4,5 Hz / 0,5-20 Hz"
+score_structure,"moyenne des 5 z diriges, parametres de calibration seulement"

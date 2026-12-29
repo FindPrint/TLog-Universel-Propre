@@ -1,0 +1,18 @@
+colonne,definition
+bloc,0 calibration folds1-8; 1 reserve folds9-10
+groupe/patient_id,"patient PTB-XL anonymise, disjoint par bloc"
+ecg_id,identifiant enregistrement PTB-XL
+label,1 superclass diagnostique exactement MI; 0 exactement NORM
+fold,strat_fold officiel patient-wise
+age/sex,"descriptif seulement, age>=300 sentinelle traite manquant"
+sha256_hea/dat,hashes bruts WFDB non redistribues
+score_structure,"moyenne z diriges 6 traits forme, calibration seulement"
+residu,structure residualisee OLS sur log_rms calibration
+score_A/B/C,logits logistiques L2 lambda1 calibration seulement
+log_rms,baseline log RMS centre derivation II mV
+log_spectral_centroid,forme RMS1 log centroide f>=0.5Hz Hann
+spectral_entropy,forme entropie spectrale normalisee f>=0.5Hz
+band_ratio_ecg,forme puissance 5-15 / 0.5-45 Hz
+hjorth_mobility,forme sqrt(var diff/var)
+zero_cross_rate,forme fraction changements signe
+log_mean_abs_diff,forme log mean abs diff

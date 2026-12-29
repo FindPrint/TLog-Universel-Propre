@@ -1,0 +1,95 @@
+extrait S033R04.edf
+extrait S033R08.edf
+extrait S033R12.edf
+extrait S034R04.edf
+extrait S034R08.edf
+extrait S034R12.edf
+extrait S035R04.edf
+extrait S035R08.edf
+extrait S035R12.edf
+extrait S036R04.edf
+extrait S036R08.edf
+extrait S036R12.edf
+extrait S037R04.edf
+extrait S037R08.edf
+extrait S037R12.edf
+extrait S038R04.edf
+extrait S038R08.edf
+extrait S038R12.edf
+extrait S039R04.edf
+extrait S039R08.edf
+extrait S039R12.edf
+extrait S040R04.edf
+extrait S040R08.edf
+extrait S040R12.edf
+extrait S041R04.edf
+extrait S041R08.edf
+extrait S041R12.edf
+extrait S042R04.edf
+extrait S042R08.edf
+extrait S042R12.edf
+extrait S043R04.edf
+extrait S043R08.edf
+extrait S043R12.edf
+extrait S044R04.edf
+extrait S044R08.edf
+extrait S044R12.edf
+extrait S045R04.edf
+extrait S045R08.edf
+extrait S045R12.edf
+extrait S046R04.edf
+extrait S046R08.edf
+extrait S046R12.edf
+extrait S047R04.edf
+extrait S047R08.edf
+extrait S047R12.edf
+extrait S048R04.edf
+extrait S048R08.edf
+extrait S048R12.edf
+extrait S049R04.edf
+extrait S049R08.edf
+extrait S049R12.edf
+extrait S050R04.edf
+extrait S050R08.edf
+extrait S050R12.edf
+extrait S051R04.edf
+extrait S051R08.edf
+extrait S051R12.edf
+extrait S052R04.edf
+extrait S052R08.edf
+extrait S052R12.edf
+rotation D_spectral_entropy rc 0 PRIMAIRE_EVALUABLE D_hjorth_mobility+D_zero_cross_rate
+rotation D_band_ratio rc 0 PRIMAIRE_EVALUABLE D_hjorth_mobility+D_zero_cross_rate
+rotation D_hjorth_mobility rc 0 PRIMAIRE_EVALUABLE D_zero_cross_rate
+rotation D_zero_cross_rate rc 0 PRIMAIRE_EVALUABLE D_zero_cross_rate
+{
+ "n_cal": 540,
+ "n_res": 900,
+ "n_exclusions": 0,
+ "auc_calibration_contraste": {
+  "D_spectral_entropy": 0.4766341035069425,
+  "D_band_ratio": 0.5427940288677899,
+  "D_hjorth_mobility": 0.4239064815322979,
+  "D_zero_cross_rate": 0.4701374787333297
+ },
+ "directions_secondaire": {
+  "D_spectral_entropy": -1,
+  "D_band_ratio": 1,
+  "D_hjorth_mobility": -1,
+  "D_zero_cross_rate": -1
+ },
+ "auc_calibration": {
+  "primaire": 0.5427940288677899,
+  "secondaire": 0.5746940343559629,
+  "baseline": 0.5007546237857418
+ },
+ "auc_reserve": {
+  "primaire": 0.5623320689110163,
+  "secondaire": 0.5431138375217323,
+  "baseline": 0.49725383278014856
+ },
+ "gain_primaire_reserve": 0.06507823613086772,
+ "gain_secondaire_reserve": 0.04586000474158369,
+ "porte_gain_superieur_0_03": true
+}
+evaluation monolithe statut GAIN_HORS_ECHANTILLON_TENU directions {"score": 1, "baseline": 1, "auc_calibration_score": 0.5427940288677899, "auc_calibration_baseline": 0.5007546237857418} hors_echantillon {"auc_score": 0.5623320689110163, "auc_baseline": 0.49725383278014856, "gain_auc": 0.06507823613086772, "gain_min_declare": 0.03, "gain_min_provenance": "seuil d\u00e9clar\u00e9 par l'appelant, convention d'\u00e9valuation, pas constante physique", "score_jamais_seul": true} nul {"type": "permutation_etiquettes_intra_groupe", "n_null": 199, "p_gain_par_groupe": 0.005, "statut": "NUL_INTRA_GROUPE_CALCULE", "statistique": "moyenne par groupe de AUC score - AUC baseline, hors \u00e9chantillon", "gain_moyen_par_groupe": 0.09780452035886819, "composition_groupes_preservee": true, "portee": "conditionnel \u00e0 la composition de chaque groupe ; ne prouve ni r\u00e9gime ni causalit\u00e9"}

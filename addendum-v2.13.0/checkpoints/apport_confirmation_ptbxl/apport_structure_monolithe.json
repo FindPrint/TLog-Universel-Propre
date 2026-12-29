@@ -1,0 +1,328 @@
+{
+  "mode": "apport_structure_opt_in",
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "conclusion_clinique": null,
+  "lecture": "évaluation descriptive gardée, jamais verdict régime ni diagnostic",
+  "input_sha256": "342e23dc5b5f4f83ceffff7d16f03e68d5d955e128548873ac5e04cb17d4e486",
+  "lien_theorie": "qualification avant classes ; C7 nulls qualifie la lecture ; aucun lien démontré référence 4 ni T_log loi",
+  "statut": "GAIN_HORS_ECHANTILLON_TENU",
+  "colonnes": {
+    "baseline": "log_rms",
+    "traits": [
+      "log_spectral_centroid",
+      "spectral_entropy",
+      "band_ratio_ecg",
+      "hjorth_mobility",
+      "zero_cross_rate",
+      "log_mean_abs_diff"
+    ],
+    "label": "label",
+    "groupe": "groupe",
+    "bloc": "bloc"
+  },
+  "effectifs": {
+    "calibration": {
+      "n": 2400,
+      "groupes": 2284,
+      "positifs": 1200
+    },
+    "reserve": {
+      "n": 1088,
+      "groupes": 1031,
+      "positifs": 489
+    }
+  },
+  "construction": {
+    "directions_traits_calibration": {
+      "log_spectral_centroid": -1,
+      "spectral_entropy": -1,
+      "band_ratio_ecg": -1,
+      "hjorth_mobility": -1,
+      "zero_cross_rate": 1,
+      "log_mean_abs_diff": 1
+    },
+    "auc_traits_calibration": {
+      "log_spectral_centroid": 0.4374875,
+      "spectral_entropy": 0.42446944444444445,
+      "band_ratio_ecg": 0.42884791666666666,
+      "hjorth_mobility": 0.47152222222222223,
+      "zero_cross_rate": 0.6421559027777778,
+      "log_mean_abs_diff": 0.5941381944444445
+    },
+    "moyennes_calibration": {
+      "log_spectral_centroid": 2.2078175680501264,
+      "spectral_entropy": 0.7217477070070297,
+      "band_ratio_ecg": 0.40807430325465255,
+      "hjorth_mobility": 0.6451712402293865,
+      "zero_cross_rate": 0.08572405739072406,
+      "log_mean_abs_diff": -1.3777501237678256
+    },
+    "ecarts_types_calibration": {
+      "log_spectral_centroid": 0.2702722490993227,
+      "spectral_entropy": 0.07601293136436146,
+      "band_ratio_ecg": 0.11856116383798364,
+      "hjorth_mobility": 0.1476653415858788,
+      "zero_cross_rate": 0.03255150798810221,
+      "log_mean_abs_diff": 0.26848830062888024
+    },
+    "residualisation_ols": {
+      "a": -0.7768779516360163,
+      "b": -0.3657586379771701
+    },
+    "direction_baseline": -1,
+    "z_baseline": {
+      "mu": -2.124018057188048,
+      "sd": 0.4058920667771773
+    },
+    "z_residu": {
+      "mu": 6.454096516487577e-16,
+      "sd": 0.4836977237606025
+    },
+    "l2": 1.0,
+    "regle": "tout appris sur calibration seulement ; réservé jamais vu"
+  },
+  "modeles": {
+    "A_baseline_seule": {
+      "coefficients": [
+        -0.0018401087695779975,
+        -0.8311953404484524
+      ],
+      "iterations": 5,
+      "objectif": 1497.005450337925,
+      "norme_gradient_max": 8.223421943398534e-13
+    },
+    "B_baseline_plus_residu": {
+      "coefficients": [
+        0.009059899731131684,
+        -0.8648098766214345,
+        0.4411572423494768
+      ],
+      "iterations": 6,
+      "objectif": 1450.1809876623802,
+      "norme_gradient_max": 3.388400671155978e-13
+    },
+    "C_baseline_plus_traits": {
+      "coefficients": [
+        0.026660305492591456,
+        -0.898359175077904,
+        -0.06144776554691966,
+        -0.20132442825113536,
+        -0.030214894675033802,
+        -0.00990256908514464,
+        0.9142140429242372,
+        -0.7465994321271157
+      ],
+      "iterations": 6,
+      "objectif": 1403.5522049269373,
+      "norme_gradient_max": 3.219646771412954e-13
+    }
+  },
+  "auc_calibration": {
+    "auc_A_baseline_seule": 0.7132895833333334,
+    "auc_B_baseline_plus_residu": 0.7355520833333333,
+    "auc_C_baseline_plus_traits": 0.7559069444444444,
+    "auc_baseline_dirigee": 0.7132895833333334,
+    "auc_structure": 0.6580125,
+    "auc_residu": 0.5930243055555555,
+    "gain_B_moins_A": 0.022262499999999963,
+    "gain_C_moins_A": 0.04261736111111103
+  },
+  "auc_reserve": {
+    "auc_A_baseline_seule": 0.6823437836066245,
+    "auc_B_baseline_plus_residu": 0.715923949595611,
+    "auc_C_baseline_plus_traits": 0.7383949390770576,
+    "auc_baseline_dirigee": 0.6823437836066245,
+    "auc_structure": 0.6726309356767073,
+    "auc_residu": 0.6249304396215916,
+    "gain_B_moins_A": 0.0335801659889865,
+    "gain_C_moins_A": 0.056051155470433045
+  },
+  "hors_echantillon": {
+    "gain_auc_B_moins_A": 0.0335801659889865,
+    "gain_min_declare": 0.03,
+    "gain_min_provenance": "seuil déclaré par l'appelant, convention d'évaluation, pas constante physique",
+    "score_jamais_seul": true,
+    "modele_C_secondaire_jamais_porte": true
+  },
+  "limites": "gain descriptif hors échantillon sous baseline, traits, découpage et groupe déclarés ; ne démontre ni régime, ni causalité, ni généralisation hors du périmètre mesuré",
+  "source": "checkpoints/apport_confirmation_ptbxl/evaluation_apport.csv",
+  "provenance": "fichier fourni par l'appelant ; rôles des colonnes, baseline, traits, découpage et groupe déclarés par l'appelant ; aucune donnée embarquée",
+  "qualification_gouvernance": {
+    "version": "2.13.0-universel-propre-apport-structure",
+    "lieu_logique": "avant C1-C5, apres la donnee",
+    "qualifie": true,
+    "raisons": [],
+    "avertissements": [],
+    "checks": [
+      {
+        "contrat": "support",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "n": 3488,
+          "n_finis": 3488,
+          "colonne": "log_rms",
+          "n_finis_toutes_colonnes": 34880,
+          "n_cellules": 34880,
+          "colonnes_non_finies": [],
+          "constant": false,
+          "resolution": {
+            "span": 3.341280772750592,
+            "resolution_declared": null,
+            "numerical_ulps": 32.0,
+            "representation_floor": 1.4210854715202004e-14,
+            "effective_floor": 1.4210854715202004e-14,
+            "unresolved": false,
+            "resolution_source": "representation_only"
+          },
+          "resolution_statut": "resolved_or_constant"
+        }
+      },
+      {
+        "contrat": "integrite_source",
+        "ok": true,
+        "bloquant": false,
+        "detail": {
+          "verified": true,
+          "expected": "01b2eef9a67c06bd4d72b99ca4f8a1942297309010ff8d8658a00443fc8602f6",
+          "canonical_sha256": "01b2eef9a67c06bd4d72b99ca4f8a1942297309010ff8d8658a00443fc8602f6",
+          "canonicalization": "only SCEAU_SHA256 digits zeroed",
+          "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+        }
+      },
+      {
+        "contrat": "contrat_nul",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "family": "none",
+          "n_requested": 0,
+          "seed": 0,
+          "alpha": 0.05,
+          "exchangeability": "undeclared",
+          "null_kinds": [],
+          "exchangeability_empirically_verified": false,
+          "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+          "p_resolution": null
+        }
+      },
+      {
+        "contrat": "temps_unites",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "order": "undeclared",
+          "dt": null,
+          "clock_provenance": null,
+          "clock_verified": false,
+          "physical_qualification": "NOT_ESTABLISHED"
+        }
+      },
+      {
+        "contrat": "selection_prospective",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "scope": "RETROSPECTIVE_FULL_INPUT",
+          "start_index": 0,
+          "end_index_exclusive": 3488,
+          "n_selected_slots": 3488,
+          "suffix_numeric_conversion": "NOT_APPLICABLE",
+          "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+          "causal_qualification": "NOT_ESTABLISHED",
+          "physical_qualification": "NOT_ESTABLISHED"
+        }
+      },
+      {
+        "contrat": "fenetre_theiler",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+          "samples": null
+        }
+      },
+      {
+        "contrat": "support_D2",
+        "ok": true,
+        "bloquant": false,
+        "detail": {
+          "status": "AVAILABLE_DESCRIPTIVE",
+          "value": null,
+          "pairs_eligible_directed": 12148710
+        }
+      }
+    ],
+    "anciens_contrats_dormants": [
+      "--s55-axis",
+      "--s55-spectrum",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s57-multiflux",
+      "--prospective"
+    ],
+    "aucun_verdict_regime": true
+  },
+  "version_moteur": null,
+  "version": "2.13.0-universel-propre-apport-structure",
+  "version_monolithe": "2.13.0-universel-propre-apport-structure",
+  "monolithe_sha256": "5bf2c5033cc38e98f9c324c3fd3c585f808ca9c554a5ab958b524691fc9d7c56",
+  "schema_id": "tlog-clean-apport-structure-v1",
+  "schema_classes": {
+    "apport_structure": "baseline declaree obligatoire, residu de structure appris calibration seulement, gain hors echantillon, groupe obligatoire fuite refusee, jamais verdict"
+  },
+  "calibrations_provenance": {
+    "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+    },
+    "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+    },
+    "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+    },
+    "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+    },
+    "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+    }
+  },
+  "contrat_route_effectif": {
+    "route": "--apport-structure",
+    "schema_id": "tlog-clean-apport-structure-v1",
+    "arguments_effectifs": {
+      "--input": "checkpoints/apport_confirmation_ptbxl/evaluation_apport.csv",
+      "--baseline": "log_rms",
+      "--traits": "log_spectral_centroid,spectral_entropy,band_ratio_ecg,hjorth_mobility,zero_cross_rate,log_mean_abs_diff",
+      "--label": "label",
+      "--groupe": "groupe",
+      "--bloc": "bloc",
+      "--gain-min": 0.03,
+      "--l2": 1.0,
+      "--output": "checkpoints/apport_confirmation_ptbxl/apport_structure_monolithe.json",
+      "--order": "undeclared",
+      "--exchangeability": "undeclared"
+    },
+    "flags": [
+      "--enable-apport-structure"
+    ],
+    "n_null_effectif_max_par_type": 0,
+    "types_nuls_effectifs": [],
+    "ordre_declare": "undeclared",
+    "echangeabilite_declaree": "undeclared",
+    "allow_abbrev": false,
+    "colonne_effective": "log_rms"
+  }
+}

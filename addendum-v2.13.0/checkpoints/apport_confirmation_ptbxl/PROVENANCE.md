@@ -1,0 +1,3 @@
+# Provenance — confirmation PTB-XL
+
+PTB-XL v1.0.3, Wagner et al., PhysioNet, DOI 10.13026/kfzx-aw45, licence CC BY 4.0. Source https://physionet.org/files/ptb-xl/1.0.3/ . ECG instrumentaux anonymises, derivation II records100. Metadonnees: {"ptbxl_database.csv": {"octets": 6594879, "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b"}, "scp_statements.csv": {"octets": 9720, "sha256": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f"}}. Bruts .hea/.dat telecharges, haches ligne a ligne dans fenetres.csv, non conserves ni redistribues dans l'addendum. Traits derives publies avec attribution CC BY 4.0. Etiquettes SCP du jeu, contraste pur MI vs NORM. Aucune clinique.
