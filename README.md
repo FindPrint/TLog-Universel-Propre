@@ -44,6 +44,7 @@ Sorties attendues, dépannage et exemple CSV minimal : [docs/REPRODUCTION.md](do
 | v2.12.1 | Réel difficile, transversal structure, consolidation | Réel difficile RAVDESS gain −0,135 non tenu ; transversal structure EEGMMIDB gain −0,009 non tenu ; consolidation lecteur externe |
 | v2.13.0 | Trois portes + confirmation PTB-XL + route apport-structure opt-in | EmoDB gain +0,221 (4 acteurs réservés) ; latéralisation +0,065 ; amplitude faible synthétique tenue (trop facile) ; PTB-XL gain +0,0336 > 0,03 tenu de justesse, 1 031 patients réservés, aucune clinique |
 | v2.14.0 | Garde confondants obligatoire + WISDM, âge PTB-XL, latéralisation BNCI, Parkinsons, multi-capteurs | WISDM gain +0,083 tenu (IC inclut 0) ; âge PTB-XL gain ajusté +0,009 ; latéralisation BNCI poolé +0,039, par sujet faible ; gains avec confondants Parkinsons +0,010 et multi-capteurs +0,0005 non tenus ; aucune clinique |
+| v2.14.1 | Atlas 29 réactions + paires opposées réel neuf + ordre calibré | Atlas synthétique: paires opposées 32/48 tenues, signes 35/51, ordre Spearman 0,096 non tenu ; réel MHEALTH (5 sujets réservés): paires 73/240 = 0,304 non tenues, ordre calibré Spearman 1,0 mais dégénéré (onsets presque tous dès la marche) ; aucune intégration, monolithe 2.14.0 inchangé |
 
 Chaque addendum contient README, PROVENANCE, rapports, protocoles gelés, runners, résultats/checkpoints et `MANIFEST_SHA256.txt` quand applicable. Les Releases GitHub portent le zip complet et son SHA-256.
 
