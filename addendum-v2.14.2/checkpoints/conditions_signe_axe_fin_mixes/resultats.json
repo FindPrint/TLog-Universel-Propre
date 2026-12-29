@@ -1,0 +1,1660 @@
+{
+ "protocole_sha256": "a268a0f239168ab4080acb13c3a3508a4204e91482b2200357adefbb5c487551",
+ "n_batteries_conditions": 576,
+ "porte_A_conditions_signe": {
+  "evaluable": 1024,
+  "couvert": 966,
+  "correct": 470,
+  "baseline_correct_couvert": 559,
+  "couverture": 0.943359375,
+  "exactitude": 0.4865424430641822,
+  "baseline": 0.5786749482401656,
+  "gain": -0.09213250517598343,
+  "tenue": false
+ },
+ "par_famille_A": {
+  "C2_rugosite": {
+   "evaluable": 307,
+   "couvert": 307,
+   "correct": 167,
+   "baseline_correct_couvert": 190,
+   "couverture": 1.0,
+   "exactitude": 0.5439739413680782,
+   "baseline": 0.6188925081433225,
+   "gain": -0.07491856677524433
+  },
+  "C3_transition": {
+   "evaluable": 153,
+   "couvert": 114,
+   "correct": 57,
+   "baseline_correct_couvert": 50,
+   "couverture": 0.7450980392156863,
+   "exactitude": 0.5,
+   "baseline": 0.43859649122807015,
+   "gain": 0.06140350877192985
+  },
+  "C5_complexite": {
+   "evaluable": 169,
+   "couvert": 155,
+   "correct": 78,
+   "baseline_correct_couvert": 96,
+   "couverture": 0.9171597633136095,
+   "exactitude": 0.5032258064516129,
+   "baseline": 0.6193548387096774,
+   "gain": -0.11612903225806459
+  },
+  "C6_chaos": {
+   "evaluable": 395,
+   "couvert": 390,
+   "correct": 168,
+   "baseline_correct_couvert": 223,
+   "couverture": 0.9873417721518988,
+   "exactitude": 0.4307692307692308,
+   "baseline": 0.5717948717948718,
+   "gain": -0.14102564102564097
+  }
+ },
+ "par_estimateur_A": {
+  "Higuchi": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 45,
+   "n_res_reactif": 48,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "lag1",
+    "seuil": 0.3079733387417974,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.9777777777777777
+   },
+   "abstention": false,
+   "correct_reserve": 26,
+   "baseline_correct_reserve": 30
+  },
+  "Katz": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 45,
+   "n_res_reactif": 43,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.42378770494501816,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 1.0
+   },
+   "abstention": false,
+   "correct_reserve": 12,
+   "baseline_correct_reserve": 43
+  },
+  "Petrosian": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 38,
+   "n_res_reactif": 45,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.4231460232363367,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.9210526315789473
+   },
+   "abstention": false,
+   "correct_reserve": 34,
+   "baseline_correct_reserve": 23
+  },
+  "Sevcik": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 43,
+   "n_res_reactif": 42,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.42378770494501816,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 1.0
+   },
+   "abstention": false,
+   "correct_reserve": 20,
+   "baseline_correct_reserve": 33
+  },
+  "BoxCounting": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 39,
+   "n_res_reactif": 37,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.7474276347103597,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.7692307692307693
+   },
+   "abstention": false,
+   "correct_reserve": 16,
+   "baseline_correct_reserve": 15
+  },
+  "DFA_Dim": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 45,
+   "n_res_reactif": 45,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "periodicite",
+    "seuil": 0.4015776574364526,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8
+   },
+   "abstention": false,
+   "correct_reserve": 26,
+   "baseline_correct_reserve": 14
+  },
+  "PermutationEntropy": {
+   "famille": "C2_rugosite",
+   "n_cal_reactif": 42,
+   "n_res_reactif": 47,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "entropie_spectrale",
+    "seuil": 0.7305758726358917,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8571428571428571
+   },
+   "abstention": false,
+   "correct_reserve": 33,
+   "baseline_correct_reserve": 32
+  },
+  "CorrelationD2": {
+   "famille": "C3_transition",
+   "n_cal_reactif": 3,
+   "n_res_reactif": 4,
+   "majoritaire_cal": 1,
+   "souche": null,
+   "abstention": true,
+   "correct_reserve": null,
+   "baseline_correct_reserve": null
+  },
+  "InformationD1": {
+   "famille": "C3_transition",
+   "n_cal_reactif": 47,
+   "n_res_reactif": 38,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "periodicite",
+    "seuil": 0.22200643021126876,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8297872340425532
+   },
+   "abstention": false,
+   "correct_reserve": 23,
+   "baseline_correct_reserve": 14
+  },
+  "TwoNN": {
+   "famille": "C3_transition",
+   "n_cal_reactif": 36,
+   "n_res_reactif": 39,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.4777816603316844,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.7222222222222222
+   },
+   "abstention": false,
+   "correct_reserve": 18,
+   "baseline_correct_reserve": 26
+  },
+  "VisibilityGraph": {
+   "famille": "C3_transition",
+   "n_cal_reactif": 38,
+   "n_res_reactif": 35,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.10662107723082281,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.6052631578947368
+   },
+   "abstention": true,
+   "correct_reserve": null,
+   "baseline_correct_reserve": null
+  },
+  "FisherInfo": {
+   "famille": "C3_transition",
+   "n_cal_reactif": 38,
+   "n_res_reactif": 37,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.37115032469496445,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8157894736842105
+   },
+   "abstention": false,
+   "correct_reserve": 16,
+   "baseline_correct_reserve": 10
+  },
+  "LevinaBickel": {
+   "famille": "C5_complexite",
+   "n_cal_reactif": 37,
+   "n_res_reactif": 38,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.47578340348639037,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8918918918918919
+   },
+   "abstention": false,
+   "correct_reserve": 17,
+   "baseline_correct_reserve": 26
+  },
+  "PCAIntrinsic95": {
+   "famille": "C5_complexite",
+   "n_cal_reactif": 22,
+   "n_res_reactif": 23,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "periodicite",
+    "seuil": 0.792897305277148,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.9090909090909091
+   },
+   "abstention": false,
+   "correct_reserve": 18,
+   "baseline_correct_reserve": 15
+  },
+  "LocalPCA": {
+   "famille": "C5_complexite",
+   "n_cal_reactif": 9,
+   "n_res_reactif": 14,
+   "majoritaire_cal": -1,
+   "souche": null,
+   "abstention": true,
+   "correct_reserve": null,
+   "baseline_correct_reserve": null
+  },
+  "GraphDimension": {
+   "famille": "C5_complexite",
+   "n_cal_reactif": 36,
+   "n_res_reactif": 35,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.420217716566212,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.6944444444444444
+   },
+   "abstention": false,
+   "correct_reserve": 13,
+   "baseline_correct_reserve": 23
+  },
+  "MFA_Dim": {
+   "famille": "C5_complexite",
+   "n_cal_reactif": 16,
+   "n_res_reactif": 15,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "periodicite",
+    "seuil": 0.942278975358426,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.6875
+   },
+   "abstention": false,
+   "correct_reserve": 7,
+   "baseline_correct_reserve": 10
+  },
+  "LZ76_Witness": {
+   "famille": "C5_complexite",
+   "n_cal_reactif": 43,
+   "n_res_reactif": 44,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "entropie_spectrale",
+    "seuil": 0.9047372086126236,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.9534883720930233
+   },
+   "abstention": false,
+   "correct_reserve": 23,
+   "baseline_correct_reserve": 22
+  },
+  "SpectralBeta": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 41,
+   "n_res_reactif": 45,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "entropie_spectrale",
+    "seuil": 0.8699083246638001,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.8780487804878049
+   },
+   "abstention": false,
+   "correct_reserve": 19,
+   "baseline_correct_reserve": 22
+  },
+  "SpectralR2": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 42,
+   "n_res_reactif": 43,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "entropie_spectrale",
+    "seuil": 0.8699083246638001,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.8095238095238095
+   },
+   "abstention": false,
+   "correct_reserve": 11,
+   "baseline_correct_reserve": 13
+  },
+  "SpectralDimension": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 2,
+   "n_res_reactif": 5,
+   "majoritaire_cal": 1,
+   "souche": null,
+   "abstention": true,
+   "correct_reserve": null,
+   "baseline_correct_reserve": null
+  },
+  "SpectralDimensionBruteInfo": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 41,
+   "n_res_reactif": 45,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "entropie_spectrale",
+    "seuil": 0.8699083246638001,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8780487804878049
+   },
+   "abstention": false,
+   "correct_reserve": 19,
+   "baseline_correct_reserve": 22
+  },
+  "Hurst": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 45,
+   "n_res_reactif": 45,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "periodicite",
+    "seuil": 0.4015776574364526,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.8
+   },
+   "abstention": false,
+   "correct_reserve": 26,
+   "baseline_correct_reserve": 14
+  },
+  "HurstRS_Raw": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 45,
+   "n_res_reactif": 45,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.42378770494501816,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.8444444444444444
+   },
+   "abstention": false,
+   "correct_reserve": 7,
+   "baseline_correct_reserve": 42
+  },
+  "SampleEn": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 43,
+   "n_res_reactif": 38,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "periodicite",
+    "seuil": 0.08272447476142686,
+    "signe_gauche": -1,
+    "signe_droite": 1,
+    "acc_cal": 0.8837209302325582
+   },
+   "abstention": false,
+   "correct_reserve": 20,
+   "baseline_correct_reserve": 17
+  },
+  "MaxLyapunov": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 42,
+   "n_res_reactif": 41,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "entropie_spectrale",
+    "seuil": 0.8965273945747602,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.8809523809523809
+   },
+   "abstention": false,
+   "correct_reserve": 31,
+   "baseline_correct_reserve": 32
+  },
+  "MultifractalDeltaAlpha": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 43,
+   "n_res_reactif": 45,
+   "majoritaire_cal": 1,
+   "souche": {
+    "feature": "lag1",
+    "seuil": 0.3079733387417974,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.7674418604651163
+   },
+   "abstention": false,
+   "correct_reserve": 16,
+   "baseline_correct_reserve": 33
+  },
+  "SingularityFmax": {
+   "famille": "C6_chaos",
+   "n_cal_reactif": 45,
+   "n_res_reactif": 43,
+   "majoritaire_cal": -1,
+   "souche": {
+    "feature": "bruit_mesure",
+    "seuil": 0.49474820231470223,
+    "signe_gauche": 1,
+    "signe_droite": -1,
+    "acc_cal": 0.7555555555555555
+   },
+   "abstention": false,
+   "correct_reserve": 19,
+   "baseline_correct_reserve": 28
+  }
+ },
+ "porte_B_axe_fin": {
+  "labels": [
+   3,
+   2,
+   1,
+   4,
+   5,
+   10,
+   11
+  ],
+  "n_batteries": 280,
+  "zip_sha256": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+  "url": "https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+  "n_estimateurs": 26,
+  "spearman": 0.6496316982546924,
+  "onsets_distincts_reserve": 5,
+  "part_modale_reserve": 0.7692307692307693,
+  "erreur_absolue_mediane_onset": 0.0,
+  "onset_calibration": {
+   "Higuchi": 3.0,
+   "Katz": 3.0,
+   "Petrosian": 3.0,
+   "Sevcik": 3.0,
+   "BoxCounting": 3.0,
+   "DFA_Dim": 3.0,
+   "PermutationEntropy": 3.0,
+   "InformationD1": 3.0,
+   "TwoNN": 3.0,
+   "VisibilityGraph": 1.0,
+   "FisherInfo": 3.0,
+   "LevinaBickel": 3.0,
+   "PCAIntrinsic95": 3.0,
+   "LocalPCA": 3.0,
+   "GraphDimension": 4.0,
+   "MFA_Dim": 3.0,
+   "LZ76_Witness": 3.0,
+   "SpectralBeta": 1.0,
+   "SpectralR2": 1.0,
+   "SpectralDimensionBruteInfo": 1.0,
+   "Hurst": 3.0,
+   "HurstRS_Raw": 1.0,
+   "SampleEn": 3.0,
+   "MaxLyapunov": 3.0,
+   "MultifractalDeltaAlpha": 3.0,
+   "SingularityFmax": 3.0
+  },
+  "onset_reserve": {
+   "Higuchi": 3.0,
+   "Katz": 3.0,
+   "Petrosian": 3.0,
+   "Sevcik": 3.0,
+   "BoxCounting": 3.0,
+   "DFA_Dim": 3.0,
+   "PermutationEntropy": 3.0,
+   "InformationD1": 3.0,
+   "TwoNN": 3.0,
+   "VisibilityGraph": 1.0,
+   "FisherInfo": 3.0,
+   "LevinaBickel": 3.0,
+   "PCAIntrinsic95": 3.0,
+   "LocalPCA": 3.0,
+   "GraphDimension": 4.0,
+   "MFA_Dim": 3.0,
+   "LZ76_Witness": 3.0,
+   "SpectralBeta": 2.0,
+   "SpectralR2": 1.0,
+   "SpectralDimensionBruteInfo": 2.0,
+   "Hurst": 3.0,
+   "HurstRS_Raw": 5.0,
+   "SampleEn": 3.0,
+   "MaxLyapunov": 3.0,
+   "MultifractalDeltaAlpha": 3.0,
+   "SingularityFmax": 3.0
+  },
+  "tenue": false
+ },
+ "porte_C_mixes_conditionnes": {
+  "paires_strates_selectionnees": 120,
+  "cellules_reserve_evaluables": 1469,
+  "opposees_reserve": 976,
+  "proportion": 0.6643975493533015,
+  "hors_strate_proportion": 0.6036476868327402,
+  "hors_strate_evaluables": 4496,
+  "detail": [
+   {
+    "a": "Higuchi",
+    "b": "InformationD1",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "Higuchi",
+    "b": "InformationD1",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 9,
+    "n_reserve": 3,
+    "opposees_reserve": 0
+   },
+   {
+    "a": "Higuchi",
+    "b": "GraphDimension",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 13,
+    "n_reserve": 13,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "Higuchi",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 12,
+    "n_reserve": 8,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "Higuchi",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 10,
+    "opposees_cal": 8,
+    "n_reserve": 22,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "Higuchi",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 12,
+    "n_reserve": 7,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "Higuchi",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 13,
+    "opposees_cal": 10,
+    "n_reserve": 21,
+    "opposees_reserve": 15
+   },
+   {
+    "a": "Higuchi",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "Higuchi",
+    "b": "Hurst",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 13,
+    "n_reserve": 20,
+    "opposees_reserve": 17
+   },
+   {
+    "a": "Higuchi",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 13,
+    "opposees_cal": 11,
+    "n_reserve": 9,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "Higuchi",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 11
+   },
+   {
+    "a": "Higuchi",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 16,
+    "n_reserve": 22,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "Katz",
+    "b": "InformationD1",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "Katz",
+    "b": "InformationD1",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 10,
+    "n_reserve": 3,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "Katz",
+    "b": "GraphDimension",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 13,
+    "n_reserve": 11,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "Katz",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 13,
+    "opposees_cal": 12,
+    "n_reserve": 7,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "Katz",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 10,
+    "opposees_cal": 8,
+    "n_reserve": 19,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "Katz",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 13,
+    "opposees_cal": 12,
+    "n_reserve": 6,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "Katz",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 13,
+    "opposees_cal": 10,
+    "n_reserve": 19,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "Katz",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "Katz",
+    "b": "Hurst",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 13,
+    "n_reserve": 18,
+    "opposees_reserve": 13
+   },
+   {
+    "a": "Katz",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 13,
+    "opposees_cal": 13,
+    "n_reserve": 7,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "Katz",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 13
+   },
+   {
+    "a": "Katz",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 16,
+    "n_reserve": 19,
+    "opposees_reserve": 13
+   },
+   {
+    "a": "Petrosian",
+    "b": "InformationD1",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "Petrosian",
+    "b": "GraphDimension",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 14,
+    "opposees_cal": 12,
+    "n_reserve": 12,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "Petrosian",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "Petrosian",
+    "b": "Hurst",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 14,
+    "opposees_cal": 11,
+    "n_reserve": 19,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "Petrosian",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "Petrosian",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 15,
+    "n_reserve": 21,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "Sevcik",
+    "b": "BoxCounting",
+    "strate": "bruitpos_perbas",
+    "n_cal": 10,
+    "opposees_cal": 8,
+    "n_reserve": 5,
+    "opposees_reserve": 5
+   },
+   {
+    "a": "Sevcik",
+    "b": "InformationD1",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 11,
+    "opposees_reserve": 11
+   },
+   {
+    "a": "Sevcik",
+    "b": "GraphDimension",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 14,
+    "opposees_cal": 12,
+    "n_reserve": 13,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "Sevcik",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 12,
+    "n_reserve": 5,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "Sevcik",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 21,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "Sevcik",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 12,
+    "n_reserve": 4,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "Sevcik",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 12,
+    "opposees_cal": 9,
+    "n_reserve": 20,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "Sevcik",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 13,
+    "opposees_reserve": 11
+   },
+   {
+    "a": "Sevcik",
+    "b": "Hurst",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 14,
+    "opposees_cal": 12,
+    "n_reserve": 19,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "Sevcik",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 12,
+    "n_reserve": 6,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "Sevcik",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 13,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "Sevcik",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 15,
+    "n_reserve": 20,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "BoxCounting",
+    "b": "InformationD1",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 10,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "BoxCounting",
+    "b": "SampleEn",
+    "strate": "bruitpos_perbas",
+    "n_cal": 10,
+    "opposees_cal": 9,
+    "n_reserve": 6,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "BoxCounting",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "PCAIntrinsic95",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 6,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "PCAIntrinsic95",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 11,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 9,
+    "n_reserve": 8,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 9,
+    "n_reserve": 7,
+    "opposees_reserve": 5
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "Hurst",
+    "strate": "bruitpos_perbas",
+    "n_cal": 13,
+    "opposees_cal": 13,
+    "n_reserve": 9,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "Hurst",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 16,
+    "n_reserve": 20,
+    "opposees_reserve": 20
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 13,
+    "opposees_cal": 10,
+    "n_reserve": 9,
+    "opposees_reserve": 4
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 13,
+    "n_reserve": 19,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "DFA_Dim",
+    "b": "SingularityFmax",
+    "strate": "bruitpos_perbas",
+    "n_cal": 11,
+    "opposees_cal": 9,
+    "n_reserve": 4,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "InformationD1",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 3,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "InformationD1",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 13,
+    "n_reserve": 21,
+    "opposees_reserve": 13
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "VisibilityGraph",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 11,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "SpectralBeta",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 8,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "SpectralR2",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 14,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "PermutationEntropy",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 7,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "InformationD1",
+    "b": "TwoNN",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "InformationD1",
+    "b": "LevinaBickel",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "InformationD1",
+    "b": "LevinaBickel",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 3,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "InformationD1",
+    "b": "PCAIntrinsic95",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 11,
+    "opposees_reserve": 11
+   },
+   {
+    "a": "InformationD1",
+    "b": "MFA_Dim",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 8,
+    "n_reserve": 10,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "InformationD1",
+    "b": "LZ76_Witness",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 3,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "InformationD1",
+    "b": "LZ76_Witness",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 17,
+    "opposees_cal": 17,
+    "n_reserve": 18,
+    "opposees_reserve": 16
+   },
+   {
+    "a": "InformationD1",
+    "b": "SampleEn",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 10,
+    "n_reserve": 2,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "InformationD1",
+    "b": "SampleEn",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 14,
+    "opposees_cal": 12,
+    "n_reserve": 16,
+    "opposees_reserve": 13
+   },
+   {
+    "a": "InformationD1",
+    "b": "MaxLyapunov",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 15,
+    "opposees_cal": 12,
+    "n_reserve": 19,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "InformationD1",
+    "b": "SingularityFmax",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "TwoNN",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 14,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "VisibilityGraph",
+    "b": "GraphDimension",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 6,
+    "n_reserve": 13,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "VisibilityGraph",
+    "b": "LZ76_Witness",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 12,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 4
+   },
+   {
+    "a": "VisibilityGraph",
+    "b": "HurstRS_Raw",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 13,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "VisibilityGraph",
+    "b": "SampleEn",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 10,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 4
+   },
+   {
+    "a": "FisherInfo",
+    "b": "GraphDimension",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 13,
+    "opposees_cal": 11,
+    "n_reserve": 11,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "GraphDimension",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 11,
+    "opposees_cal": 9,
+    "n_reserve": 10,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 5,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 6,
+    "n_reserve": 15,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 4,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 10,
+    "opposees_cal": 9,
+    "n_reserve": 15,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 6,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 10,
+    "opposees_cal": 8,
+    "n_reserve": 6,
+    "opposees_reserve": 4
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 9
+   },
+   {
+    "a": "LevinaBickel",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 12,
+    "opposees_cal": 10,
+    "n_reserve": 16,
+    "opposees_reserve": 12
+   },
+   {
+    "a": "PCAIntrinsic95",
+    "b": "SpectralBeta",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 8,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "PCAIntrinsic95",
+    "b": "SpectralR2",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 7,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "GraphDimension",
+    "b": "SingularityFmax",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 14,
+    "n_reserve": 13,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "MFA_Dim",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 6,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "MFA_Dim",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 7,
+    "n_reserve": 12,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "LZ76_Witness",
+    "b": "SpectralBeta",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "LZ76_Witness",
+    "b": "SpectralBeta",
+    "strate": "bruitpos_perbas",
+    "n_cal": 10,
+    "opposees_cal": 9,
+    "n_reserve": 7,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "LZ76_Witness",
+    "b": "SpectralR2",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "LZ76_Witness",
+    "b": "SpectralR2",
+    "strate": "bruitpos_perbas",
+    "n_cal": 10,
+    "opposees_cal": 9,
+    "n_reserve": 6,
+    "opposees_reserve": 2
+   },
+   {
+    "a": "LZ76_Witness",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 10,
+    "opposees_cal": 9,
+    "n_reserve": 8,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "SpectralDimensionBruteInfo",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "SpectralDimensionBruteInfo",
+    "strate": "bruitpos_perbas",
+    "n_cal": 14,
+    "opposees_cal": 14,
+    "n_reserve": 8,
+    "opposees_reserve": 8
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "SpectralDimensionBruteInfo",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 11,
+    "opposees_cal": 11,
+    "n_reserve": 22,
+    "opposees_reserve": 22
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "HurstRS_Raw",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 4
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "SampleEn",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "SampleEn",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 8,
+    "opposees_cal": 7,
+    "n_reserve": 16,
+    "opposees_reserve": 11
+   },
+   {
+    "a": "SpectralBeta",
+    "b": "MaxLyapunov",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 13,
+    "opposees_reserve": 5
+   },
+   {
+    "a": "SpectralR2",
+    "b": "SpectralDimensionBruteInfo",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 14,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "SpectralR2",
+    "b": "SpectralDimensionBruteInfo",
+    "strate": "bruitpos_perbas",
+    "n_cal": 14,
+    "opposees_cal": 14,
+    "n_reserve": 7,
+    "opposees_reserve": 7
+   },
+   {
+    "a": "SpectralR2",
+    "b": "SpectralDimensionBruteInfo",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 11,
+    "opposees_cal": 10,
+    "n_reserve": 21,
+    "opposees_reserve": 14
+   },
+   {
+    "a": "SpectralR2",
+    "b": "Hurst",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "SpectralR2",
+    "b": "SampleEn",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 14,
+    "opposees_reserve": 10
+   },
+   {
+    "a": "SpectralR2",
+    "b": "MaxLyapunov",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 8,
+    "n_reserve": 13,
+    "opposees_reserve": 5
+   },
+   {
+    "a": "SpectralR2",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 5
+   },
+   {
+    "a": "SpectralDimensionBruteInfo",
+    "b": "Hurst",
+    "strate": "bruitpos_perbas",
+    "n_cal": 12,
+    "opposees_cal": 9,
+    "n_reserve": 8,
+    "opposees_reserve": 6
+   },
+   {
+    "a": "SpectralDimensionBruteInfo",
+    "b": "HurstRS_Raw",
+    "strate": "bruitpos_perbas",
+    "n_cal": 14,
+    "opposees_cal": 13,
+    "n_reserve": 8,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "Hurst",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 7,
+    "opposees_reserve": 5
+   },
+   {
+    "a": "Hurst",
+    "b": "SingularityFmax",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 16,
+    "opposees_cal": 13,
+    "n_reserve": 20,
+    "opposees_reserve": 17
+   },
+   {
+    "a": "MaxLyapunov",
+    "b": "MultifractalDeltaAlpha",
+    "strate": "bruitpos_perbas",
+    "n_cal": 8,
+    "opposees_cal": 6,
+    "n_reserve": 6,
+    "opposees_reserve": 3
+   },
+   {
+    "a": "MultifractalDeltaAlpha",
+    "b": "SingularityFmax",
+    "strate": "bruit0_perhaut",
+    "n_cal": 9,
+    "opposees_cal": 7,
+    "n_reserve": 14,
+    "opposees_reserve": 11
+   },
+   {
+    "a": "MultifractalDeltaAlpha",
+    "b": "SingularityFmax",
+    "strate": "bruitpos_perbas",
+    "n_cal": 9,
+    "opposees_cal": 9,
+    "n_reserve": 4,
+    "opposees_reserve": 1
+   },
+   {
+    "a": "MultifractalDeltaAlpha",
+    "b": "SingularityFmax",
+    "strate": "bruitpos_perhaut",
+    "n_cal": 17,
+    "opposees_cal": 17,
+    "n_reserve": 22,
+    "opposees_reserve": 16
+   }
+  ],
+  "tenue": true
+ },
+ "integration_justifiee": false,
+ "aucune_moyenne_valeurs": true,
+ "verdict_regime": null,
+ "prediction": "NON_DEMONTREE"
+}
