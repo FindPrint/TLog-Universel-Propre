@@ -1,0 +1,431 @@
+{
+  "mode": "apport_structure_opt_in",
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "conclusion_clinique": null,
+  "lecture": "évaluation descriptive gardée, jamais verdict régime ni diagnostic",
+  "input_sha256": "aef18c0a0b4bd686dbda0ce840b71f46d73b9657b75162cdc662292436237b9f",
+  "lien_theorie": "qualification avant classes ; C7 nulls qualifie la lecture ; aucun lien démontré référence 4 ni T_log loi",
+  "statut": "PAS_DE_GAIN_HORS_ECHANTILLON",
+  "colonnes": {
+    "baseline": "HNR",
+    "traits": [
+      "log10_jitter_ppq5",
+      "log10_shimmer_apq11",
+      "log10_nhr",
+      "RPDE",
+      "DFA",
+      "PPE"
+    ],
+    "label": "y",
+    "groupe": "groupe",
+    "bloc": "bloc",
+    "confondants": [
+      "age",
+      "sex",
+      "test_time"
+    ],
+    "declaration_confonduants": "confondants_declares"
+  },
+  "effectifs": {
+    "calibration": {
+      "n": 1400,
+      "groupes": 28,
+      "positifs": 699
+    },
+    "reserve": {
+      "n": 700,
+      "groupes": 14,
+      "positifs": 354
+    }
+  },
+  "construction": {
+    "directions_traits_calibration": {
+      "log10_jitter_ppq5": 1,
+      "log10_shimmer_apq11": 1,
+      "log10_nhr": 1,
+      "RPDE": 1,
+      "DFA": -1,
+      "PPE": 1
+    },
+    "auc_traits_calibration": {
+      "log10_jitter_ppq5": 0.57940424368213,
+      "log10_shimmer_apq11": 0.5973930559041957,
+      "log10_nhr": 0.5690623858416037,
+      "RPDE": 0.58463690742226,
+      "DFA": 0.4412560025632705,
+      "PPE": 0.6149512550025612
+    },
+    "moyennes_calibration": {
+      "log10_jitter_ppq5": -2.6099383198295403,
+      "log10_shimmer_apq11": -1.6482304763982725,
+      "log10_nhr": -1.7581742480854126,
+      "RPDE": 0.5446941785714287,
+      "DFA": 0.6533163571428572,
+      "PPE": 0.21377251714285714
+    },
+    "ecarts_types_calibration": {
+      "log10_jitter_ppq5": 0.23716847137606759,
+      "log10_shimmer_apq11": 0.23276587893075085,
+      "log10_nhr": 0.38569519843901856,
+      "RPDE": 0.09476918313858058,
+      "DFA": 0.07173058069322132,
+      "PPE": 0.08771984336953309
+    },
+    "residualisation_ols": {
+      "a": 3.0695260687589845,
+      "b": -0.13890771219304032
+    },
+    "direction_baseline": -1,
+    "z_baseline": {
+      "mu": 22.097592857142857,
+      "sd": 3.987753714805991
+    },
+    "z_residu": {
+      "mu": -8.83103114444696e-16,
+      "sd": 0.33484681639329705
+    },
+    "z_confonduants": {
+      "age": {
+        "mu": 64.21428571428571,
+        "sd": 9.570628964467812
+      },
+      "sex": {
+        "mu": 0.2857142857142857,
+        "sd": 0.45175395145262565
+      },
+      "test_time": {
+        "mu": 94.07132544285713,
+        "sd": 53.70125762989167
+      }
+    },
+    "residualisation_ajustee_ols": {
+      "coefficients_intercept_baseline_confonduants": [
+        8.011428777749362e-17,
+        -0.5448070268974211,
+        0.08650520065816336,
+        -0.004866008498901897,
+        0.007900209800852855
+      ],
+      "regle": "structure résidualisée sur baseline + confondants déclarés, calibration seulement"
+    },
+    "z_residu_ajuste": {
+      "mu": -8.120488408686859e-17,
+      "sd": 0.3231562529328666
+    },
+    "l2": 1.0,
+    "regle": "tout appris sur calibration seulement ; réservé jamais vu"
+  },
+  "modeles": {
+    "A_baseline_seule": {
+      "coefficients": [
+        -0.0026793352630948026,
+        -0.32867640094663475
+      ],
+      "iterations": 4,
+      "objectif": 952.2310953498384,
+      "norme_gradient_max": 3.3295588508508445e-13
+    },
+    "B_baseline_plus_residu": {
+      "coefficients": [
+        0.00033690970773133424,
+        -0.34965961750802516,
+        0.42118414984266467
+      ],
+      "iterations": 5,
+      "objectif": 923.867295823544,
+      "norme_gradient_max": 2.8188562595232725e-13
+    },
+    "C_baseline_plus_traits": {
+      "coefficients": [
+        0.004514410200345475,
+        0.006808665354828459,
+        0.2612355955661302,
+        0.2117561372802795,
+        -0.38723293035565487,
+        0.2788503133225208,
+        -0.6434307261550853,
+        0.528733834678888
+      ],
+      "iterations": 5,
+      "objectif": 895.8322695931882,
+      "norme_gradient_max": 2.1882495815361835e-13
+    },
+    "A_avec_confonduants": {
+      "coefficients": [
+        -0.021508376389232267,
+        -0.2935157435377018,
+        0.6731474062940176,
+        0.015356281974687214,
+        0.07027170682124931
+      ],
+      "iterations": 5,
+      "objectif": 886.1232742013963,
+      "norme_gradient_max": 5.2554850471508985e-09
+    },
+    "B_avec_confonduants_plus_residu_ajuste": {
+      "coefficients": [
+        -0.0164640854573885,
+        -0.30374219561952637,
+        0.6733189098118882,
+        0.021626198604773855,
+        0.07151119118291384,
+        0.2723297228013849
+      ],
+      "iterations": 5,
+      "objectif": 874.8004410294981,
+      "norme_gradient_max": 8.396061623727746e-14
+    },
+    "C_avec_confonduants_plus_traits": {
+      "coefficients": [
+        -0.015058355819241847,
+        -0.1833623382344478,
+        0.5989176437522348,
+        0.019236178141913807,
+        0.06120654895220784,
+        0.22325400317355093,
+        -0.090297568445665,
+        -0.37802544006666966,
+        0.31572550365160396,
+        -0.47466766397045046,
+        0.4438790021541877
+      ],
+      "iterations": 6,
+      "objectif": 853.6046410995141,
+      "norme_gradient_max": 1.1407541578023483e-13
+    }
+  },
+  "auc_calibration": {
+    "auc_A_baseline_seule": 0.5833287414872276,
+    "auc_B_baseline_plus_residu": 0.6448911120226776,
+    "auc_C_baseline_plus_traits": 0.6841054777662812,
+    "auc_A_avec_confonduants": 0.6999524488825487,
+    "auc_B_avec_confonduants_plus_residu_ajuste": 0.7110014510233694,
+    "auc_C_avec_confonduants_plus_traits": 0.7328974140763552,
+    "auc_baseline_dirigee": 0.5833287414872276,
+    "auc_structure": 0.6291686309563898,
+    "auc_residu": 0.60506041849065,
+    "gain_B_moins_A": 0.061562370535449995,
+    "gain_C_moins_A": 0.10077673627905359,
+    "auc_residu_ajuste": 0.5616195135092112,
+    "gain_sans_confonduants": 0.061562370535449995,
+    "gain_avec_confonduants": 0.011049002140820718,
+    "gain_C_avec_confonduants": 0.03294496519380652
+  },
+  "auc_reserve": {
+    "auc_A_baseline_seule": 0.5671965317919075,
+    "auc_B_baseline_plus_residu": 0.5454589987263643,
+    "auc_C_baseline_plus_traits": 0.576744717677411,
+    "auc_A_avec_confonduants": 0.5019512752686065,
+    "auc_B_avec_confonduants_plus_residu_ajuste": 0.5124016198034029,
+    "auc_C_avec_confonduants_plus_traits": 0.5412053819274354,
+    "auc_baseline_dirigee": 0.5671965317919075,
+    "auc_structure": 0.5532967571274615,
+    "auc_residu": 0.5116586656216322,
+    "gain_B_moins_A": -0.02173753306554327,
+    "gain_C_moins_A": 0.009548185885503435,
+    "auc_residu_ajuste": 0.5408461513340518,
+    "gain_sans_confonduants": -0.02173753306554327,
+    "gain_avec_confonduants": 0.01045034453479643,
+    "gain_C_avec_confonduants": 0.03925410665882889
+  },
+  "hors_echantillon": {
+    "gain_auc_B_moins_A": 0.01045034453479643,
+    "gain_sans_confonduants": -0.02173753306554327,
+    "gain_avec_confonduants": 0.01045034453479643,
+    "difference_avec_moins_sans": 0.0321878776003397,
+    "fraction_gain_retenue_avec_confonduants": -0.4807511737089221,
+    "porte_jugee_sur": "gain_avec_confonduants",
+    "confondants_declares": [
+      "age",
+      "sex",
+      "test_time"
+    ],
+    "aucun_confondu_connu_declare": false,
+    "gain_min_declare": 0.03,
+    "gain_min_provenance": "seuil déclaré par l'appelant, convention d'évaluation, pas constante physique",
+    "score_jamais_seul": true,
+    "modele_C_secondaire_jamais_porte": true
+  },
+  "limites": "gain descriptif hors échantillon sous baseline, traits, confondants, découpage et groupe déclarés ; confondance résiduelle ou non déclarée toujours possible, déclaration aucun confondu connu non vérifiée par le code ; ne démontre ni régime, ni causalité, ni généralisation hors du périmètre mesuré",
+  "source": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/apport_confonduants_terrain_neuf/evaluation_apport.csv",
+  "provenance": "fichier fourni par l'appelant ; rôles des colonnes, baseline, traits, confondants ou déclaration aucun confondu connu, découpage et groupe déclarés par l'appelant ; aucune donnée embarquée",
+  "qualification_gouvernance": {
+    "version": "2.14.0-universel-propre-apport-confonduants",
+    "lieu_logique": "avant C1-C5, apres la donnee",
+    "qualifie": true,
+    "raisons": [],
+    "avertissements": [],
+    "checks": [
+      {
+        "contrat": "support",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "n": 2100,
+          "n_finis": 2100,
+          "colonne": "HNR",
+          "n_finis_toutes_colonnes": 29400,
+          "n_cellules": 29400,
+          "colonnes_non_finies": [],
+          "constant": false,
+          "resolution": {
+            "span": 35.388,
+            "resolution_declared": null,
+            "numerical_ulps": 32.0,
+            "representation_floor": 2.2737367544323206e-13,
+            "effective_floor": 2.2737367544323206e-13,
+            "unresolved": false,
+            "resolution_source": "representation_only"
+          },
+          "resolution_statut": "resolved_or_constant"
+        }
+      },
+      {
+        "contrat": "integrite_source",
+        "ok": true,
+        "bloquant": false,
+        "detail": {
+          "verified": true,
+          "expected": "aac5eca45ea63d8b88af1d444c55d69803d2d49e929b750791d1d8b6594cd159",
+          "canonical_sha256": "aac5eca45ea63d8b88af1d444c55d69803d2d49e929b750791d1d8b6594cd159",
+          "canonicalization": "only SCEAU_SHA256 digits zeroed",
+          "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+        }
+      },
+      {
+        "contrat": "contrat_nul",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "family": "none",
+          "n_requested": 0,
+          "seed": 0,
+          "alpha": 0.05,
+          "exchangeability": "undeclared",
+          "null_kinds": [],
+          "exchangeability_empirically_verified": false,
+          "scope": "Model-relative evidence under stated assumption, not a physical regime test",
+          "p_resolution": null
+        }
+      },
+      {
+        "contrat": "temps_unites",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "order": "undeclared",
+          "dt": null,
+          "clock_provenance": null,
+          "clock_verified": false,
+          "physical_qualification": "NOT_ESTABLISHED"
+        }
+      },
+      {
+        "contrat": "selection_prospective",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "scope": "RETROSPECTIVE_FULL_INPUT",
+          "start_index": 0,
+          "end_index_exclusive": 2100,
+          "n_selected_slots": 2100,
+          "suffix_numeric_conversion": "NOT_APPLICABLE",
+          "interpretation": "RETROSPECTIVE_NO_FUTURE_EXCLUSION",
+          "causal_qualification": "NOT_ESTABLISHED",
+          "physical_qualification": "NOT_ESTABLISHED"
+        }
+      },
+      {
+        "contrat": "fenetre_theiler",
+        "ok": true,
+        "bloquant": true,
+        "detail": {
+          "mode": "HISTORICAL_DEFAULT_UNCHANGED",
+          "samples": null
+        }
+      },
+      {
+        "contrat": "support_D2",
+        "ok": true,
+        "bloquant": false,
+        "detail": {
+          "status": "AVAILABLE_DESCRIPTIVE",
+          "value": null,
+          "pairs_eligible_directed": 4399506
+        }
+      }
+    ],
+    "anciens_contrats_dormants": [
+      "--s55-axis",
+      "--s55-spectrum",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s57-multiflux",
+      "--prospective"
+    ],
+    "aucun_verdict_regime": true
+  },
+  "version_moteur": null,
+  "version": "2.14.0-universel-propre-apport-confonduants",
+  "version_monolithe": "2.14.0-universel-propre-apport-confonduants",
+  "monolithe_sha256": "d74a705bf20c3abb0ff2d310751edd06f815e067f55ff0db83eb4aefabee83d5",
+  "schema_id": "tlog-clean-apport-structure-v1",
+  "schema_classes": {
+    "apport_structure": "baseline declaree obligatoire, confondants declares ou aucun confondu connu explicite refus sinon, residu appris calibration seulement, gains sans/avec cote a cote porte sur gain avec, groupe obligatoire fuite refusee, jamais verdict"
+  },
+  "calibrations_provenance": {
+    "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+    },
+    "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+    },
+    "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+    },
+    "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+    },
+    "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+    }
+  },
+  "contrat_route_effectif": {
+    "route": "--apport-structure",
+    "schema_id": "tlog-clean-apport-structure-v1",
+    "arguments_effectifs": {
+      "--input": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/apport_confonduants_terrain_neuf/evaluation_apport.csv",
+      "--baseline": "HNR",
+      "--traits": "log10_jitter_ppq5,log10_shimmer_apq11,log10_nhr,RPDE,DFA,PPE",
+      "--label": "y",
+      "--groupe": "groupe",
+      "--bloc": "bloc",
+      "--confondants": "age,sex,test_time",
+      "--gain-min": 0.03,
+      "--l2": 1.0,
+      "--output": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/apport_confonduants_terrain_neuf/apport_monolithe.json",
+      "--order": "undeclared",
+      "--exchangeability": "undeclared"
+    },
+    "flags": [
+      "--enable-apport-structure"
+    ],
+    "n_null_effectif_max_par_type": 0,
+    "types_nuls_effectifs": [],
+    "ordre_declare": "undeclared",
+    "echangeabilite_declaree": "undeclared",
+    "allow_abbrev": false,
+    "colonne_effective": "HNR"
+  }
+}
