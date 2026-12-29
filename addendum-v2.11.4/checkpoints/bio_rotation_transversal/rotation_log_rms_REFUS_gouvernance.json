@@ -1,0 +1,103 @@
+{
+  "statut": "NON_QUALIFIE",
+  "qualifie": false,
+  "raison": "nul permutation brute effectif (permutation_rotations_brutes, permutation_rotations_familles, n=39) sans echangeabilite IID declaree : declarer --exchangeability iid si les lignes sont echangeables, ou --n-null 0",
+  "route": "--rotation",
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "version_moteur": null,
+  "version": "2.11.0-universel-propre-direction-rang",
+  "version_monolithe": "2.11.0-universel-propre-direction-rang",
+  "monolithe_sha256": "364fff8d07bf1c70125e1ace6c35340e7291a574acfe9beaa647b6fcc08cb138",
+  "schema_id": "tlog-clean-rotation-v2",
+  "schema_classes": {
+    "C1": "confinement",
+    "C2": "saturation-rugosite",
+    "C3": "criticite-transition",
+    "C4": "criticite-ralentissement",
+    "C5": "dynamique-complexite",
+    "C6": "chaos",
+    "C7": "nulls simples",
+    "C8": "IAAFT seul"
+  },
+  "calibrations_provenance": {
+    "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+    },
+    "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+    },
+    "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+    },
+    "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+    },
+    "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+    }
+  },
+  "contrat_route_effectif": {
+    "route": "--rotation",
+    "schema_id": "tlog-clean-rotation-v2",
+    "arguments_effectifs": {
+      "--input": "/home/hatch/workspace/tlog-prive-niveau-superieur/checkpoints/bio_rotation_transversal/snapshots_calibration.csv",
+      "--control": "log_rms",
+      "--seed": 20261227,
+      "--n-null": 39,
+      "--n-boot": 100,
+      "--families-json": "[[\"log_rms\", \"log_line_length\"], [\"spectral_entropy\", \"band_ratio\"], [\"hjorth_mobility\", \"zero_cross_rate\"]]",
+      "--figures": null,
+      "--output": null,
+      "--pas-valeur": null,
+      "--pas-unite": null,
+      "--pas-provenance": null,
+      "--order": "undeclared",
+      "--exchangeability": "undeclared"
+    },
+    "flags": [],
+    "n_null_effectif_max_par_type": 39,
+    "types_nuls_effectifs": [
+      "permutation_rotations_brutes",
+      "permutation_rotations_familles"
+    ],
+    "ordre_declare": "undeclared",
+    "echangeabilite_declaree": "undeclared",
+    "allow_abbrev": false,
+    "colonne_effective": "log_rms"
+  },
+  "pas_echantillonnage": {
+    "controle": "log_rms",
+    "pas_observe_controle": {
+      "mediane": 0.006806798426642668,
+      "min": 1.1042112523007575e-05,
+      "max": 0.6422494234333236,
+      "regulier_max_sur_min_le_1p5": false,
+      "n_ecarts": 221,
+      "n_ecarts_nuls_ou_negatifs": 0
+    },
+    "declare": null,
+    "statut": "PAS_NON_DECLARE",
+    "degradation": "pas d'échantillonnage non déclaré : lecture descriptive au pas observé, déclarer --pas-valeur/--pas-unite/--pas-provenance",
+    "bloquant": false
+  },
+  "zone_instabilite": {
+    "statut": "NON_ESTIMABLE",
+    "etiquette": "NON_ESTIMABLE",
+    "raison": "qualification",
+    "point_rapportable_seul": false,
+    "abstention_rapport_point": true,
+    "verdict_regime": null,
+    "prediction": "NON_DEMONTREE"
+  }
+}
