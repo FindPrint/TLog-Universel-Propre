@@ -1,0 +1,156 @@
+{
+  "A": {
+    "d_erank": {
+      "pool": 0.2881944444444444,
+      "confinement": 0.2986111111111111,
+      "divergence": 0.2777777777777778,
+      "par_cellule": {
+        "a0.2_s1.0_confinement": 0.0,
+        "a0.2_s1.0_divergence": 0.0,
+        "a0.2_s2.0_confinement": 0.0,
+        "a0.2_s2.0_divergence": 0.041666666666666664,
+        "a0.4_s1.0_confinement": 0.5833333333333334,
+        "a0.4_s1.0_divergence": 0.4583333333333333,
+        "a0.4_s2.0_confinement": 0.0,
+        "a0.4_s2.0_divergence": 0.0,
+        "a0.7_s1.0_confinement": 1.0,
+        "a0.7_s1.0_divergence": 1.0,
+        "a0.7_s2.0_confinement": 0.20833333333333334,
+        "a0.7_s2.0_divergence": 0.16666666666666666
+      },
+      "neutre": 0.7083333333333334
+    },
+    "d_pr": {
+      "pool": 0.4340277777777778,
+      "confinement": 0.4027777777777778,
+      "divergence": 0.4652777777777778,
+      "par_cellule": {
+        "a0.2_s1.0_confinement": 0.125,
+        "a0.2_s1.0_divergence": 0.041666666666666664,
+        "a0.2_s2.0_confinement": 0.041666666666666664,
+        "a0.2_s2.0_divergence": 0.125,
+        "a0.4_s1.0_confinement": 0.75,
+        "a0.4_s1.0_divergence": 0.875,
+        "a0.4_s2.0_confinement": 0.041666666666666664,
+        "a0.4_s2.0_divergence": 0.08333333333333333,
+        "a0.7_s1.0_confinement": 1.0,
+        "a0.7_s1.0_divergence": 1.0,
+        "a0.7_s2.0_confinement": 0.4583333333333333,
+        "a0.7_s2.0_divergence": 0.6666666666666666
+      },
+      "neutre": 0.5381944444444444
+    },
+    "porte": false
+  },
+  "B": {
+    "accord": 0.7916666666666666,
+    "d_erank": {
+      "neutre": 0.2638888888888889,
+      "stable80": 0.0,
+      "stabilite_mediane": 0.4899497487437186,
+      "etiquettes": {
+        "EXPANSION": 16,
+        "COMPRESSION": 37,
+        "NEUTRE": 19
+      },
+      "par_variable": {
+        "temperature_2m_mean": {
+          "accord": 0.8333333333333334,
+          "stable80": 0.0
+        },
+        "precipitation_sum": {
+          "accord": 0.7083333333333334,
+          "stable80": 0.0
+        },
+        "wind_speed_10m_max": {
+          "accord": 0.8333333333333334,
+          "stable80": 0.0
+        }
+      }
+    },
+    "d_pr": {
+      "neutre": 0.19444444444444445,
+      "stable80": 0.0,
+      "stabilite_mediane": 0.49246231155778897,
+      "etiquettes": {
+        "EXPANSION": 21,
+        "NEUTRE": 14,
+        "COMPRESSION": 37
+      },
+      "par_variable": {
+        "temperature_2m_mean": {
+          "accord": 0.8333333333333334,
+          "stable80": 0.0
+        },
+        "precipitation_sum": {
+          "accord": 0.7083333333333334,
+          "stable80": 0.0
+        },
+        "wind_speed_10m_max": {
+          "accord": 0.8333333333333334,
+          "stable80": 0.0
+        }
+      }
+    },
+    "porte": false
+  },
+  "C": {
+    "solaire": {
+      "n": 3323,
+      "accord": false,
+      "d_erank": {
+        "delta": -0.20167136910457106,
+        "etiquette": "COMPRESSION",
+        "stabilite": 0.5326633165829145
+      },
+      "d_pr": {
+        "delta": -0.093223792754066,
+        "etiquette": "NEUTRE",
+        "stabilite": 0.5326633165829145
+      }
+    },
+    "climat": {
+      "n": 813,
+      "accord": true,
+      "d_erank": {
+        "delta": -0.5119504168866986,
+        "etiquette": "COMPRESSION",
+        "stabilite": 0.5175879396984925
+      },
+      "d_pr": {
+        "delta": -0.3192351758196166,
+        "etiquette": "COMPRESSION",
+        "stabilite": 0.5175879396984925
+      }
+    },
+    "finance": {
+      "n": 1396,
+      "accord": true,
+      "d_erank": {
+        "delta": 0.01809779098730302,
+        "etiquette": "NEUTRE",
+        "stabilite": 0.5226130653266332
+      },
+      "d_pr": {
+        "delta": 0.015953852177747807,
+        "etiquette": "NEUTRE",
+        "stabilite": 0.5226130653266332
+      }
+    },
+    "hydrologie": {
+      "n": 1500,
+      "accord": true,
+      "d_erank": {
+        "delta": -0.279824601387352,
+        "etiquette": "COMPRESSION",
+        "stabilite": 0.46733668341708545
+      },
+      "d_pr": {
+        "delta": -0.2665873965430423,
+        "etiquette": "COMPRESSION",
+        "stabilite": 0.4472361809045226
+      }
+    }
+  },
+  "verdict": false
+}
