@@ -1,0 +1,342 @@
+{
+ "arm": "C",
+ "kind": "c4_only",
+ "system": "bruit_blanc",
+ "n": 800,
+ "seed": 2004,
+ "sha256": "8d31713abc1c5a171f00dd1fffdad2be5f1fd17b0bb06936ab0bf0428ca9994a",
+ "generation": {},
+ "c4_arm": {
+  "c4_witnesses": {
+   "Spectral_Beta": -0.1303851837944702,
+   "Hurst_Exponent": 0.4786656904175532,
+   "Sample_Entropy": 2.3359833733958935,
+   "Max_Lyapunov": 0.05194727672831486,
+   "Multifractality_DeltaAlpha": 0.24496951933964306,
+   "Singularity_Spectrum_Peak": 0.5548337591043876
+  },
+  "references": {
+   "d_Hurst": 1.5213343095824468
+  },
+  "agregateurs": {
+   "C1": {
+    "n": 7,
+    "moyenne": 1.4482505002202404,
+    "mediane": 1.5213343095824468,
+    "tronquee_10": 1.4482505002202406,
+    "tronquee_20": 1.4287580547007162,
+    "winsorisee_10": 1.4482505002202404,
+    "huber": 1.4482505002202404,
+    "tukey": 1.4475060508057038,
+    "hodges_lehmann": 1.4361219846689335,
+    "geometrique": 1.3974852128395772,
+    "n_positifs": 7,
+    "harmonique": 1.347798473030668,
+    "q10": 1.0223677675905882,
+    "q50": 1.5213343095824468,
+    "q90": 1.8870345209047663,
+    "mad": 0.6598487824318005,
+    "moyenne_ponderee_coherence": 1.4848414228383655,
+    "mediane_ponderee_coherence": 1.5213343095824468
+   },
+   "C2": {
+    "n": 7,
+    "moyenne": 4.338348710150107,
+    "mediane": 4.505949663729381,
+    "tronquee_10": 4.338348710150107,
+    "tronquee_20": 4.344048906625305,
+    "winsorisee_10": 4.338348710150107,
+    "huber": 4.344048906653015,
+    "tukey": 4.3744885682300705,
+    "hodges_lehmann": 4.48856976852603,
+    "geometrique": 3.6277477897279327,
+    "n_positifs": 7,
+    "harmonique": 2.748787647089748,
+    "q10": 1.6261595344157223,
+    "q50": 4.505949663729381,
+    "q90": 6.555312868659255,
+    "mad": 1.8523060897305599,
+    "moyenne_ponderee_coherence": 1.5299011640750118,
+    "mediane_ponderee_coherence": 2.115010041533946
+   },
+   "C3": {
+    "n": 7,
+    "moyenne": 7.495816089647591,
+    "mediane": 8.254503759401986,
+    "tronquee_10": 7.495816089647591,
+    "tronquee_20": 7.792968562339615,
+    "winsorisee_10": 7.495816089647591,
+    "huber": 7.7929685623490235,
+    "tukey": 7.727510823791978,
+    "hodges_lehmann": 7.821578748578472,
+    "geometrique": 6.851714339998478,
+    "n_positifs": 7,
+    "harmonique": 5.980557343773304,
+    "q10": 4.322142183405619,
+    "q50": 8.254503759401986,
+    "q90": 10.054877270479304,
+    "mad": 1.6184765639092737,
+    "moyenne_ponderee_coherence": 2.387903508919186,
+    "mediane_ponderee_coherence": 2.387903508919144
+   },
+   "C1C2C3": {
+    "n": 21,
+    "moyenne": 4.427471766672647,
+    "mediane": 4.436430082915977,
+    "tronquee_10": 4.154161649262589,
+    "tronquee_20": 3.9829873570461123,
+    "winsorisee_10": 4.268715262096596,
+    "huber": 4.377745043418113,
+    "tukey": 4.332197347159539,
+    "hodges_lehmann": 4.471189873322679,
+    "geometrique": 3.262830539082855,
+    "n_positifs": 21,
+    "harmonique": 2.356719457162195,
+    "q10": 1.0378411221049584,
+    "q50": 4.436430082915977,
+    "q90": 8.47329511117729,
+    "mad": 4.21477676159324,
+    "moyenne_ponderee_coherence": 1.5225141241444238,
+    "mediane_ponderee_coherence": 1.5213343095824468
+   },
+   "C4_references": {
+    "n": 1,
+    "moyenne": 1.5213343095824468,
+    "mediane": 1.5213343095824468,
+    "tronquee_10": 1.5213343095824468,
+    "tronquee_20": 1.5213343095824468,
+    "winsorisee_10": 1.5213343095824468,
+    "huber": 1.5213343095824468,
+    "tukey": 1.5213343095824468,
+    "hodges_lehmann": 1.5213343095824468,
+    "geometrique": 1.5213343095824468,
+    "n_positifs": 1,
+    "harmonique": 1.5213343095824468,
+    "q10": 1.5213343095824468,
+    "q50": 1.5213343095824468,
+    "q90": 1.5213343095824468,
+    "mad": 0.0
+   }
+  },
+  "references_non_applicables": {
+   "d_beta": "beta=-0.1303851837944702 hors domaine [1, 3]"
+  },
+  "domaines_references": {
+   "d_Hurst": "2 - H, relation conditionnelle (graphe de fBm) ; estimateur hors domaine sur series deterministes lisses, a declarer par systeme",
+   "d_beta": "(5 - beta)/2 uniquement si beta dans [1, 3], conventions spectrales du moteur V1"
+  },
+  "lambda_chaos_witness": true,
+  "dimensions": [
+   {
+    "estimator": "Higuchi_HFD",
+    "class": "C1_Saturation",
+    "d": 1.99480549221907,
+    "e": 0.47347118263662336,
+    "w": 0.638681156609646,
+    "status": "ok"
+   },
+   {
+    "estimator": "Katz_FD",
+    "class": "C1_Saturation",
+    "d": 1.076272403180315,
+    "e": 0.4450619064021317,
+    "w": 0.6728988881865952,
+    "status": "ok"
+   },
+   {
+    "estimator": "Petrosian_FD",
+    "class": "C1_Saturation",
+    "d": 1.0378411221049584,
+    "e": 0.4834931874774884,
+    "w": 0.6265471020228314,
+    "status": "ok"
+   },
+   {
+    "estimator": "Sevcik_FD",
+    "class": "C1_Saturation",
+    "d": 1.6931552319406304,
+    "e": 0.1718209223581837,
+    "w": 0.9426644814865605,
+    "status": "ok"
+   },
+   {
+    "estimator": "BoxCounting_Minkowski",
+    "class": "C1_Saturation",
+    "d": 1.8151872066952304,
+    "e": 0.2938528971127836,
+    "w": 0.8413907930666868,
+    "status": "ok"
+   },
+   {
+    "estimator": "DFA_Hurst_Dim",
+    "class": "C1_Saturation",
+    "d": 1.5213343095824468,
+    "e": 0.0,
+    "w": 1.0,
+    "status": "ok"
+   },
+   {
+    "estimator": "Permutation_Entropy",
+    "class": "C1_Saturation",
+    "d": 0.9991577358190328,
+    "e": 0.522176573763414,
+    "w": 0.5796465554349685,
+    "status": "ok"
+   },
+   {
+    "estimator": "Correlation_D2",
+    "class": "C2_Criticality",
+    "d": 4.436430082915977,
+    "e": 2.91509577333353,
+    "w": 4.158331901074129e-08,
+    "status": "ok"
+   },
+   {
+    "estimator": "Grassberger_Procaccia",
+    "class": "C2_Criticality",
+    "d": 4.9075417399723555,
+    "e": 3.386207430389909,
+    "w": 1.0975159585535996e-10,
+    "status": "ok"
+   },
+   {
+    "estimator": "Information_D1",
+    "class": "C2_Criticality",
+    "d": 4.505949663729381,
+    "e": 2.9846153541469342,
+    "w": 1.830928324785296e-08,
+    "status": "ok"
+   },
+   {
+    "estimator": "Visibility_Graph_FD",
+    "class": "C2_Criticality",
+    "d": 2.115010041533946,
+    "e": 0.5936757319514991,
+    "w": 0.4941571230969122,
+    "status": "ok"
+   },
+   {
+    "estimator": "TwoNN",
+    "class": "C2_Criticality",
+    "d": 7.755312664185833,
+    "e": 6.233978354603387,
+    "w": 1.7557935333311185e-34,
+    "status": "ok"
+   },
+   {
+    "estimator": "DANCo",
+    "class": "C2_Criticality",
+    "d": 5.755313004974869,
+    "e": 4.233978695392421,
+    "w": 2.6864222824097237e-16,
+    "status": "ok"
+   },
+   {
+    "estimator": "Fisher_Information_Metric",
+    "class": "C2_Criticality",
+    "d": 0.8928837737383866,
+    "e": 0.6284505358440602,
+    "w": 0.4538901130374426,
+    "status": "ok"
+   },
+   {
+    "estimator": "Levina_Bickel_MLE",
+    "class": "C3_Divergence",
+    "d": 8.47329511117729,
+    "e": 6.9519608015948435,
+    "w": 1.0502790932312913e-42,
+    "status": "ok"
+   },
+   {
+    "estimator": "PCA_Intrinsic_95",
+    "class": "C3_Divergence",
+    "d": 11.117966306915926,
+    "e": 9.59663199733348,
+    "w": 1.0162466190985972e-80,
+    "status": "ok"
+   },
+   {
+    "estimator": "Local_PCA",
+    "class": "C3_Divergence",
+    "d": 8.254503759401986,
+    "e": 6.73316944981954,
+    "w": 4.188162274688573e-40,
+    "status": "ok"
+   },
+   {
+    "estimator": "Graph_Cluster_Growing",
+    "class": "C3_Divergence",
+    "d": 2.387903508919144,
+    "e": 0.8665691993366971,
+    "w": 0.22271009972762065,
+    "status": "ok"
+   },
+   {
+    "estimator": "Persistent_Homology",
+    "class": "C3_Divergence",
+    "d": 7.2792580618673055,
+    "e": 5.757923752284858,
+    "w": 1.5961521436330104e-29,
+    "status": "ok"
+   },
+   {
+    "estimator": "Mixture_Factor_Analyzers_MFA",
+    "class": "C3_Divergence",
+    "d": 9.346151246188223,
+    "e": 7.824816936605776,
+    "w": 6.580263820887425e-54,
+    "status": "ok"
+   },
+   {
+    "estimator": "Algorithmic_Kolmogorov",
+    "class": "C3_Divergence",
+    "d": 5.611634633063269,
+    "e": 4.090300323480822,
+    "w": 2.9378056419353916e-15,
+    "status": "ok"
+   }
+  ],
+  "zone_masses": {
+   "saturation": 6.472586312669265,
+   "bande": 4.158331901074129e-08,
+   "divergence": 1.841903805015619e-08
+  },
+  "spread_high_weight": [
+   0.8928837737383866,
+   2.387903508919144
+  ],
+  "n_effective": 8.941052466124457
+ },
+ "d_null": 1.5213343095824468,
+ "methods_raw": {
+  "Higuchi_HFD": 1.99480549221907,
+  "Katz_FD": 1.076272403180315,
+  "Petrosian_FD": 1.0378411221049584,
+  "Sevcik_FD": 1.6931552319406304,
+  "BoxCounting_Minkowski": 1.8151872066952304,
+  "DFA_Hurst_Dim": 1.5213343095824468,
+  "Permutation_Entropy": 0.9991577358190328,
+  "Correlation_D2": 4.436430082915977,
+  "Grassberger_Procaccia": 4.9075417399723555,
+  "Information_D1": 4.505949663729381,
+  "Visibility_Graph_FD": 2.115010041533946,
+  "TwoNN": 7.755312664185833,
+  "DANCo": 5.755313004974869,
+  "Fisher_Information_Metric": 0.8928837737383866,
+  "Levina_Bickel_MLE": 8.47329511117729,
+  "PCA_Intrinsic_95": 11.117966306915926,
+  "Local_PCA": 8.254503759401986,
+  "Graph_Cluster_Growing": 2.387903508919144,
+  "Persistent_Homology": 7.2792580618673055,
+  "Mixture_Factor_Analyzers_MFA": 9.346151246188223,
+  "Algorithmic_Kolmogorov": 5.611634633063269,
+  "Spectral_Beta": -0.1303851837944702,
+  "Hurst_Exponent": 0.4786656904175532,
+  "Sample_Entropy": 2.3359833733958935,
+  "Max_Lyapunov": 0.05194727672831486,
+  "Multifractality_DeltaAlpha": 0.24496951933964306,
+  "Singularity_Spectrum_Peak": 0.5548337591043876
+ },
+ "methods_errors": {},
+ "elapsed_s": 0.26589012145996094
+}
