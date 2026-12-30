@@ -1,0 +1,177 @@
+cache 0 manquants 360
+cache 0 manquants 360
+cache 0 manquants 90
+cache 1 / 90
+cache 2 / 90
+cache 3 / 90
+cache 4 / 90
+cache 5 / 90
+cache 6 / 90
+cache 7 / 90
+cache 8 / 90
+cache 9 / 90
+cache 10 / 90
+cache 11 / 90
+cache 12 / 90
+cache 13 / 90
+cache 14 / 90
+cache 15 / 90
+cache 16 / 90
+cache 17 / 90
+cache 18 / 90
+cache 19 / 90
+cache 20 / 90
+cache 21 / 90
+cache 22 / 90
+cache 23 / 90
+cache 24 / 90
+cache 25 / 90
+cache 26 / 90
+cache 27 / 90
+cache 28 / 90
+cache 29 / 90
+cache 30 / 90
+cache 31 / 90
+cache 32 / 90
+cache 33 / 90
+cache 34 / 90
+cache 35 / 90
+cache 36 / 90
+cache 37 / 90
+cache 38 / 90
+cache 39 / 90
+cache 40 / 90
+cache 41 / 90
+cache 42 / 90
+cache 43 / 90
+cache 44 / 90
+cache 45 / 90
+cache 46 / 90
+cache 47 / 90
+cache 48 / 90
+cache 49 / 90
+cache 50 / 90
+cache 51 / 90
+cache 52 / 90
+cache 53 / 90
+cache 54 / 90
+cache 55 / 90
+cache 56 / 90
+cache 57 / 90
+cache 58 / 90
+cache 59 / 90
+cache 60 / 90
+cache 61 / 90
+cache 62 / 90
+cache 63 / 90
+cache 64 / 90
+cache 65 / 90
+cache 66 / 90
+cache 67 / 90
+cache 68 / 90
+cache 69 / 90
+cache 70 / 90
+cache 71 / 90
+cache 72 / 90
+cache 73 / 90
+cache 74 / 90
+cache 75 / 90
+cache 76 / 90
+cache 77 / 90
+cache 78 / 90
+cache 79 / 90
+cache 80 / 90
+cache 81 / 90
+cache 82 / 90
+cache 83 / 90
+cache 84 / 90
+cache 85 / 90
+cache 86 / 90
+cache 87 / 90
+cache 88 / 90
+cache 89 / 90
+cache 90 / 90
+{
+ "par_echelle": {
+  "256": {
+   "ref_observables_biais_ok": [
+    "sinus_faible",
+    "henon"
+   ],
+   "n_ref_ok": 2,
+   "sans_non_observables": [
+    "blanc",
+    "ar1_09",
+    "marche",
+    "sinus_bruit"
+   ],
+   "n_sans_non": 4,
+   "porte_A": false,
+   "porte_B": true
+  },
+  "512": {
+   "ref_observables_biais_ok": [
+    "sinus_faible",
+    "henon",
+    "lorenz"
+   ],
+   "n_ref_ok": 3,
+   "sans_non_observables": [
+    "blanc",
+    "ar1_09",
+    "marche",
+    "sinus_bruit"
+   ],
+   "n_sans_non": 4,
+   "porte_A": false,
+   "porte_B": true
+  },
+  "1024": {
+   "ref_observables_biais_ok": [
+    "sinus_faible",
+    "henon",
+    "lorenz"
+   ],
+   "n_ref_ok": 3,
+   "sans_non_observables": [
+    "blanc",
+    "ar1_09",
+    "marche",
+    "sinus_bruit"
+   ],
+   "n_sans_non": 4,
+   "porte_A": false,
+   "porte_B": true
+  },
+  "2048": {
+   "ref_observables_biais_ok": [
+    "sinus_faible",
+    "henon",
+    "lorenz"
+   ],
+   "n_ref_ok": 3,
+   "sans_non_observables": [
+    "blanc",
+    "ar1_09",
+    "marche",
+    "sinus_bruit"
+   ],
+   "n_sans_non": 4,
+   "porte_A": false,
+   "porte_B": true
+  }
+ },
+ "echelles_A_et_B": [],
+ "observabilite_tenue": false,
+ "porte_C": "echelle_n_apporte_pas"
+}
+sinus_faible {'256': (1.143, 0.002, True), '512': (1.135, 0.001, True), '1024': (1.138, 0.003, True), '2048': (1.137, 0.001, True)}
+henon {'256': (1.233, 0.023, True), '512': (1.219, 0.013, True), '1024': (1.212, 0.009, True), '2048': (1.21, 0.019, True)}
+lorenz {'256': (1.739, 0.025, True), '512': (1.916, 0.026, True), '1024': (1.936, 0.008, True), '2048': (1.912, 0.009, True)}
+fbm03 {'256': (2.659, 0.575, False), '512': (3.077, 0.393, False), '1024': (4.159, 0.0, False), '2048': (2.196, 0.139, False)}
+fbm07 {'256': (1.471, 0.273, False), '512': (1.574, 0.611, False), '1024': (1.437, 0.508, False), '2048': (1.985, 0.233, False)}
+blanc {'256': (None, None, False), '512': (None, None, False), '1024': (None, None, False), '2048': (None, None, False)}
+ar1_09 {'256': (3.932, 0.184, False), '512': (5.367, 0.0, False), '1024': (None, None, False), '2048': (None, None, False)}
+marche {'256': (2.157, 0.363, False), '512': (2.525, 0.575, False), '1024': (2.08, 0.576, False), '2048': (1.899, 0.647, False)}
+sinus_bruit {'256': (3.607, 0.0, False), '512': (None, None, False), '1024': (None, None, False), '2048': (None, None, False)}
+EXIT:0

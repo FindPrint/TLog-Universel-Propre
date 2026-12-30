@@ -4,7 +4,7 @@
 
 **Verdict first.** A domain-agnostic instrument for analysing series and streams, organised around classes C1–C8 of Zackary Drasse-Ménard's TLog theory. The software is verified as software (seal, self-tests, regeneration from modules, equivalences). **The science is not demonstrated as a law**: a universal reference 4, `T_log` as a universal law, a demonstrated physical regime and superior prediction remain **not demonstrated**. The instrument states this in its outputs (`verdict_regime = None`, `prediction = NON_DEMONTREE`) and refuses or abstains when declared conditions are missing.
 
-Current monolith: **2.15.0** (`2.15.0-universel-propre-mixes-locaux`), 17,526 lines, SHA-256 `4057bcb4c8b706555cfaccbb9c88ea1dd841b1af29c7d9c54714a4c26265c9be`, at `addendum-v2.15.0/monolith/TLog_Universel_Propre.py`. New in 2.15.0: opt-in `--mixes-locaux` route (named domain and disjoint calibration required, reproduction gain-not-guaranteed / conditioning gain-required claims kept separate, refusal without calibration). Justified by two frozen protocols: client electricity load 0.868 gain +0.065 full gate held, no→yes speech 0.873 reproduction held; Beijing air not evaluable; no w option integrated. Root `code/` is the historical 2.10.0 from the initial deposit; do not confuse it with the current version. The unchanged C1–C8 theory accompanies each addendum.
+Current monolith: **2.15.0** (`2.15.0-universel-propre-mixes-locaux`), 17,526 lines, SHA-256 `4057bcb4c8b706555cfaccbb9c88ea1dd841b1af29c7d9c54714a4c26265c9be`, at `addendum-v2.15.1/monolith/TLog_Universel_Propre.py` (addendum v2.15.1: hydrology and weather not evaluable, d(w) observability gate A not held abstention 4/4, crypto reproduction 0.902 gain +0.004 not held, no integration). New in 2.15.0: opt-in `--mixes-locaux` route (named domain and disjoint calibration required, reproduction gain-not-guaranteed / conditioning gain-required claims kept separate, refusal without calibration). Justified by two frozen protocols: client electricity load 0.868 gain +0.065 full gate held, no→yes speech 0.873 reproduction held; Beijing air not evaluable; no w option integrated. Root `code/` is the historical 2.10.0 from the initial deposit; do not confuse it with the current version. The unchanged C1–C8 theory accompanies each addendum.
 
 ## Limitations — read first
 - **Not a diagnostic, not a medical device, not certified.** No clinical conclusion may be drawn from biological examples.
@@ -19,11 +19,11 @@ Requires Python 3.12, `numpy>=1.26`, `scipy>=1.11` (see `requirements.txt`). No 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --verify
-python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --capabilities
-python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --doctor
-python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --selftest
-python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --theory
+python3 addendum-v2.15.1/monolith/TLog_Universel_Propre.py --verify
+python3 addendum-v2.15.1/monolith/TLog_Universel_Propre.py --capabilities
+python3 addendum-v2.15.1/monolith/TLog_Universel_Propre.py --doctor
+python3 addendum-v2.15.1/monolith/TLog_Universel_Propre.py --selftest
+python3 addendum-v2.15.1/monolith/TLog_Universel_Propre.py --theory
 ```
 Expected outputs, troubleshooting and a minimal CSV example: [docs/REPRODUCTION.md](docs/REPRODUCTION.md) and [examples/README.md](examples/README.md). If output differs, first compare version, SHA-256 and Python/numpy/scipy (`--doctor`), then open an issue with those four items — never with sensitive data.
 
@@ -49,6 +49,7 @@ Expected outputs, troubleshooting and a minimal CSV example: [docs/REPRODUCTION.
 | v2.14.3 | Eligibility, local mix calibration MotionSense + second domain USC-HAD | MotionSense: eligibility 12/12 and 12/12, local calibration 0.829 held on new subjects, frozen mixes 0.539 and abstention gain +0.024 not held; USC-HAD: eligibility calibration 0/7, reserved 6/7, no mix computed; no integration, monolith 2.14.0 unchanged |
 | v2.14.4 | Local mix calibration, WISDM 25/26 confirmation | Eligibility held 23/25 and 26/26; proportion 0.837 on new subjects, gain vs unstratified +0.019 below frozen +0.03 gate, confirmation not held; no integration, monolith 2.14.0 unchanged |
 | v2.15.0 | Local mixes other nature + reproduction + w options, mixes-locaux opt-in route | Electricity 0.868 gain +0.065 full gate held (40 held-out clients); Beijing air eligibility 0/6 and 0/6 not evaluable; speech 0.873 reproduction held (40 held-out speakers), descriptive gain +0.071; w weightings and T_log(w) not held, w_i invariance exact but real ambiguity 0, no w integration; monolith 2.15.0, selftest 27/27 |
+| v2.15.1 | New-domain confirmation + d(w) observability | WA hydrology 33/40 and 30/40 not evaluable; d(w) gate A 2–3/5 not held, abstention 4/4, fBm not observable; Minnesota weather 0/40 and 0/40 not evaluable; Binance crypto reproduction 0.902351, gain +0.004107 below +0.03 gate not held; no integration, monolith 2.15.0 unchanged |
 
 Each addendum contains README, PROVENANCE, reports, frozen protocols, runners, results/checkpoints and `MANIFEST_SHA256.txt` where applicable. GitHub Releases carry the complete zip and its SHA-256.
 
