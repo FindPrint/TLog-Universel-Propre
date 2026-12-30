@@ -1,0 +1,897 @@
+{
+  "version": "2.15.0-universel-propre-mixes-locaux",
+  "schema_id": "tlog-universel-propre-v15",
+  "monolithe_sha256": "4057bcb4c8b706555cfaccbb9c88ea1dd841b1af29c7d9c54714a4c26265c9be",
+  "routes_par_metier": {
+    "lecture": {
+      "--qualification": "qualification unique avant mesure, pas d'échantillonnage déclaré",
+      "--ancres": "classes C1-C8, champs et rangs, théorie embarquée",
+      "--rang": "score de rang 0-100 par classe, jamais alarme"
+    },
+    "seuils": {
+      "--axe": "trois verdicts lien/cassure/régime le long d'un axe, zone d'instabilité multi-fenêtres, jamais point seul",
+      "--rotation": "rotations brutes + familles + cascades mono, zone d'instabilité multi-fenêtres, jamais point seul",
+      "--cascade": "cascade 5 seuils, bootstrap, walk-forward, CSD, rangs C7/C8 du seuil central contre nulls sélectionnés (--nulls, défaut sûr iaaft,blanc,fbm_h05 sans permutation ; permutation seulement --exchangeability iid ; blocs/residus sans iid), zone d'instabilité multi-fenêtres, jamais point seul",
+      "--mono": "une colonne à la fois, cascade individuelle, zone d'instabilité multi-fenêtres, jamais point seul",
+      "--cassure": "cassure deux étages contre tendance lisse",
+      "--aiguillage": "bruité scan / lisse pics familles / abstention, zone multi-fenêtres, lecture multi-pas"
+    },
+    "nulls": {
+      "--ancres": "C7 nulls simples, C8 IAAFT seul si --n-null > 0",
+      "--rang": "rang contre référence, C7/C8 par classe",
+      "--cascade": "rangs C7 (blanc/fbm_h05/blocs/residus/permutation iid) et C8 (iaaft seul) du seuil central et du score maxsep contre flux nulls"
+    },
+    "portes_opt_in": {
+      "--evaluate-gates": "portes verdict/prédiction opt-in : protocole préenregistré JSON, calibration externe, candidat saturation/transition/surge ou abstention, prédiction évaluée hors échantillon ou NON_DEMONTREE"
+    },
+    "conditions_tlog_opt_in": {
+      "--tlog-conditions": "T_log sous conditions déclarées : opérateur/interaction, axe dimension d'espace, multi-échelles b, référence du mécanisme ou calibration externe jeu A/jeu B, garde m si série déclarée, refus si conditions absentes et pas de calibration, jamais de référence figée, statut gradué hors échantillon si calibration externe"
+    },
+    "figures_opt_in": {
+      "--figures": "macro multi-JSON (--inputs a.json,b.json --output-dir DIR), aucun verdict agrégé ; --figures DIR opt-in défaut OFF sur --rotation/--cascade/--ancres/--axe/--mono écrit micro+méso PNG + sidecar SHA depuis le JSON mesuré, sorties inchangées sans flag"
+    },
+    "survie_opt_in": {
+      "--survie": "duree/evenement opt-in : censure a droite explicite, qualification avant mesure, Kaplan-Meier, log-rank, Cox propre numpy, baselines KM global/exponentielle, concordance et Brier IPCW hors echantillon, non certifie, jamais diagnostic, prediction NON_DEMONTREE"
+    },
+    "calibration_d_opt_in": {
+      "--calibration-d": "calibration auto de D opt-in explicite (--enable-calibration-d) : formule sœur de T_log, découpage temporel/blocs déclaré au protocole préenregistré, apprend R et s sur le bloc A, évalue sur B jamais vu et inverse D par trajectoire, refus de fuite, domaine de validité nommé, jamais de référence figée, statut gradué validée/fragile/non validée hors échantillon (seuils gelés B)"
+    },
+    "multi_references_opt_in": {
+      "--multi-references": "calibration séparée deux références opt-in explicite (--enable-multi-references) : flot couplé deux observables, dc1/dc2 apprises séparément sur le bloc A déclaré, évaluées sur B jamais vu, refus non identifiable nommé, statut gradué validée/fragile/non validée hors échantillon"
+    },
+    "direction_rang_opt_in": {
+      "--direction-rang": "direction du rang effectif opt-in explicite (--enable-direction-rang) : d_erank/d_pr deux familles séparées jamais moyennées, descriptif seulement, jamais verdict régime"
+    },
+    "gardes_transversal_opt_in": {
+      "--evaluation-gardee": "evaluation gardee opt-in explicite (--enable-evaluation-gardee) : baseline simple declaree obligatoire, gain hors echantillon score jamais seul, qualification groupe avant mesure, nul intra-groupe ou abstention nommee, jamais verdict ; rotation : axe bord jamais primaire, politique abstention ou suivant declare"
+    },
+    "apport_structure_opt_in": {
+      "--apport-structure": "apport de structure opt-in explicite (--enable-apport-structure) : baseline simple déclarée obligatoire, traits déclarés, confondants déclarés ou aucun confondu connu explicite, résidu appris en calibration seulement, gains sans/avec côte à côte, groupe obligatoire, fuite refusée, jamais verdict"
+    },
+    "mixes_locaux_opt_in": {
+      "--mixes-locaux": "mixes locaux opt-in explicite (--enable-mixes-locaux) : domaine nommé et calibration disjointe obligatoires, claims reproduction gain non garanti / conditionnement gain exigé séparés, refus sans calibration, jamais verdict"
+    },
+    "hybride_explicite": {
+      "--hybride": "supervisé seulement avec --enable-hybride, non certifié, jamais diagnostic"
+    },
+    "gouvernance": {
+      "--protocole": "gabarit événement défini avant lecture",
+      "--verify": "sceau propre, routes canoniques, théorie",
+      "--capabilities": "carte des routes par métier",
+      "--selftest": "autotests logiciels seulement",
+      "--theory": "théorie C1-C8 embarquée verbatim",
+      "--doctor": "environnement et version"
+    }
+  },
+  "routes_canoniques": [
+    "--aiguillage",
+    "--ancres",
+    "--apport-structure",
+    "--axe",
+    "--calibration-d",
+    "--capabilities",
+    "--cascade",
+    "--cassure",
+    "--direction-rang",
+    "--doctor",
+    "--evaluate-gates",
+    "--evaluation-gardee",
+    "--figures",
+    "--hybride",
+    "--mixes-locaux",
+    "--mono",
+    "--multi-references",
+    "--protocole",
+    "--qualification",
+    "--rang",
+    "--rotation",
+    "--selftest",
+    "--survie",
+    "--theory",
+    "--tlog-conditions",
+    "--verify"
+  ],
+  "contrats_routes": {
+    "--aiguillage": {
+      "schema_id": "tlog-clean-aiguillage-v2",
+      "schema_classes": {
+        "aiguillage": "bruite scan / lisse pics familles / abstention"
+      },
+      "ordre": "axe_controle_ou_lignes",
+      "nuls": "aucun",
+      "arguments": [
+        "--control",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--pas-provenance",
+        "--pas-unite",
+        "--pas-valeur",
+        "--sous-echantillonnages"
+      ],
+      "flags": []
+    },
+    "--ancres": {
+      "schema_id": "tlog-clean-ancres-v1",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "temporel_degrade_si_undeclared",
+      "nuls": "ancres_c1_c8",
+      "arguments": [
+        "--column",
+        "--exchangeability",
+        "--figures",
+        "--input",
+        "--n-null",
+        "--order",
+        "--output",
+        "--seed"
+      ],
+      "flags": []
+    },
+    "--apport-structure": {
+      "schema_id": "tlog-clean-apport-structure-v1",
+      "schema_classes": {
+        "apport_structure": "baseline declaree obligatoire, confondants declares ou aucun confondu connu explicite refus sinon, residu appris calibration seulement, gains sans/avec cote a cote porte sur gain avec, groupe obligatoire fuite refusee, jamais verdict"
+      },
+      "ordre": "transversal_blocs_declares",
+      "nuls": "aucun",
+      "arguments": [
+        "--baseline",
+        "--bloc",
+        "--confondants",
+        "--exchangeability",
+        "--gain-min",
+        "--groupe",
+        "--input",
+        "--l2",
+        "--label",
+        "--order",
+        "--output",
+        "--traits"
+      ],
+      "flags": [
+        "--enable-apport-structure",
+        "--aucun-confondu-connu"
+      ]
+    },
+    "--axe": {
+      "schema_id": "tlog-clean-axe-v2",
+      "schema_classes": {
+        "LIEN": "permutation axe",
+        "CASSURE": "spline+permutation residus",
+        "REGIME": "non etabli"
+      },
+      "ordre": "axe_controle",
+      "nuls": "axe_interne",
+      "arguments": [
+        "--control",
+        "--exchangeability",
+        "--families-json",
+        "--figures",
+        "--input",
+        "--order",
+        "--output",
+        "--pas-provenance",
+        "--pas-unite",
+        "--pas-valeur",
+        "--seed"
+      ],
+      "flags": [
+        "--no-lien",
+        "--rotations-familles"
+      ]
+    },
+    "--calibration-d": {
+      "schema_id": "tlog-clean-calibration-d-v2",
+      "schema_classes": {
+        "calibration_d": "formule soeur T_log, decoupage temporel/blocs declare, apprend R et s sur A, evalue et inverse D sur B, refus de fuite, domaine de validite nomme, jamais reference figee, statut calibre gradue hors echantillon seuils geles B"
+      },
+      "ordre": "decoupage_declare_protocole",
+      "nuls": "calibration_d",
+      "arguments": [
+        "--column",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--protocol"
+      ],
+      "flags": [
+        "--enable-calibration-d"
+      ]
+    },
+    "--capabilities": {
+      "schema_id": "tlog-clean-capabilities-v1",
+      "schema_classes": {
+        "capabilities": "carte routes et contrats"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--output"
+      ],
+      "flags": []
+    },
+    "--cascade": {
+      "schema_id": "tlog-clean-cascade-v3",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "axe_controle_ou_lignes",
+      "nuls": "cascade",
+      "arguments": [
+        "--block-len",
+        "--column",
+        "--control",
+        "--exchangeability",
+        "--families-json",
+        "--figures",
+        "--horizons",
+        "--input",
+        "--n-boot",
+        "--n-null",
+        "--nulls",
+        "--order",
+        "--output",
+        "--pas-provenance",
+        "--pas-unite",
+        "--pas-valeur",
+        "--seed",
+        "--telemetry",
+        "--workers"
+      ],
+      "flags": [
+        "--descriptive-bord"
+      ]
+    },
+    "--cassure": {
+      "schema_id": "tlog-clean-cassure-v1",
+      "schema_classes": {
+        "LIEN": "permutation axe",
+        "CASSURE": "deux etages spline/IAAFT",
+        "REGIME": "non etabli"
+      },
+      "ordre": "axe_controle",
+      "nuls": "cassure_interne",
+      "arguments": [
+        "--control",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--seed"
+      ],
+      "flags": [
+        "--no-lien"
+      ]
+    },
+    "--direction-rang": {
+      "schema_id": "tlog-clean-direction-rang-v1",
+      "schema_classes": {
+        "direction_rang": "d_erank/d_pr deux familles separees jamais moyennees, descriptif seulement, jamais verdict"
+      },
+      "ordre": "lignes_ordonnees_declarees",
+      "nuls": "aucun",
+      "arguments": [
+        "--columns",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--windows"
+      ],
+      "flags": [
+        "--enable-direction-rang"
+      ]
+    },
+    "--doctor": {
+      "schema_id": "tlog-clean-doctor-v1",
+      "schema_classes": {
+        "doctor": "environnement et version"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--output"
+      ],
+      "flags": []
+    },
+    "--evaluate-gates": {
+      "schema_id": "tlog-clean-evaluate-gates-v1",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "axe_controle_ou_lignes",
+      "nuls": "portes",
+      "arguments": [
+        "--calibration",
+        "--column",
+        "--control",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--protocol"
+      ],
+      "flags": []
+    },
+    "--evaluation-gardee": {
+      "schema_id": "tlog-clean-evaluation-gardee-v1",
+      "schema_classes": {
+        "evaluation_gardee": "baseline simple declaree obligatoire, gain hors echantillon score jamais seul, qualification groupe avant mesure, nul intra-groupe ou abstention, jamais verdict"
+      },
+      "ordre": "transversal_blocs_declares",
+      "nuls": "gardes_transversal",
+      "arguments": [
+        "--baseline",
+        "--bloc",
+        "--exchangeability",
+        "--gain-min",
+        "--groupe",
+        "--input",
+        "--label",
+        "--n-null",
+        "--order",
+        "--output",
+        "--score",
+        "--seed"
+      ],
+      "flags": [
+        "--enable-evaluation-gardee"
+      ]
+    },
+    "--figures": {
+      "schema_id": "tlog-clean-figures-v2",
+      "schema_classes": {
+        "figures": "macro multi-JSON opt-in, aucun verdict agrege, statut calibration hors echantillon copie du JSON en sidecar/etiquette ; micro/meso via --figures DIR sur rotation/cascade/ancres/axe/mono, defaut OFF"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--inputs",
+        "--output",
+        "--output-dir"
+      ],
+      "flags": []
+    },
+    "--hybride": {
+      "schema_id": "tlog-clean-hybride-v1",
+      "schema_classes": {
+        "hybride": "supervise explicite, non certifie, jamais diagnostic"
+      },
+      "ordre": "transversal",
+      "nuls": "hybride",
+      "arguments": [
+        "--calibration",
+        "--center",
+        "--cost-fn",
+        "--exchangeability",
+        "--folds",
+        "--group",
+        "--input",
+        "--l2",
+        "--label",
+        "--order",
+        "--output",
+        "--seed",
+        "--target-recall"
+      ],
+      "flags": [
+        "--enable-hybride",
+        "--descriptive-bord"
+      ]
+    },
+    "--mixes-locaux": {
+      "schema_id": "tlog-clean-mixes-locaux-v1",
+      "schema_classes": {
+        "mixes_locaux": "domaine nomme et calibration disjointe obligatoires, claims reproduction gain non garanti / conditionnement gain exige separes, refus sans opt-in domaine calibration, fuite groupe refusee, jamais verdict"
+      },
+      "ordre": "transversal_groupes_declares",
+      "nuls": "aucun",
+      "arguments": [
+        "--calibration",
+        "--claim",
+        "--domaine",
+        "--exchangeability",
+        "--gain-min",
+        "--input",
+        "--order",
+        "--output",
+        "--proportion-min"
+      ],
+      "flags": [
+        "--enable-mixes-locaux"
+      ]
+    },
+    "--mono": {
+      "schema_id": "tlog-clean-mono-v2",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "axe_controle_ou_lignes",
+      "nuls": "mono",
+      "arguments": [
+        "--column",
+        "--control",
+        "--exchangeability",
+        "--figures",
+        "--input",
+        "--n-boot",
+        "--n-null",
+        "--order",
+        "--output",
+        "--pas-provenance",
+        "--pas-unite",
+        "--pas-valeur",
+        "--seed"
+      ],
+      "flags": [
+        "--all-columns",
+        "--descriptive-bord"
+      ]
+    },
+    "--multi-references": {
+      "schema_id": "tlog-clean-multi-references-v1",
+      "schema_classes": {
+        "multi_references": "flot couple deux observables, dc1/dc2 apprises separement sur A, evaluees sur B, refus non identifiable, statut calibre gradue hors echantillon seuils geles"
+      },
+      "ordre": "decoupage_declare_protocole",
+      "nuls": "multi_references",
+      "arguments": [
+        "--column",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--protocol"
+      ],
+      "flags": [
+        "--enable-multi-references"
+      ]
+    },
+    "--protocole": {
+      "schema_id": "tlog-clean-protocole-v1",
+      "schema_classes": {
+        "protocole": "evenement defini avant lecture"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--output"
+      ],
+      "flags": []
+    },
+    "--qualification": {
+      "schema_id": "tlog-clean-qualification-v2",
+      "schema_classes": {
+        "qualification": "avant mesure, un verdict + raisons"
+      },
+      "ordre": "declare_par_appelant",
+      "nuls": "qualification",
+      "arguments": [
+        "--alpha",
+        "--clock-provenance",
+        "--column",
+        "--cutoff",
+        "--dt",
+        "--exchangeability",
+        "--input",
+        "--n-null",
+        "--order",
+        "--output",
+        "--pas-provenance",
+        "--pas-unite",
+        "--pas-valeur",
+        "--seed",
+        "--theiler-samples"
+      ],
+      "flags": []
+    },
+    "--rang": {
+      "schema_id": "tlog-clean-rang-v1",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "temporel_degrade_si_undeclared",
+      "nuls": "rang",
+      "arguments": [
+        "--column",
+        "--exchangeability",
+        "--input",
+        "--n-null",
+        "--n-null-rang",
+        "--order",
+        "--output",
+        "--reference-column",
+        "--reference-input",
+        "--seed",
+        "--step",
+        "--window"
+      ],
+      "flags": [
+        "--descriptive-bord"
+      ]
+    },
+    "--rotation": {
+      "schema_id": "tlog-clean-rotation-v3",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "axe_controle",
+      "nuls": "rotation",
+      "arguments": [
+        "--control",
+        "--exchangeability",
+        "--families-json",
+        "--figures",
+        "--input",
+        "--n-boot",
+        "--n-null",
+        "--order",
+        "--output",
+        "--pas-provenance",
+        "--pas-unite",
+        "--pas-valeur",
+        "--politique-primaire",
+        "--seed"
+      ],
+      "flags": [
+        "--descriptive-bord"
+      ]
+    },
+    "--selftest": {
+      "schema_id": "tlog-clean-selftest-v1",
+      "schema_classes": {
+        "selftest": "autotests logiciels seulement"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--output"
+      ],
+      "flags": []
+    },
+    "--survie": {
+      "schema_id": "tlog-clean-survie-v1",
+      "schema_classes": {
+        "survie": "duree/evenement, censure a droite explicite, KM/log-rank/Cox propre, baselines, hors echantillon, non certifie jamais diagnostic"
+      },
+      "ordre": "transversal_duree_evenement",
+      "nuls": "survie",
+      "arguments": [
+        "--alpha",
+        "--covariables",
+        "--duree",
+        "--evenement",
+        "--exchangeability",
+        "--folds",
+        "--groupe",
+        "--horizon",
+        "--id",
+        "--input",
+        "--n-perm",
+        "--order",
+        "--output",
+        "--seed",
+        "--tau"
+      ],
+      "flags": [
+        "--groupe-dans-cox"
+      ]
+    },
+    "--theory": {
+      "schema_id": "tlog-clean-theory-v1",
+      "schema_classes": {
+        "C1": "confinement",
+        "C2": "saturation-rugosite",
+        "C3": "criticite-transition",
+        "C4": "criticite-ralentissement",
+        "C5": "dynamique-complexite",
+        "C6": "chaos",
+        "C7": "nulls simples",
+        "C8": "IAAFT seul"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--output"
+      ],
+      "flags": []
+    },
+    "--tlog-conditions": {
+      "schema_id": "tlog-clean-tlog-conditions-v2",
+      "schema_classes": {
+        "conditions_tlog": "operateur/axe D/multi-echelles declares ou calibration jeu A/B, refus sinon, jamais reference figee, statut calibre gradue hors echantillon si calibration externe"
+      },
+      "ordre": "axe_declare_protocole",
+      "nuls": "conditions_tlog",
+      "arguments": [
+        "--calibration",
+        "--column",
+        "--exchangeability",
+        "--input",
+        "--order",
+        "--output",
+        "--protocol"
+      ],
+      "flags": []
+    },
+    "--verify": {
+      "schema_id": "tlog-clean-verify-v1",
+      "schema_classes": {
+        "verify": "sceau propre + routes canoniques + théorie"
+      },
+      "ordre": "sans_objet",
+      "nuls": "aucun",
+      "arguments": [
+        "--output"
+      ],
+      "flags": []
+    }
+  },
+  "allow_abbrev": false,
+  "ordre_defaut": "undeclared",
+  "correspondance_archive_documentee_pas_commandes": {
+    "--private-qualification": "--qualification",
+    "--private-ancres-c1c8": "--ancres",
+    "--private-rang": "--rang",
+    "--private-next": "--axe",
+    "--private-v62": "--cascade",
+    "--private-mono-feature": "--mono",
+    "--private-cassure-v4": "--cassure",
+    "--private-aiguillage": "--aiguillage",
+    "--private-hybride": "--hybride",
+    "--private-protocole-evenement": "--protocole",
+    "--private-verify": "--verify"
+  },
+  "commandes_exclues_nommes_dans_archive": [
+    "--private-ancres (legacy C1-C5)",
+    "--private-ancres-c1c7",
+    "--private-ancres-calibrees",
+    "--private-c5 (dans --ancres)",
+    "--private-cassure-v3",
+    "--private-f3-scores",
+    "--private-garde-m (dans --mono/--ancres)",
+    "--verify-legacy",
+    "--f3",
+    "--blackbox",
+    "--loupe",
+    "--multiaxis",
+    "--periodic-exploratory",
+    "--s55-axis",
+    "--s55-spectrum",
+    "--s57-multiflux",
+    "--qualified-battery",
+    "--qualified-growth",
+    "--prospective",
+    "--mode voie1/voie2/nuage/axe natif"
+  ],
+  "hybride": "option explicite --enable-hybride seulement, non certifié, jamais diagnostic",
+  "classes": {
+    "C1": "confinement",
+    "C2": "saturation-rugosite",
+    "C3": "criticite-transition",
+    "C4": "criticite-ralentissement",
+    "C5": "dynamique-complexite",
+    "C6": "chaos",
+    "C7": "nulls simples",
+    "C8": "IAAFT seul"
+  },
+  "theorie_sha256": "60717262c14c64d2602cfdd049115ec6e69c47792263891d4896682a55f03809",
+  "calibrations_provenance": {
+    "seuil_bruit_aiguillage": {
+      "valeur": 0.04206727548990689,
+      "provenance": "dev20, calibration A TFIM/sigmoide/Ising/sigmoide AR, 2026-12-27",
+      "domaine_validite": "systemes dev20 ; pas universel, recalibrer hors domaine"
+    },
+    "anti_bord": {
+      "valeur": "groupe >= max(15, ceil(0,10 n)), rang (2,98)",
+      "provenance": "choix gele 2026-12-27, non calibre population",
+      "domaine_validite": "garde descriptive, pas un seuil physique"
+    },
+    "cassure_lag1": {
+      "valeur": 0.2,
+      "provenance": "dev7 cassure deux etages",
+      "domaine_validite": "residus de cassure, pas universel"
+    },
+    "traits_rang": {
+      "valeur": "C2 Higuchi, C4 lag1, C6 SampleEn orientes",
+      "provenance": "dev15 transfert, choix sur transfert mesure",
+      "domaine_validite": "domaines dev15 ; rang, pas alarme"
+    },
+    "garde_m": {
+      "valeur": "balayage m + rang C7 exiges avant alerte seuil 4",
+      "provenance": "dev8/dev9 artefact reconstruction",
+      "domaine_validite": "estimateurs delay-embedding"
+    }
+  },
+  "portes_evaluate_gates": {
+    "opt_in": true,
+    "protocole": "JSON préenregistré requis, domaine nommé par l'appelant, haché",
+    "calibration": "externe optionnelle, provenance et domaine de validité requis",
+    "verdict_candidat": [
+      "saturation",
+      "transition",
+      "surge",
+      "abstention"
+    ],
+    "rejet": "nuls sans IID, correction Holm/BH, accord multi-ancres sans moyenne, stabilité m/bloc/échelles",
+    "prediction": [
+      "NON_DEMONTREE",
+      "ECHEC_BASELINE",
+      "EVALUEE_SUPERIEURE_HORS_ECHANTILLON"
+    ],
+    "defaut_routes_prudentes": "inchangé, verdict None"
+  },
+  "conditions_tlog_opt_in": {
+    "opt_in": true,
+    "conditions": "opérateur/interaction déclaré avec provenance, axe dimension d'espace, multi-échelles b, observable, protocole préenregistré, domaine nommé",
+    "reference": "mécanisme déclaré (puissance p : R=2p/(p-2), s=(p-2)/2) ou calibration externe apprise jeu A, testée jeu B, SHA distincts requis",
+    "refus": "REFUSE_CONDITIONS_ABSENTES si conditions incomplètes et calibration absente/invalide",
+    "garde_m": "série déclarée : garde m obligatoire ; sinon non applicable nommée",
+    "garde_fous": "s libre plancher, R libre contre référence, RMSE contre pentes libres par D (leurres sans référence rejetés)",
+    "statut_gradue_hors_echantillon": "calibration externe seulement : CALIBREE_VALIDEE_HORS_ECHANTILLON / CALIBREE_FRAGILE / NON_VALIDEE, seuils gelés B (R2 test, réduction MAE vs nul/référence, largeurs IC95 bootstrap, zéro fuite) ; mécanisme déclaré = NON_VALIDEE nommé",
+    "defaut_routes_prudentes": "inchangé, verdict None"
+  },
+  "figures_opt_in": {
+    "defaut": "OFF, sorties existantes inchangées sans flag",
+    "micro_meso": "--figures DIR sur --rotation/--cascade/--ancres/--axe/--mono : micro+méso PNG + sidecar figures_<route>_<entree>.json avec SHA du JSON source",
+    "macro": "route --figures --inputs a.json,b.json --output-dir DIR : macro.png + sidecar, aucun verdict agrégé",
+    "source": "seuils/zones/scores/ancres/étiquette du JSON mesuré seulement, aucune valeur recalculée ; courbes micro = CSV d'entrée",
+    "regles": "zone ombrée, point pointillés si non rapportable, score sur chaque barre méso, ancres source nommée, C7/C8 absents affichés absents, masqué anti-bord jamais tracé ni chiffré, candidat seulement si verdict_regime issu des portes",
+    "matplotlib_absent": "échec nommé REFUS_FIGURES, JSON quand même produit, aucun traceback"
+  },
+  "survie_opt_in": {
+    "opt_in": true,
+    "entrees": "--input --duree --evenement declares, --groupe/--id/--covariables optionnels, groupe dans Cox seulement --groupe-dans-cox explicite",
+    "censure": "a droite explicite (evenement 0), hypothese independance declaree non verifiable, hors perimetre nommes",
+    "qualification": "avant mesure dans la route : doublons id, non-finis, durees negatives, evenement hors {0,1}, covariable constante, ligne vide jamais compactee refuses",
+    "mesures": "Kaplan-Meier, log-rank asymptotique et permutation si IID declare, Cox propre numpy Efron/Breslow/Schoenfeld, baselines KM global et exponentielle",
+    "hors_echantillon": "plis stratifies evenement, concordance Harrell, Brier IPCW modele vs baselines",
+    "anti_bord": "petits groupes et evenements par parametre en abstention nommee, aucune extrapolation hors support",
+    "verdict": "descriptif non certifie, jamais diagnostic, verdict_regime null, prediction NON_DEMONTREE toujours ici"
+  },
+  "calibration_d_opt_in": {
+    "opt_in": true,
+    "explicite": "--enable-calibration-d requis, jamais automatique sans déclaration",
+    "formule": "T_log(D,b)=s(D-R)ln b ; calibration inverse sur A ln u=c+alpha ln b+beta D ln b, s=-beta, R=alpha/s ; inversion B D_estime=R_A-pente/s_A",
+    "decoupage": "temporel ou blocs déclaré au protocole préenregistré, blocs A/B explicites, embargo optionnel ; le code fait le découpage, il ne choisit ni blocs, ni domaine, ni seuils",
+    "refus_fuite": "blocs recouvrants, lignes non assignées ou identiques A/B, contenu A=B, temporel inversé, embargo violé, conditions partagées non autorisées, réponse fournie",
+    "identifiabilite": "plancher |s| contrôlé sur A et sur B libre",
+    "domaine_validite": "domaine nommé, découpage, plages D/b de A, SHA canoniques A/B distincts ; transfert non démontré",
+    "statut_gradue_hors_echantillon": "CALIBREE_VALIDEE_HORS_ECHANTILLON / CALIBREE_FRAGILE / NON_VALIDEE, seuils gelés B non surchargeables : R2 test ln u et D, mae_D, réduction MAE vs nul et vs référence, largeurs IC95 bootstrap R (grappes A) et mae_D, zéro fuite ; fuite/refus = NON_VALIDEE ; ni loi, ni référence 4, ni régime, ni prédiction",
+    "defaut_routes_prudentes": "inchangé, verdict None"
+  },
+  "multi_references_opt_in": {
+    "opt_in": true,
+    "explicite": "--enable-multi-references requis, jamais automatique sans déclaration",
+    "formule": "d ln u/dl=s1(dc1-D)-a*u-b*v ; d ln v/dl=s2(dc2-D)-c*v-d*u ; l=ln b",
+    "decoupage": "temporel ou blocs déclaré au protocole préenregistré, blocs A/B explicites ; dc1/dc2 apprises sur A, évaluées sur B jamais vu, ancres initiales exclues des métriques",
+    "refus_non_identifiable": "observable identiquement nulle, axe D/échelles insuffisants, pente sous plancher, IC95 dc trop larges, jacobienne quasi singulière : dc null, jamais inventées",
+    "statut_gradue_hors_echantillon": "CALIBREE_VALIDEE_HORS_ECHANTILLON / CALIBREE_FRAGILE / NON_VALIDEE, seuils gelés 2026-12-28 non surchargeables (MAE log test, R2 log, réduction vs persistance, largeurs IC95 dc, zéro fuite) ; ni loi, ni référence 4, ni régime, ni prédiction",
+    "defaut_routes_prudentes": "inchangé, verdict None"
+  },
+  "direction_rang_opt_in": {
+    "opt_in": true,
+    "explicite": "--enable-direction-rang requis, jamais automatique sans déclaration",
+    "familles": "d_erank et d_pr séparées, un vote chacune, jamais moyennées",
+    "lecture": "delta dernier tiers moins premier tiers de fenêtres, bande neutre 0.15, descriptif seulement",
+    "provenance": "candidate V4.8.0 testée 2026-12-29 protocole gelé, signe tenu systèmes réservés forts ; réel et transfert non démontrés",
+    "defaut_routes_prudentes": "inchangé, verdict None"
+  },
+  "cascade_nulls": {
+    "nulls_autorises": [
+      "blanc",
+      "permutation",
+      "fbm_h05",
+      "iaaft",
+      "blocs",
+      "residus"
+    ],
+    "alias": {
+      "fbm": "fbm_h05",
+      "permutation_blocs": "blocs",
+      "permutation_residus": "residus",
+      "résidus": "residus"
+    },
+    "defaut_sur_sans_permutation": [
+      "iaaft",
+      "blanc",
+      "fbm_h05"
+    ],
+    "permutation": "explicite seulement avec --exchangeability iid déclaré",
+    "blocs": "permutation circulaire par blocs, longueur --block-len ou max(5, round(n^(1/3)))",
+    "residus": "tendance lisse spline df4 + résidus permutés conjointement",
+    "classes": "iaaft=C8, autres=C7, jamais moyennés",
+    "anti_bord": "seuil central au bord : rangs masqués sauf --descriptive-bord étiqueté"
+  },
+  "verdict_regime": null,
+  "prediction": "NON_DEMONTREE",
+  "note": "aucune commande dormante ; référence 4, T_log et prédiction non démontrés",
+  "zone_instabilite_et_pas": {
+    "routes_zone": [
+      "--axe",
+      "--cascade",
+      "--mono",
+      "--rotation",
+      "--aiguillage"
+    ],
+    "routes_pas": [
+      "--qualification",
+      "--axe",
+      "--cascade",
+      "--mono",
+      "--rotation",
+      "--aiguillage"
+    ],
+    "fenetres_declarees": {
+      "tailles_frac": [
+        0.3,
+        0.5,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "departs_pas_frac": 0.1,
+      "n_fenetres": 22
+    },
+    "plancher_largeur_pts": 5.0,
+    "plancher_provenance": "calibration synthétique dev23, graines distinctes de la validation, couverture S2 locale 19/20, S1 20/20 ; checkpoints/dev23_zone_pas/calibration_plancher.json",
+    "etiquette_zone_large_pts": 15.0,
+    "point_rapportable_seul": false,
+    "facteurs_multi_pas_defaut": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "pas_non_declare": "dégradation nommée PAS_NON_DECLARE, non bloquant",
+    "protocole_sha256": "934169d9f1632794c59b8b8a3056ec48a39b43172f7c741c897a2466f0cca5da",
+    "note": "analyse seulement ; référence 4, T_log, régime, prédiction non démontrés"
+  }
+}
