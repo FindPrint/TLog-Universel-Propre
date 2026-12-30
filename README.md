@@ -4,7 +4,7 @@
 
 **Verdict d'abord.** Instrument d'analyse de séries et de flux, agnostique au domaine, organisé autour des classes C1–C8 de la théorie TLog de Zackary Drasse-Ménard. Le logiciel est vérifié comme logiciel (sceau, autotests, régénération depuis modules, équivalences). **La science n'est pas démontrée comme loi** : référence 4 universelle, `T_log` comme loi universelle, régime physique démontré et prédiction supérieure restent **non démontrés**. L'instrument l'écrit dans ses sorties (`verdict_regime = None`, `prediction = NON_DEMONTREE`) et refuse ou s'abstient quand les conditions déclarées manquent.
 
-Version courante du monolithe : **2.14.0** (`2.14.0-universel-propre-apport-confonduants`), 17 184 lignes, SHA-256 `d74a705bf20c3abb0ff2d310751edd06f815e067f55ff0db83eb4aefabee83d5`, dans `addendum-v2.14.0/monolith/TLog_Universel_Propre.py`. Nouveauté 2.14.0 : la route opt-in `--apport-structure` exige les confondants déclarés (ou déclaration explicite aucun confondu connu), rapporte les gains sans et avec confondants côte à côte et juge la porte sur le gain avec. Porte avec confondants non tenue sur les deux terrains gelés (Parkinsons +0,010 ; multi-capteurs 67 sujets +0,0005) — voir addendum. Le code racine `code/` est la version historique 2.10.0 du dépôt initial ; ne pas le confondre avec la version courante. La théorie C1–C8 inchangée accompagne chaque addendum.
+Version courante du monolithe : **2.15.0** (`2.15.0-universel-propre-mixes-locaux`), 17 526 lignes, SHA-256 `4057bcb4c8b706555cfaccbb9c88ea1dd841b1af29c7d9c54714a4c26265c9be`, dans `addendum-v2.15.0/monolith/TLog_Universel_Propre.py`. Nouveauté 2.15.0 : route opt-in `--mixes-locaux` (domaine nommé et calibration disjointe obligatoires, claims reproduction gain non garanti / conditionnement gain exigé séparés, refus sans calibration). Justifiée par deux protocoles gelés : charge électrique clients 0,868 gain +0,065 porte complète tenue, parole no→yes 0,873 reproduction tenue ; Beijing air non évaluable ; aucune option w intégrée. Le code racine `code/` est la version historique 2.10.0 du dépôt initial ; ne pas le confondre avec la version courante. La théorie C1–C8 inchangée accompagne chaque addendum.
 
 ## Limites — à lire avant tout
 - **Pas un diagnostic, pas un dispositif médical, pas certifié.** Aucune conclusion clinique ne doit être tirée des exemples biologiques.
@@ -19,11 +19,11 @@ Prérequis : Python 3.12, `numpy>=1.26`, `scipy>=1.11` (voir `requirements.txt`)
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python3 addendum-v2.14.0/monolith/TLog_Universel_Propre.py --verify
-python3 addendum-v2.14.0/monolith/TLog_Universel_Propre.py --capabilities
-python3 addendum-v2.14.0/monolith/TLog_Universel_Propre.py --doctor
-python3 addendum-v2.14.0/monolith/TLog_Universel_Propre.py --selftest
-python3 addendum-v2.14.0/monolith/TLog_Universel_Propre.py --theory
+python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --verify
+python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --capabilities
+python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --doctor
+python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --selftest
+python3 addendum-v2.15.0/monolith/TLog_Universel_Propre.py --theory
 ```
 Sorties attendues, dépannage et exemple CSV minimal : [docs/REPRODUCTION.md](docs/REPRODUCTION.md) et [examples/README.md](examples/README.md). Si une sortie diffère, comparer d'abord version, SHA-256, Python/numpy/scipy (`--doctor`), puis ouvrir une issue avec ces quatre éléments — jamais avec des données sensibles.
 
@@ -48,6 +48,7 @@ Sorties attendues, dépannage et exemple CSV minimal : [docs/REPRODUCTION.md](do
 | v2.14.2 | Conditions→signe, axe fin, mixes conditionnés + mixes réel neuf, multivarié | Mixes synthétique 0,664 tenus ; conditions→signe 0,487 et axe fin 76,9 % même niveau non tenus ; mixes réel PAMAP2 0,581 non tenus (1 sujet éligible/9) ; multivarié couverture 0,293, exactitude 0,577 non tenu ; aucune intégration, monolithe 2.14.0 inchangé |
 | v2.14.3 | Éligibilité, calibration locale des mixes MotionSense + second domaine USC-HAD | MotionSense: éligibilité 12/12 et 12/12, calibration locale 0,829 tenue sujets neufs, mixes figés 0,539 et gain abstention +0,024 non tenus ; USC-HAD: éligibilité calibration 0/7, réservés 6/7, aucun mix calculé ; aucune intégration, monolithe 2.14.0 inchangé |
 | v2.14.4 | Calibration locale des mixes, confirmation WISDM 25/26 | Éligibilité tenue 23/25 et 26/26 ; proportion 0,837 sujets neufs, gain contre hors strate +0,019 sous porte gelée +0,03, confirmation non tenue ; aucune intégration, monolithe 2.14.0 inchangé |
+| v2.15.0 | Mixes locaux autre nature + reproduction + options w, route mixes-locaux opt-in | Électricité 0,868 gain +0,065 porte complète tenue (40 clients réservés) ; Beijing air éligibilité 0/6 et 0/6 non évaluable ; parole 0,873 reproduction tenue (40 locuteurs réservés), gain descriptif +0,071 ; pondérations w et T_log(w) non tenues, invariance w_i exacte mais ambiguïté réel 0, aucune intégration w ; monolithe 2.15.0, selftest 27/27 |
 
 Chaque addendum contient README, PROVENANCE, rapports, protocoles gelés, runners, résultats/checkpoints et `MANIFEST_SHA256.txt` quand applicable. Les Releases GitHub portent le zip complet et son SHA-256.
 
