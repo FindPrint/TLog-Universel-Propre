@@ -1,0 +1,116 @@
+{'n_train': 400, 'n_test': 400, 'positifs_train': 71, 'positifs_test': 83, 'AUC_baseline': 0.5078484284139714, 'AUC_tension': 0.9076811979780322, 'gain': 0.3998327695640608, 'sans_plafond': True, 'porte_tenue': True}
+ising 2 0 501
+ising 2 0 502
+ising 2 0 503
+ising 2 0 504
+ising 2 0 505
+ising 2 1 601
+ising 2 1 602
+ising 2 1 603
+ising 2 1 604
+ising 2 1 605
+ising 3 0 501
+ising 3 0 502
+ising 3 0 503
+ising 3 0 504
+ising 3 0 505
+ising 3 1 601
+ising 3 1 602
+ising 3 1 603
+ising 3 1 604
+ising 3 1 605
+ising 4 0 501
+ising 4 0 502
+ising 4 0 503
+ising 4 0 504
+ising 4 0 505
+ising 4 1 601
+ising 4 1 602
+ising 4 1 603
+ising 4 1 604
+ising 4 1 605
+ising 5 0 501
+ising 5 0 502
+ising 5 0 503
+ising 5 0 504
+ising 5 0 505
+ising 5 1 601
+ising 5 1 602
+ising 5 1 603
+ising 5 1 604
+ising 5 1 605
+{
+ "calibration": {
+  "R_appris_A": 1.8113002448119926,
+  "s_appris_A": 1.0049087695000898,
+  "a_appris_A": 0.31915652988343524,
+  "rmse_ln_u_A": 0.21938936384561225
+ },
+ "mae_B": 0.24211465343989474,
+ "mae_const": 1.6038891300673839,
+ "reduction_mae": 0.8490452682164367,
+ "R2_B": 0.8533845140597272,
+ "permutation_p": 0.002,
+ "permutations_ok": 499,
+ "bootstrap_n": 200,
+ "IC95": {
+  "R": [
+   1.3339919025152904,
+   2.35617249252852
+  ],
+  "s": [
+   0.8030826442734178,
+   1.2691636807700903
+  ],
+  "a": [
+   4.5399929762484854e-05,
+   1.0709249428030274
+  ]
+ },
+ "portes": {
+  "R2>0.5": true,
+  "red>=0.30": true,
+  "p<0.05": true,
+  "IC_R<2": true,
+  "a_IC_bas>0.01": false
+ },
+ "toutes_portes": false
+}
+{
+ "calibration": {
+  "R_appris_A": 2.681468278928536,
+  "s_appris_A": 0.6383858579556437,
+  "a_appris_A": 0.9201495976375156,
+  "rmse_ln_u_A": 0.13521421587196925
+ },
+ "mae_B": 0.15586933049777527,
+ "mae_const": 0.9418669218934863,
+ "reduction_mae": 0.8345102403804322,
+ "R2_B": 0.8023912693994295,
+ "permutation_p": 0.002,
+ "permutations_ok": 499,
+ "bootstrap_n": 200,
+ "IC95": {
+  "R": [
+   1.4077889893969249,
+   3.2101591754300123
+  ],
+  "s": [
+   0.442330270372721,
+   0.7991807768018481
+  ],
+  "a": [
+   0.10464538540149745,
+   1.493306351615906
+  ]
+ },
+ "portes": {
+  "R2>0.5": true,
+  "red>=0.30": true,
+  "p<0.05": true,
+  "IC_R<2": true,
+  "a_IC_bas>0.01": true
+ },
+ "toutes_portes": true
+}
+DONE
