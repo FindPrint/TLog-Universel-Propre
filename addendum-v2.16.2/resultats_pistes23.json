@@ -1,0 +1,49 @@
+{
+ "piste2_prediction": {
+  "n_train": 400,
+  "n_test": 400,
+  "positifs_train": 106,
+  "positifs_test": 117,
+  "AUC_baseline": 0.8939627314185621,
+  "AUC_tension": 0.8961674368034793,
+  "gain": 0.0022047053849172382,
+  "sans_plafond": true,
+  "porte_gain_003": false
+ },
+ "piste3_flot_m2": {
+  "calibration": {
+   "R_appris_A": 2.430609074638883,
+   "s_appris_A": 1.2424190325326248,
+   "a_appris_A": 1.121360394412616,
+   "rmse_ln_u_A": 0.2445040932349615
+  },
+  "mae_B": 0.22438171250281214,
+  "mae_const": 1.4153330819741594,
+  "reduction_mae": 0.8414636700289404,
+  "R2_B": 0.8900490107227514,
+  "bootstrap_n": 200,
+  "IC95": {
+   "R": [
+    1.9277573465989606,
+    2.8957199821885107
+   ],
+   "s": [
+    0.9461445309569106,
+    1.6130595404659192
+   ],
+   "a": [
+    0.4287704930102131,
+    2.09722902211219
+   ]
+  },
+  "permutation_p_exacte": 0.16666666666666666,
+  "portes": {
+   "R2>0.5": true,
+   "red>=0.30": true,
+   "p<0.05": false,
+   "IC_R<2": true,
+   "a_IC_bas>0.01": true
+  },
+  "toutes_portes": false
+ }
+}
